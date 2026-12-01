@@ -1,0 +1,9 @@
+{
+ "name_input": "LASER TECHNOLOGIES PRIVATE LIMITED",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "RESEARCH NOT COMPLETED - no verifiable data obtained. Tooling failed: the DuckDuckGo search backend returned 'Connection refused' on both queries; Google returned HTTP 429; DuckDuckGo HTML endpoint timed out; ZaubaCorp returned HTTP 403. Bing returned only generic 'laser' results (Wikipedia, Britannica, Amazon, LASER Airlines) for every query variant, i.e. the company-name terms were not honoured, so no company-specific page was ever retrieved. The OFAC Sanctions List Search page loaded but is a JavaScript form that cannot be queried via plain HTTP GET, so no name-level SDN/Non-SDN screening was actually executed - sanctions_hit is therefore null (NOT screened), not a clean result. No Indian court records (eCourts/NCLT/NCLAT), no regulator actions, no credit rating (CRISIL/ICRA/CARE/India Ratings) and no Russia/CIS supply evidence could be checked. IMPORTANT: the name 'Laser Technologies Private Limited' is highly generic and appears in many jurisdictions; without a CIN/PAN or registered state (both blank in the input) any hit found would be unverifiable as the same entity. Per project rules this is not a rejection ground - the company stays in the database. All risk fields must be treated as UNKNOWN, not as 'no risk'. Recommend re-running with a CIN/PAN and registered address, and with working search access."
+}

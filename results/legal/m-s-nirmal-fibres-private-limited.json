@@ -1,0 +1,18 @@
+{
+ "name_input": "M/S NIRMAL FIBRES PRIVATE LIMITED",
+ "legal_name": "NIRMAL FIBRES PRIVATE LIMITED (as claimed; not independently verified against MCA master data)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry verification NOT completed - no data could be retrieved. Tooling failures: DuckDuckGo/searx backend returned 'Connection refused' on both web_search calls; zaubacorp.com, thecompanycheck.com, instafinancials.com and mca.gov.in all returned HTTP 403 Forbidden; Google returned HTTP 429; DuckDuckGo HTML endpoint timed out; Bing returned only generic 'Nirmal' results (city, Nirmal Bang, Nirmal Industrial Controls) with no hit for the exact entity, so no CIN, PAN, GSTIN, incorporation date, registered-office state, MCA status or audited revenue could be sourced. Per project rules, no CIN/PAN/GSTIN/revenue is invented and all such fields are null. NOT rejected: absence of retrievable records is a tooling limitation, not evidence that the entity does not exist, is struck off, liquidated or bankrupt - rejection criteria are not met. Role left as 'unknown' because no MCA business-activity classification (manufacturer vs trader) was obtained. Note the input's declared HS 550320 (polyester staple fibre, man-made staple fibres) is inconsistent with the claimed industry 'Food products and FMCG'; per rule 3 this is not a rejection ground - the HS code should be corrected to the actual product line once the company's real activity is confirmed. Recommended next step: re-run against MCA master data / GST public search with a working network path, or obtain the CIN or GSTIN from the client, before any acceptance decision."
+}

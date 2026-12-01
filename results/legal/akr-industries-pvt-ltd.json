@@ -1,0 +1,18 @@
+{
+ "name_input": "AKR Industries PVT LTd",
+ "legal_name": "AKR INDUSTRIES PRIVATE LIMITED (as claimed in input; not independently verified)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry verification NOT completed - no data could be retrieved. Search backend (DuckDuckGo/searx) was down ('Connection refused') for the whole session; Bing returned only irrelevant results for 'AKR' (Acadia Realty, PT AKR Corporindo, AKR Performance etc.) and no Indian company record. Direct fetches of registry/profile sources all failed: zaubacorp.com 403, thecompanycheck.com 403, tofler.in 403, instafinancials.com 404, mca.gov.in 403, Google 429, DuckDuckGo HTML timed out. Therefore CIN/LLPIN, PAN (and its 4th-character holder type), GSTIN, GST status, incorporation date, registered-office state and MCA status are all null - NOT public-verified, not absent. No audited accounts or official filings were accessible, so revenue FY25 and FY26 are null (not estimated). Role left as 'unknown': the claimed name contains 'PRIVATE LIMITED' but no MCA record was read to confirm manufacturer vs trader status. IMPORTANT: this is NOT a rejection - per project rules a company may only be rejected if the entity does not exist / is struck off / liquidated / bankrupt, and no such finding was made; the entity's existence is simply unverified. Also note the input's declared HS 621030 (apparel, not food) contradicts the claimed industry 'Продукты питания и FMCG'; per rules this is not a rejection ground - the HS code should be corrected to the factual one and the verdict recorded as accepted_hs_corrected once the entity is confirmed. Recommended next step: re-run with working search access or a paid registry API (MCA master data / GST portal) to obtain CIN, PAN, GSTIN and filings."
+}

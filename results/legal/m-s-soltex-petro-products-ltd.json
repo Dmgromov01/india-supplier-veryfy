@@ -1,0 +1,18 @@
+{
+ "name_input": "M/S SOLTEX PETRO PRODUCTS LTD",
+ "legal_name": "SOLTEX PETRO PRODUCTS LIMITED (as claimed; not independently verified)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry verification NOT completed. All tool routes failed: web_search backend refused connections (searx: Connection refused); Bing returned only unrelated results (JCPenney, Wimbledon, DIRECTV) for every query variant; Zauba Corp, TheCompanyCheck, Tofler and instafinancials returned HTTP 403; mca.gov.in MDS returned HTTP 403; Google returned HTTP 429; DuckDuckGo timed out. Therefore CIN/LLPIN, PAN (and its 4th-character holder type), GSTIN, GST status, incorporation date, registered-office state and MCA status are all null — not public/not retrievable in this session, NOT absent. No audited accounts or official filings were reachable, so revenue FY25 and FY26 are null. Role left as 'unknown': the 'LTD' suffix in the claimed name suggests a public/private limited company, but no MCA record was read to confirm manufacturer vs trader status. No rejection applied — there is no evidence the entity does not exist, is struck off, liquidated or bankrupt; the correct status is 'unverified, pending registry lookup'. Recommended next step: manual MCA master-data search on the exact name 'SOLTEX PETRO PRODUCTS LIMITED' (likely Gujarat-registered given the petro/chemical trade) and a GST portal 'Search Taxpayer' lookup by trade name to capture GSTIN and status."
+}
