@@ -1,0 +1,18 @@
+{
+ "name_input": "Sabari Engineering",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data could not be verified. The web_search backend was unavailable (connection refused) for the whole session, and every direct registry source attempted returned HTTP 403 or timed out: zaubacorp.com, tofler.in, instafinancials.com, mca.gov.in, plus Google/Bing/DDG HTML endpoints (Bing returned only irrelevant, corrupted results). No public page was retrieved that confirms the existence of a legal entity named 'Sabari Engineering' or of the proprietor name given in the input ('SHASHIDHARAN KARIYAMMAKKIL RAMANKUTTY'). The input itself contains no PAN and no state, so there is nothing to cross-check. Consequently CIN/LLPIN, PAN, GSTIN, GST status, incorporation date, registered state, MCA status and revenue are all null - not because they are absent, but because they were not publicly retrievable in this session. Role is recorded as 'unknown' rather than guessed. IMPORTANT per project rules: this is NOT a rejection. The entity is not shown to be non-existent, struck off, liquidated or bankrupt - verification simply failed for technical reasons. The record must be re-queued for manual/registry re-check (MCA master data by name, GST search by trade name in Kerala, and the individual's PAN/GST linkage) before any verdict is issued. The declared HS 842129 (machinery/parts) is not a basis for rejection under the current rules and is left untouched pending the actual-code check."
+}

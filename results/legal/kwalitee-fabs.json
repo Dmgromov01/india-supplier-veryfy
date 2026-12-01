@@ -1,0 +1,18 @@
+{
+ "name_input": "KWALITEE FABS",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data could not be verified. The DuckDuckGo search backend returned connection errors ('searx: Connection refused') for both queries, and direct registry/profile pages (zaubacorp.com, thecompanycheck.com, tofler.in, instafinancials.com) returned HTTP 403 Forbidden. Bing/Google HTML fallbacks returned only irrelevant results (no hit for 'Kwalitee Fabs'). Therefore no exact legal entity name, CIN/LLPIN, PAN, GSTIN, incorporation date, registered state, MCA status or audited revenue could be confirmed from a public source. Nothing is invented: all fields are null. Note on the input: the declared HS codes (621600, 630240, 630291, 630492) are made-up textiles (fabrics, bed/table linen, cotton household textiles), which contradicts the claimed industry 'Food & FMCG' — this is an internal inconsistency in the input, not a rejection ground; per project rules HS mismatch is never a rejection reason and the code is simply to be corrected to the actual one. Role left as 'unknown' (name suffix 'Fabs' suggests a textile unit, but that is an inference, not a verified fact). No rejection applied: there is no evidence the entity does not exist, is struck off, liquidated or bankrupt — the entity is simply unverified. Recommended next step: re-run with a working search backend or MCA master-data lookup by name to obtain CIN, then GSTIN from a GST public profile."
+}

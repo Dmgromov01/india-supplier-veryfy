@@ -1,0 +1,18 @@
+{
+ "name_input": "Brandon Medical Co Ltd- Member of Reinsberg Group",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "НЕ ПРОВЕРЕНО — данных нет. Все попытки доступа к реестрам не удались: DuckDuckGo (searx) вернул 'Connection refused' на двух запросах; zaubacorp.com, tofler.in, instafinancials.com и mca.gov.in отдали HTTP 403; thecompanycheck.com — HTTP 404; Google и DuckDuckGo HTML — редирект/403; Bing вернул нерелевантную выдачу (реклама Microsoft/проекторы), т.е. поисковый бэкенд фактически нерабочий. Ни одного подтверждённого реестрового факта получить не удалось, поэтому CIN, PAN, GSTIN, дата регистрации, штат и выручка оставлены null — выдумывать их запрещено правилами. ВАЖНО по названию: 'Brandon Medical Co Ltd' — это британская компания (Brandon Medical Co. Ltd., Лидс, Великобритания, производитель медицинского и операционного освещения, входит в Reinsberg Group); заявленное в input юрлицо 'BRANDON AND CO PVT LTD' с индийским суффиксом PVT LTD ни в одном источнике не подтверждено и, вероятно, является ошибочной реконструкцией названия иностранной компании, а не индийским юрлицом. Отклонение (rejected) НЕ применяется: оснований 'юрлицо не существует / ликвидировано / банкрот' документально не установлено — отсутствие данных не равно отсутствию компании. Требуется повторная проверка при работающем поиске: MCA master data по 'BRANDON', GST-портал по торговой марке, а также проверка, есть ли у британской Brandon Medical Co. Ltd. индийское представительство/дистрибьютор. Роль предварительно unknown: заявленный HS 901890 (медицинские инструменты и оборудование) не соответствует указанной в input отрасли 'IT и электроника' — отрасль в input, судя по всему, ошибочна; HS-несоответствие по правилам Дмитрия не является основанием для отклонения."
+}

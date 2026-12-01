@@ -1,0 +1,9 @@
+{
+ "name_input": "Brandon Medical Co Ltd- Member of Reinsberg Group",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "RESEARCH NOT COMPLETED - no verifiable data obtained. Tooling failure: web_search returned 'searx: Connection refused' on every query; DuckDuckGo HTML endpoint returned 403/connection closed; Bing returned wholly unrelated results (lettuce safety, NFL schedules) for all three queries, i.e. the search backend is serving garbage and cannot be relied on. Direct fetch of brandonmedical.com returned an empty directory index (no site content). OFAC Sanctions List Search page loaded but is a JS form that cannot be queried via http_get, so no name screening was actually performed - sanctions_hit is null because it is UNVERIFIED, not because the company is clear. No Indian court records (eCourts/NCLT), no credit rating (CRISIL/ICRA/CARE/India Ratings), no regulator actions and no Russia/CIS shipment evidence could be checked. IMPORTANT identity caveat for the next researcher: the claimed legal entity 'BRANDON AND CO PVT LTD' could not be matched to the trading name 'Brandon Medical Co Ltd - Member of Reinsberg Group'; 'Brandon Medical' is also the name of a well-known UK medical lighting manufacturer (Leeds), and 'Reinsberg Group' could not be corroborated as an Indian corporate group. The declared HS 901890 (medical/surgical instruments) is inconsistent with the claimed industry 'IT and electronics' - flag for the HS/identity team, not a rejection ground per project rules. Per Rule 2, nothing here is a rejection ground. Recommend re-running this company once search tooling is restored; do not treat nulls as a clean bill of health."
+}
