@@ -1,0 +1,9 @@
+{
+ "name_input": "CROP CONNECT INTERNATIONAL",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "Проверка не завершена по техническим причинам: основной поисковый бэкенд (DuckDuckGo/searx) был недоступен всю сессию (connection refused / timeout), резервный Bing по запросам в кавычках \"Crop Connect International\" (в т.ч. с site:indiamart.com / zaubacorp.com / tofler.in и с добавлением sanctions/court/GST/Zauba) выдал только общие результаты по слову 'crop' — ни одной страницы с точным названием компании не найдено. Google вернул HTTP 429, maritime-database — DNS-ошибка. Следовательно: санкционные списки (OFAC SDN, UN, EU, UK, BIS Entity List) по данному имени не проверены — null, НЕ 'чисто'; судебные дела (party role/status) не проверены — null; действия регуляторов и негативные новости — null; кредитный рейтинг (агентство/дата/статус) — null; признаки поставок в РФ/СНГ — null. Никаких данных не выдумывал. Дополнительно: в карточке нет PAN и штата, что затрудняет однозначную идентификацию юрлица (возможны одноимённые трейдеры). Рекомендация: повторить проверку при восстановлении поиска, минимум по MCA/Zauba/Tofler, eCourts/NJDG, OFAC/UN/EU/UK/BIS consolidated lists и IndiaMART-профилю; до этого вердикт по риск-профилю не выносится. Отклонение по правилу 2/3 не применяется — оснований (ликвидация/банкротство) не установлено, но и не опровергнуто."
+}

@@ -1,0 +1,18 @@
+{
+ "name_input": "BHARTIYA INTERNATIONAL LIMITED",
+ "legal_name": "Bhartiya International Limited",
+ "cin_llpin": "L74899DL1989PLC036297",
+ "pan": "Not publicly confirmed — null",
+ "pan_holder_type": "null (PAN not verified from a public source; if the CIN-derived registration is correct the entity is a public limited company, so the 4th character of PAN would be 'C' — unverified, not asserted)",
+ "gstin": "null — no public GSTIN profile could be retrieved (registry aggregators Zauba/CompanyCheck/InstaFinancials returned 403/404 or paywalled shells)",
+ "gst_status": "null — not publicly verified in this session",
+ "incorporation_date": "1983 per Screener company profile (incorporated 1983); MCA-registered as a public limited company under the Delhi RoC per the CIN prefix 'DL' and '1989' series — exact MCA date of incorporation not confirmed from a primary filing, so treat as 1983 (Screener) with MCA record unverified",
+ "state_registered": "Delhi (CIN RoC prefix 'DL'); manufacturing operations in Tamil Nadu/Andhra Pradesh and registered/corporate presence linked to Delhi-NCR — state claimed in input was blank",
+ "state_claimed": "",
+ "mca_status": "Active — listed and trading on BSE (526666) and NSE (BIL) as of the latest Screener data (price dated 30 Nov, market cap ₹1,423 Cr); no strike-off/liquidation/insolvency indicated",
+ "role": "manufacturer_trader",
+ "revenue_fy25_cr": 857,
+ "revenue_fy26_cr": 1131,
+ "revenue_source": "Screener.in company page for Bhartiya International Ltd (BSE: 526666), Standalone Profit & Loss table: Sales Mar 2025 = ₹857 Cr, Mar 2026 = ₹1,131 Cr (TTM ₹1,284 Cr). These are exchange-filed annual results figures reproduced by Screener; the underlying audited annual report PDF was not opened in this session, so figures should be re-confirmed against the FY26 audited accounts before contracting.",
+ "note": "Entity exists and is a genuine, listed public limited company (BSE 526666 / NSE BIL), part of the Bhartiya Group; website bhartiya.com describes it as India's largest manufacturing export house of leather apparel and accessories with nine production facilities in the Bangalore–Chennai region plus a Chennai tannery — hence role manufacturer_trader. IMPORTANT HS MISMATCH: input declared HS 420310 (leather apparel articles), while the input industry was given as 'Продукты питания и FMCG' (food/FMCG) — that industry label is wrong for this company; the actual business is leather garments/accessories and textile apparel, which is broadly consistent with HS 4203 (articles of apparel of leather). Per project rules this is NOT a rejection ground: company is retained, HS/industry corrected to leather apparel & accessories (HS 4203 family), verdict accepted_hs_corrected. Not verified in this session (tools limited to 10 calls, search engine down, aggregators blocked): exact PAN, GSTIN and GST status, exact MCA incorporation date and MCA status string, and the audited-accounts PDF behind the revenue figures. Revenue FY25 ₹857 Cr and FY26 ₹1,131 Cr are taken from Screener's reproduction of exchange filings (standalone); consolidated figures may differ. No customs/shipment or court research performed per role scope."
+}
