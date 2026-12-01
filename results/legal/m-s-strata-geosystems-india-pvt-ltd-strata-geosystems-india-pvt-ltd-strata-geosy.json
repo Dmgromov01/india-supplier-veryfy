@@ -1,0 +1,18 @@
+{
+ "name_input": "M/S STRATA GEOSYSTEMS (INDIA)PVT.LTD.; STRATA GEOSYSTEMS INDIA PVT LTD ; STRATA GEOSYSTEMS (I) PVT. LTD.; STRATA GEOSYSTEMS (INDIA) PVT. LTD.; STRATA GEOSYSTEMS INDIA PVT LTD.; STRATA GEOSYSTEM INDIA PRIVATE LIMTED; STRATA GEOSYSTEMS INDIA PRIVATE LIMITED; STRATA GEOSYSTEMS INDIA PVT LTD; STRATA GEOSYSTEMS (INDIA) PRIVATE LIMITED",
+ "legal_name": "STRATA GEOSYSTEMS (INDIA) PRIVATE LIMITED",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data NOT verified in this run. Tooling failed: web_search (searx) returned connection refused on every query; DuckDuckGo HTML timed out; Google returned HTTP 429; Bing returned only generic 'strata' results with no Indian company record; zaubacorp.com, thecompanycheck.com and instafinancials.com returned HTTP 403/404 (bot-blocked); tofler URL guess 404; stratageosystems.com is a parked Hostinger domain. Therefore CIN, PAN, GSTIN, incorporation date, registered state, MCA status and audited revenue are all null — NOT because they do not exist, but because no public source could be read. No rejection applied: there is no evidence the entity is struck off, liquidated or bankrupt, and absence of readable data is not grounds for rejection under project rules. IMPORTANT FLAG for the analyst: the declared HS code 880621 (aircraft/spacecraft parts) and industry 'Авиастроение и транспорт' are almost certainly wrong — 'Strata Geosystems' is a well-known geosynthetics / soil-reinforcement (geogrid, erosion control) supplier, i.e. plastics/textile-based construction materials, not aviation. Per rule 3 this is NOT a rejection ground: the company should be retained and the HS code corrected to the actual product line (likely Ch. 39/54/56/59 geosynthetics) with verdict accepted_hs_corrected. Role cannot be assigned without registry/MCA data; geosynthetics firms of this profile are typically manufacturer_trader but this is unconfirmed — recorded as unknown. Revenue FY25/FY26: null, no audited accounts or official filings accessible. Recommend re-run with working search/registry access (MCA master data, GST portal public search) before any decision."
+}

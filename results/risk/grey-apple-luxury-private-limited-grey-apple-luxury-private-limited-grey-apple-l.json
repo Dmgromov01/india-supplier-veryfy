@@ -1,0 +1,9 @@
+{
+ "name_input": "GREY APPLE LUXURY PRIVATE LIMITED; GREY APPLE LUXURY PRIVATE LIMITED; GREY APPLE LUXURY PRIVATE LIMITED; GREY APPLE LUXURY PRIVATE LIMITED; GREY APPLE LUXURY PRIVATE LIMITED",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "RISK-ONLY CHECK, as of today. No public risk data could be retrieved for this entity. Tooling was degraded during this run: the web_search backend returned 'Connection refused' on both queries, zaubacorp.com returned HTTP 403, Google returned HTTP 429, DuckDuckGo timed out, and Bing ignored the quoted phrase and returned only generic 'grey' dictionary/colour/brand pages (Merriam-Webster, grey.co, grey.com, Wikipedia) with no exact-name match. Consequently: sanctions exposure (OFAC SDN, UN, EU, UK, BIS Entity List) = null, NOT verified negative; Indian court cases (party role/status) = null, not verified; regulator actions and negative news = null, not verified; credit rating (agency, date, status) = null, not public/not found; evidence of supplies to Russia or CIS = null, none found. IMPORTANT: these nulls mean 'not checked / not found in accessible sources', not 'clean'. The company name also appears five times identically in the input, which suggests a duplicate/concatenation artefact in the source list rather than five distinct entities - worth de-duplicating upstream. Per project rules, absence of sanctions/court data is never a rejection ground and traders are not rejected; no rejection is proposed here. Recommend re-running this risk check when search access is restored, and cross-checking the exact registered name against MCA/Zauba/Tofler and the OFAC/UN/EU/UK/BIS consolidated lists before any onboarding decision."
+}

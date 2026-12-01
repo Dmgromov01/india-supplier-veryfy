@@ -1,0 +1,9 @@
+{
+ "name_input": "N K JEWELS",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "RISK-ONLY SCOPE. Research could NOT be completed: the web_search tool returned a backend error (searx connection refused) on every attempt, and fallback engines (Bing/Google/DuckDuckGo via http_get) either timed out or returned only irrelevant generic results for the string 'N K Jewels' — no page identifying an Indian entity of this name was retrieved. The OFAC Sanctions List Search page (sanctionssearch.ofac.treas.gov) was reachable but is a JavaScript form that cannot be queried by plain GET, so no name-level SDN/Non-SDN screen was actually executed. Therefore: sanctions_hit = null (NOT screened — absence of a hit is not established, do not read as 'clean'); court_cases = null (no Indian court/party/status record found or verified); rating = null (no credit rating found); news_risk = null (no negative news found or verified); rf_supply = null (no evidence of supplies to Russia or CIS found — and none ruled out). IMPORTANT CAVEATS: (1) 'N K Jewels' is an extremely common Indian trade name (multiple jewellers in Mumbai/Surat/Delhi and similar variants such as NK Jewels, N.K. Jewels LLP); without a CIN/PAN/GSTIN or registered address it is impossible to attribute any sanctions, court or news record to the correct legal person, and I did not guess. (2) The declared industry 'Продукты питания и FMCG' is inconsistent with the declared HS 710239 (non-industrial diamonds, worked but not mounted) — flagged for the identity/HS team, not a rejection ground per project rules. (3) Per Rule 2, nothing here is a rejection ground. RECOMMENDATION: re-run the risk screen once the search backend is restored and once a CIN/PAN/GSTIN is supplied; until then treat sanctions and litigation status as UNVERIFIED, not as clear."
+}

@@ -1,0 +1,9 @@
+{
+ "name_input": "FINEOTEX CHEMICAL LIMITED",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "Research incomplete — tooling failure. The web_search backend returned 'Connection refused' on both queries (OFAC/BIS sanctions; SEBI/NCLT litigation), and fallback engines were unusable: Google returned HTTP 429, DuckDuckGo timed out, Bing returned irrelevant results (unrelated YouTube/Scratch pages, no Fineotex content). Only the company's own website (fineotex.com) was readable, and it is not a valid source for sanctions, court, regulator, rating or Russia/CIS-supply facts. What the site does show, as company self-declaration only (not verified): exports to 69 countries 'directly and also indirectly through export house'; subsidiaries/partners in Malaysia (Biotex), USA (Crudechem, Midland and Brookshire, Texas) and Belgium (Eurodye-ctc); product brochures published in Russian, which is a marketing signal only and NOT evidence of supplies to Russia or the CIS. No sanctions listing, no court case, no regulator action, no credit rating and no Russia/CIS shipment record could be confirmed or excluded. All risk fields set to null rather than guessed. Per project rules this is not a rejection ground and no adverse inference should be drawn from the nulls — the company must be re-run when search access is restored. Recommended re-check targets: OFAC SDN and BIS Entity List name search, UN/UK/EU consolidated lists, NCLT/SEBI/BSE-NSE disclosure pages, and CRISIL/ICRA/CARE rating rationales."
+}
