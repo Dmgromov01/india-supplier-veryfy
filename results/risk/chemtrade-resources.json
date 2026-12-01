@@ -1,0 +1,9 @@
+{
+ "name_input": "Chemtrade Resources",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "RESEARCH NOT COMPLETED — no verifiable data obtained. All search tooling failed during this session: web_search returned 'searx: Connection refused' on both queries; DuckDuckGo (html/lite), Brave, Mojeek, Yahoo and Google returned timeouts/429/403/500; Bing returned only unrelated Microsoft results; zaubacorp.com returned HTTP 403. The OFAC Sanctions List Search page loaded but is a JavaScript application, so no query could be executed against the SDN/Non-SDN lists via plain HTTP GET — therefore sanctions exposure is UNVERIFIED, not cleared. No Indian court records (eCourts/NJDG), regulator actions, credit ratings or Russia/CIS supply evidence could be retrieved. All fields set to null per rule 4 (do not invent data). Also note: the claimed name 'CHEMTRADE' is a generic trade name; 'Chemtrade' is also the name of a large US/Canadian chemical group (Chemtrade Logistics Income Fund), so name-only matching would risk false positives — a legal identity (CIN/PAN/GSTIN) is required before any sanctions or litigation screening can be done reliably. Recommend re-running this company when search connectivity is restored, or supplying CIN/PAN/GSTIN. No rejection grounds identified or implied; company remains in base pending verification."
+}
