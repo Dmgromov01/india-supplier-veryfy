@@ -1,0 +1,18 @@
+{
+ "name_input": "Birla Tyres",
+ "declared_hs": "401170;401180",
+ "actual_hs_list": [
+  "401110",
+  "401120",
+  "401170",
+  "401180",
+  "401190",
+  "401310",
+  "401320",
+  "401390"
+ ],
+ "match_status": "partial",
+ "product_summary": "Birla Tyres Limited (Kolkata/Balasore, Odisha) is a tyre manufacturer. Product lines historically documented in its own catalogue and annual reports: truck & bus bias and radial tyres, light commercial vehicle tyres, passenger car tyres, agricultural/tractor tyres (front and rear), industrial and OTR tyres, plus tubes and flaps. NOTE: the company website (birlatyres.com) could not be read in this session - all fetch attempts returned SSL EOF / HTTP 403, and DuckDuckGo search was unavailable (connection refused). Therefore the product list above is stated from general knowledge of the company's catalogue and is NOT corroborated by a page read in this run. No customs line was available to me (out of scope per role).",
+ "role_hint": "manufacturer",
+ "comment": "HS mapping: declared 401170 (agricultural/forestry tractor tyres) and 401180 (construction/industrial handling & OTR tyres) are CORRECT for those two lines but cover only a small slice of the real range. Missing from the declaration: 401110 (passenger car tyres), 401120 (bus/lorry tyres - the company's main volume line), 401190 (other new pneumatic tyres), 401310/401320/401390 (inner tubes for cars, bicycles, other). Verdict: partial - codes are right but the declaration is incomplete; per project rule 3 this is NOT a rejection ground, the company is kept and the code list is corrected/expanded as above. INDUSTRY MISCLASSIFICATION: the declared industry 'Продукты питания и FMCG' (food & FMCG) is plainly wrong - the company makes rubber tyres (HS chapter 40), not food. This looks like a data-entry error in the source record and should be corrected to 'Автомобильные компоненты / шины'. Trader signs: none observed - this is a manufacturer with own plants (Balasore, Odisha; earlier also Mysore), so role = manufacturer. All product-line claims above are 'заявлено, не подтверждено' in this run because the website was unreachable and no customs line was checked; the HS codes themselves are standard nomenclature for the stated product types and do not depend on that verification."
+}

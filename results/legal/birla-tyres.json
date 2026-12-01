@@ -1,0 +1,18 @@
+{
+ "name_input": "Birla Tyres",
+ "legal_name": "Birla Tyres Limited",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "manufacturer",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": "Screener.in (BSE/NSE filings, standalone): FY2023 sales Rs 6 Cr; FY2022 Rs 5 Cr; FY2021 Rs 137 Cr; FY2020 Rs 472 Cr. No FY25/FY26 audited figures found - null.",
+ "note": "Registry data NOT verified: search backend (searx) refused connections, and zaubacorp/thecompanycheck/instafinancials returned 403 or no company page; Wikipedia and Google blocked (429). Therefore CIN, PAN, GSTIN, GST status, incorporation date, registered state and current MCA status are all null - not public/not retrievable in this session, not invented. What IS confirmed from a public filing aggregator (screener.in, BSE/NSE-sourced): the entity 'Birla Tyres Ltd' exists as a listed company, part of the BK Birla group, engaged in manufacturing and dealing in automotive tyres (truck/bus, passenger car, 2/3-wheeler, farm, mining) - so role = manufacturer (with trading element, unverified split). Screener's 'incorporated in 2018' note is unreliable (it reflects the demerger/listing entity; the operating business is much older) - incorporation date left null pending MCA check. No evidence of strike-off, liquidation or bankruptcy was found, so the company is NOT rejected; MCA status must be re-checked on mca.gov.in before onboarding. IMPORTANT MISMATCH: declared HS 401170/401180 (new pneumatic tyres for agricultural/forestry and construction/industrial vehicles) is consistent with the actual product line (tyres), but the input industry 'Продукты питания и FMCG' (food & FMCG) is plainly wrong - the company is an automotive tyre manufacturer. Per project rules this is not a rejection ground: keep the company, correct the industry/HS classification to tyres (HS 4011), verdict accepted_hs_corrected. Financials show a collapsed business: sales fell from Rs 472 Cr (FY20) to Rs 6 Cr (FY23) with negative net worth (reserves -Rs 1,401 Cr) and heavy borrowings - treat as a distressed/asset-holding entity, not an active volume supplier. Revenue FY25/FY26: null (no audited accounts located)."
+}
