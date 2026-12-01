@@ -1,0 +1,24 @@
+{
+ "name_input": "TOYOTA KIRLOSKAR MOTOR PVT LTD; M/S TOYOTA KIRLOSKAR MOTOR PRIVATE LIMITED; M/S/ TOYOTA KIRLOSKAR MOTOR PRIVATE LIMITED; TOYOTA KIRLOSKAR MOTOR PRIVATE LIMITED; M/S. TOYOTA KIRLOSKAR MOTOR PRIVATE LIMITED; JOSHI PRECISION PVT.LTD.; TOYOTA KIRLOSKAR MOTOR PVT. LTD.; TOYOTA KIRLOSKAR MOTOR PVT LTD; TOYOTA KIRLOSKAR MOTOR PRIVATE LIMITED; M/S. TOYOTA KIRLOSKAR MOTOR PVT. LTD.; TOYOTA KIRLOSKAR MOTOR PRIVATE LIMITED; TOYOTA KIRLOSKAR MOTOR PRIVATE LIMITED; TOYOTA KIRLOSKAR MOTOR PRIVATE LIMITED; TOYOTA KIRLOSKAR MOTOR PRIVATE LIMITED; TOYOTA KIRLOSKAR MOTOR PRIVATE LIMITED; TOYOTA KIRLOSKAR MOTOR PVT LTD; TOYOTA KIRLOSKAR MOTOR PRIVATE LIMITED; TOYOTA KIRLOSKAR MOTOR PVT. LTD",
+ "declared_hs": "870893",
+ "actual_hs_list": [
+  "8703.21",
+  "8703.22",
+  "8703.23",
+  "8703.24",
+  "8703.31",
+  "8703.32",
+  "8703.40",
+  "8703.60",
+  "8703.80",
+  "8704.21",
+  "8704.31",
+  "8704.41",
+  "8704.51",
+  "8704.90"
+ ],
+ "match_status": "wrong",
+ "product_summary": "Официальный сайт toyotabharat.com (главная страница, прочитана 23.11.2026) перечисляет реальный модельный ряд: Glanza, Urban Cruiser Taisor, Rumion, Urban Cruiser Hyryder, Urban Cruiser Ebella, Innova Crysta, Innova Hycross, Hilux, Fortuner, Fortuner Legender, Camry, Vellfire, Land Cruiser 300. Это готовые легковые автомобили (M1) и пикап Hilux (N1). Двигатели: бензин, гибрид (Hybrid Technology, TNGA), дизель (Hilux/Fortuner/Innova Crysta). Сборка/производство в Индии (Bidadi, Karnataka) — по заявлению сайта; отдельной страницы завода/производства на сайте получить не удалось (все вложенные URL вернули 404), поэтому производственный статус — заявлено, не подтверждено.",
+ "role_hint": "manufacturer (заявлено; сайт — брендовый автопроизводитель, дилерская сеть «Find a Dealer»). Признаков трейдера нет.",
+ "comment": "Заявленный код 8708.93 (сцепления и их части) — это ЧАСТИ, а не продукция компании. Фактическая продукция — готовые транспортные средства: легковые автомобили 8703.21–8703.24 (бензин до/свыше 1500 см3), 8703.31/8703.32 (дизель), 8703.40/8703.60/8703.80 (гибриды — Hyryder, Innova Hycross, Camry, Vellfire), пикап Hilux 8704.21/8704.31/8704.41/8704.51 (в зависимости от полной массы и типа двигателя). Код 8708.93 может относиться только к сервисным запчастям (сцепление), но такой товарной линии на сайте нет — заявлено, не подтверждено. Отраслевая метка «Авиастроение и транспорт» — частично некорректна: авиастроения нет, только автотранспорт (правильнее «Автомобилестроение»). HS-несоответствие НЕ является основанием для отклонения (правило 3): компания сохраняется, код исправляется на фактический, вердикт accepted_hs_corrected. В списке имён присутствует посторонняя запись «JOSHI PRECISION PVT.LTD.» — вероятно, артефакт склейки/ошибка источника, к Toyota Kirloskar Motor отношения не имеет; требует отдельной проверки. Реестровые данные, выручка и таможенные объёмы в рамках этой роли не проверялись — null."
+}

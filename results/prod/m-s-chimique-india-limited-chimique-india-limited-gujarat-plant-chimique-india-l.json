@@ -1,0 +1,15 @@
+{
+ "name_input": "M/S CHIMIQUE INDIA LIMITED; CHIMIQUE (INDIA) LIMITED GUJARAT PLANT; CHIMIQUE (INDIA) LTD. GUJARAT PLANT; CHIMIQUE (INDIA) LIMITED; CHIMIQUE (INDIA) LIMITED; CHIMIQUE (INDIA) LIMITED JODHPUR PLANT",
+ "declared_hs": "130232",
+ "actual_hs_list": [
+  "130232",
+  "13023210 (guar gum refined/splits - suggested 8-digit, to be confirmed)",
+  "230800 / 230990 (guar meal, churi, korma, roasted korma - feed by-products)",
+  "350510 (depolymerized / modified guar gum, HPG, CMHPG, cationic guar - chemically derivatized)",
+  "230310 / 230990 (rice gluten, DDGS - high protein feed ingredients)"
+ ],
+ "match_status": "partial",
+ "product_summary": "Website chimiqueindia.com (home + About Us, read 2026) lists: Chimique Guar Splits; Guar Gum Powder in grades - Food Grade Guar Gum, Industrial Grade Guar Gum, Depolymerized Guar Gum, Fast Hydrating Guar, Hydroxypropyl Guar (HPG), CMHPG, Cationic Guar Gum; Guar Meals - Guar Churi, Guar Korma, Roasted Guar Korma; High Protein Feeds - Rice Gluten, DDGS. Plant/office address on site: Hisar-Rajgarh Road, Village Barwa, Siwani Mandi 127046, Haryana. Company describes itself as manufacturer and exporter since 1981, with distribution centres in Houston (USA), Brake (Germany), Calgary (Canada).",
+ "role_hint": "manufacturer (self-described manufacturer of native and derivatized guar gum; no trader signs found on site - own plant, own R&D/application lab, own brand 'Chimique'). Note: the batch lists 'Gujarat Plant' and 'Jodhpur Plant' variants, but the only address published on the website is in Haryana (Siwani Mandi); Gujarat/Jodhpur plant locations are not corroborated by any page read - заявлено, не подтверждено.",
+ "comment": "HS 130232 (guar gum, whether or not refined) is CORRECT for the core line - guar splits and guar gum powder - so the declared code is not wrong, only incomplete: match_status = partial. Missing from the declaration: (1) chemically derivatized guar - depolymerized guar, HPG, CMHPG, cationic guar - which are modified starches/gums and normally fall under 3505.10, not 1302.32; (2) guar meal / churi / korma / roasted korma and rice gluten / DDGS, which are feed by-products under ch. 23 (2308.00 / 2309.90 / 2303.10), a separate product line entirely absent from the declared code. Industry claimed as 'Продукты питания и FMCG' is a MISCLASSIFICATION: only the food-grade guar gum fraction is food-related; the bulk of the range is industrial (oil drilling, textile, mining, paper) and animal-feed ingredients, i.e. industrial chemicals/agro-processing, not FMCG. No trader signs: the company presents itself as a producer with its own plant and brand. Per project rule 3, the HS mismatch is not a ground for rejection - company is retained and the code is corrected/expanded to 130232 + 350510 + ch. 23 feed lines. All product data above is from the company's own website and is therefore 'заявлено, не подтверждено' - no customs line was available to me in this task (registry/customs research out of scope), so no shipment-level corroboration of any HS line is asserted here. Revenue, export volumes, PAN, CIN: null - not researched in this role."
+}

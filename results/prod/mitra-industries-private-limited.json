@@ -1,0 +1,20 @@
+{
+ "name_input": "MITRA INDUSTRIES PRIVATE LIMITED",
+ "declared_hs": "901890",
+ "actual_hs_list": [
+  "901839",
+  "901890",
+  "901819",
+  "902139",
+  "902190",
+  "901811",
+  "300590",
+  "392690",
+  "903180",
+  "847149"
+ ],
+ "match_status": "partial",
+ "product_summary": "Официальный сайт mitraindustries.com (Faridabad, Haryana, 14/4 Mathura Road, Sector 31) описывает компанию как medical technology / medical devices manufacturer с шестью продуктовыми семействами: (1) Transfusion Medicine — blood bag systems (single/double/triple/quadruple SAGM/quintuple/transfer bags), leukofilter bags (MITRA RC, WB, PL), blood bank equipment (m.Compo automated component extractor, blood collection monitor, tube stripper, single/double pan balance); (2) Renal Care — APD mCycler (automated peritoneal dialysis system), Tri Choice Bag (multi-chamber PD fluid bag), Twin Bag CAPD system, renal care consumables; (3) Interventional Therapies — стенты и устройства для сосудистого доступа (заявлено на главной и в разделе Solutions, отдельная страница вернула 404); (4) IV & Critical Care — инфузионные/IV системы и критические расходники; (5) Flexible Endoscopy — HD video endoscopes, процессоры, imaging (через Ottomed Endoscopy); (6) Endoclinic — ПО для эндоскопии/отчётности. Источники: https://www.mitraindustries.com/ , /products/ , /solutions/ , /solutions/transfusion-medicine/ , /solutions/renal-care/ .",
+ "role_hint": "manufacturer",
+ "comment": "Заявленный код 901890 (прочие инструменты и приборы медицинские) — частично верный: он покрывает лишь часть портфеля (blood bank equipment, компонентные экстракторы, мониторы сбора крови, весы, возможно часть инструментов). Основная масса продукции уходит в другие субпозиции: blood bags / leukofilter bags / CAPD-PD мешки / IV-системы — 901839 (шприцы, иглы, катетеры, канюли и аналогичные); стенты и имплантируемые устройства — 902139/902190; эндоскопы и imaging-процессоры — 901890 либо 901819/901811 (электронная медицинская аппаратура); ПО для эндоскопии — 847149/852349 (не медицинский товар). Итог: match_status = partial, код 901890 сохраняется как базовый, но декларация неполная — требуется добавить минимум 901839 (кровяные мешки, PD-мешки, IV-наборы) и уточнить имплантируемые изделия. Отраслевая классификация в заявке «IT и электроника» — ошибочна: компания является производителем медицинских изделий (медтех), а не IT/электроники; IT-часть ограничена программным продуктом Endoclinic. Признаков трейдера не выявлено: сайт заявляет собственное производство, «Dedicated Production Infrastructure», «Manufacturing & Quality», сертификации — но фактичность отгрузок и объёмы в рамках этой роли не проверялись. Все продуктовые линии подтверждены только текстом сайта и каталога; ни одна позиция не сверена с таможенной линией, поэтому статус каждой — «заявлено, не подтверждено». Отдельно: страница /solutions/interventional-therapies/ и /solutions/iv-critical-care/ вернули 404 — состав этих линеек (стенты, IV-изделия) подтверждён только упоминаниями на главной и в разделе Solutions, детальный перечень не верифицирован."
+}
