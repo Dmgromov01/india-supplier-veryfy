@@ -1,0 +1,18 @@
+{
+ "name_input": "ROHA DYECHEM PRIVATE LIMITED",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data could not be verified. The DuckDuckGo search tool returned connection errors ('searx: Connection refused') for both queries, and direct fetches of public registry aggregators (zaubacorp.com, thecompanycheck.com, tofler.in, instafinancials.com) returned HTTP 403/404 or irrelevant results; Bing/Google returned unrelated content or 429. MCA master-data portal returned 403. Therefore no CIN, PAN, GSTIN, incorporation date, registered state, MCA status or audited revenue could be confirmed from a public source. Nothing is asserted or invented. Note the input itself is internally inconsistent: name field says 'ROHA DYECHEM PRIVATE LIMITED' while legal_claimed says 'ROHA DYE CHEM PRIVATE LIMITED' - the exact legal entity name must be resolved from MCA before any further work. No rejection applied: absence of accessible data is not evidence of non-existence, strike-off, liquidation or bankruptcy. Role left as 'unknown' (declared HS 320300/320412/320417/320419 are dye/colourant codes, consistent with a dyestuff producer, but this is a product-code inference, not a verified role). Revenue FY25/FY26 = null (not public in accessible sources). Recommend re-run with working search access or manual MCA/GST portal lookup."
+}

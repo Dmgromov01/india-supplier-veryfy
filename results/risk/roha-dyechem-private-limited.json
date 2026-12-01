@@ -1,0 +1,9 @@
+{
+ "name_input": "ROHA DYECHEM PRIVATE LIMITED",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "RISK-ONLY CHECK NOT COMPLETED — no verifiable source obtained. Tooling failure: the web_search backend returned 'Connection refused' on both queries; fallback engines (Google, DuckDuckGo html/lite, Brave) returned HTTP 429 or timed out; Bing returned only unrelated cached results (senior gifts, Reddit/Amazon threads) for every query variant tried, i.e. no genuine hits for 'Roha Dyechem' / 'Roha Dye Chem'. The OFAC Sanctions List Search page (sanctionssearch.ofac.treas.gov) was reachable and its SDN list is dated 11/23/2026, but it is a JavaScript form that cannot be queried via plain GET, so no name match could be executed. Zaubacorp returned HTTP 403; indiankanoon.org did not resolve (DNS error). Consequently: sanctions exposure (OFAC SDN/UN/EU/UK/BIS) = null, NOT confirmed clean; Indian court cases (party role/status) = null; regulator actions and negative news with dates = null; credit rating with date/status = null; evidence of supplies to Russia or CIS = null. Nothing here should be read as a negative finding — it is an absence of research, not an absence of risk. Per project rules this company must NOT be rejected on this basis; it should be re-queued for a risk pass once search access is restored. Recommended next sources: OFAC SDN XML/consolidated list download and name match, EU/UK consolidated lists, BIS Entity List, eCourts/NJDG and Indian Kanoon party search, SEBI/RBI/EPCH-DGFT notices, and CRISIL/ICRA/CARE/India Ratings pages. Note also a name discrepancy to be resolved by the legal-identity researcher (not my scope): input 'ROHA DYECHEM PRIVATE LIMITED' vs legal_claimed 'ROHA DYE CHEM PRIVATE LIMITED' — risk screening must be run against the exact registered name and any former names."
+}

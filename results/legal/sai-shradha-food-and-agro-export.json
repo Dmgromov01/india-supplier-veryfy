@@ -1,0 +1,18 @@
+{
+ "name_input": "Sai Shradha Food And Agro Export",
+ "legal_name": "Sai Shradha Food And Agro Export (unverified — no registry record retrieved)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry verification NOT completed — no data, not a negative finding. Tooling failed: DuckDuckGo/searx backend returned 'Connection refused' on both queries; Google returned HTTP 429; Bing returned only irrelevant generic results (SAI software/FASFA pages) for all three query variants, i.e. no matching indexed page surfaced; zaubacorp.com returned HTTP 403; mca.gov.in MDS returned HTTP 403; IndiaMART search URL returned HTTP 404. Therefore no CIN/LLPIN, PAN, GSTIN, incorporation date, registered state or MCA status could be confirmed from a public source, and no audited revenue figures exist for a proprietorship-style name of this kind. The input 'legal_claimed' value 'KERAI SHRIKANT RAMRAO' is a personal name, not a company name — it suggests a sole proprietorship (proprietor: Kerai Shrikant Ramrao), which would have no CIN and no MCA status; this is an inference from the input string only, NOT confirmed by any source. PAN holder type cannot be derived because no PAN is public. State claimed in input is empty, so no state mismatch can be assessed. Role left as 'unknown' — the name contains 'Export' and 'Food And Agro', but per project rules a name/website claim is not evidence of manufacturing vs trading. NOT rejected: absence of retrievable records is not proof of non-existence, and no strike-off/liquidation/bankruptcy record was found either. Recommended action: re-run with working search backend, or obtain GSTIN/PAN directly from the supplier and verify on the GST portal (gst.gov.in search by GSTIN) and MCA/UIDAI-free proprietor check; also check DGFT IEC status for the export claim."
+}

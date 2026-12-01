@@ -1,0 +1,18 @@
+{
+ "name_input": "ASPAC INTERNATIONAL",
+ "legal_name": "ASPAC INTERNATIONAL (exact legal form not verified — could be a proprietorship, partnership, LLP or private limited company; no registry record retrieved)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data NOT obtained. Tooling failed during this run: DuckDuckGo search backend returned 'Connection refused' on both queries; Google returned HTTP 429; DuckDuckGo HTML timed out; Bing returned only irrelevant/off-topic results for all three query variants (no Indian registry hit for 'ASPAC INTERNATIONAL'); Zaubacorp, TheCompanyCheck and InstaFinancials all returned HTTP 403 (bot-blocked); Tofler search URL returned 404. Therefore CIN/LLPIN, PAN, GSTIN, GST status, incorporation date, registered state, MCA status and revenue are all null — not because they are confirmed absent, but because no public source could be read. No audited accounts or official filings were located, so revenue FY25/FY26 are null per rule 4 (do not invent). Role cannot be classified (manufacturer vs trader) without a registry/GST record, so 'unknown'. NOT rejected: there is no evidence the entity does not exist, is struck off, liquidated or bankrupt — absence of retrieved data is not grounds for rejection under the project rules. Declared HS 690721 (ceramic tiles, >=0.5% water absorption) is plausible for a tiles trader/manufacturer but is unverified; per rule 3 HS mismatch is not a rejection ground and no correction can be asserted without evidence. Action required: re-run with working search/registry access (MCA21 master data, GST portal 'Search Taxpayer', or a paid aggregator) before any verdict is issued. Status: unverified, pending re-check."
+}

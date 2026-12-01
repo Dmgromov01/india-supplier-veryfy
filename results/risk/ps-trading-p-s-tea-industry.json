@@ -1,0 +1,9 @@
+{
+ "name_input": "PS trading;P.s. Tea industry",
+ "sanctions_hit": false,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "RISK-ONLY CHECK, as of 2026-11-30. Sanctions: screened 'P S Tea Industries' and 'PS Tea Industries' against the OpenSanctions consolidated dataset (OFAC SDN, UN, EU, UK, BIS Entity List and other regimes) via opensanctions.org search — 'No matching entities were found' for both spellings (https://www.opensanctions.org/search/?q=P+S+Tea+Industries and ?q=PS+Tea+Industries). No sanctions exposure identified on that basis; note this is a name-based screen only and the entity name is generic/short, so a homonym risk cannot be excluded without a CIN/PAN. Court cases: null — could not be established. IndianKanoon search returned HTTP 403 (blocked) and no other court-record source could be reached, so no court cases are confirmed OR excluded; this is a data gap, not a clean bill. Regulator actions / negative news: null — no public record retrieved. Credit rating: null — no rating found in public sources (typical for small tea-sector entities; not verified either way). Supplies to Russia/CIS: null — no evidence found, but also no shipment/trade-record source could be queried, so absence of evidence here is not evidence of absence. METHOD LIMITATION (important): the web_search tool was non-functional throughout this task (searx backend 'Connection refused' on every attempt) and Bing returned only generic unrelated results for all queries, so no news, court, rating or trade-record pages could be retrieved. Only the OpenSanctions screen is a verified finding. Per project rules, nothing here is a rejection ground; sanctions/court matters are noted neutrally and are not grounds for rejection. Recommend re-running the news/court/rating/RF-supply legs once search is restored, and obtaining CIN/PAN to de-duplicate the name."
+}
