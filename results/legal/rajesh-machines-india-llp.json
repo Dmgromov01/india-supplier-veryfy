@@ -1,0 +1,18 @@
+{
+ "name_input": "RAJESH MACHINES INDIA LLP",
+ "legal_name": "RAJESH MACHINES INDIA LLP (as claimed; not independently verified)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data could not be verified. Tooling failure during this run: the web_search backend returned 'Connection refused' for all queries; direct fetches of registry aggregators (zaubacorp.com, thecompanycheck.com, instafinancials.com) returned HTTP 403 Forbidden; Google returned HTTP 429; DuckDuckGo timed out; Bing returned only irrelevant results (Wikipedia pages about the name 'Rajesh') for every query variant tried, including exact-phrase and LLPIN-pattern queries. Therefore LLPIN, PAN, GSTIN, GST status, incorporation date, registered state, MCA status and revenue are all null - NOT verified, not absent. No rejection is applied: per project rules an entity may only be rejected if it is proven non-existent/struck off/liquidated/bankrupt, and non-existence is NOT proven here - it is simply unverified. Role left as 'unknown' (no evidence of manufacturing or trading activity found). Note the input's declared HS 340530 (polishes/creams for leather, not food) is inconsistent with the claimed industry 'food & FMCG'; per rules this is not a rejection ground - the HS code should be corrected to the actual code once the product line is confirmed. Recommended next step: re-run verification when search access is restored, or check MCA LLP master data / GST portal directly by LLPIN or PAN."
+}

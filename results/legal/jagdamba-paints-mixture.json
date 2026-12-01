@@ -1,0 +1,18 @@
+{
+ "name_input": "Jagdamba Paints & Mixture",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data NOT obtained - all lookups failed. The web_search tool returned a backend error (searx: connection refused) on both queries; direct fetches of registry/aggregator sources were blocked or unusable: zaubacorp.com HTTP 403, instafinancials.com HTTP 403, tofler.in search returned a 404 page, google.com HTTP 429, duckduckgo.com timed out. Bing fallback returned only unrelated results (Gmail/USPS/car-temperature pages), i.e. no indexed match for the exact string 'Jagdamba Paints & Mixture'. Consequently no exact legal entity name, CIN/LLPIN, PAN, GSTIN, GST status, incorporation date, registered-office state, MCA status or audited revenue could be verified, so all such fields are null rather than guessed. The input's 'legal_claimed' value 'NARESH KUMAR GUPTA' is a person's name, not a company name, which suggests this may be a sole proprietorship / unregistered trade name - such entities have no CIN and no MCA record, only a GSTIN and optionally a Udyam registration; this could not be confirmed either way. Role left as 'unknown' (paint/mixture trade under HS 320810 is consistent with either a small manufacturer or a trader, but nothing is verified). NOT rejected: per project rules rejection requires positive proof that the entity does not exist, is struck off, liquidated or bankrupt - a failed search is not such proof. Action required: re-run verification when the search backend is restored, or supply the GSTIN/Udyam number from the supplier directly; the GSTIN's state code would then settle the registered-state question and its PAN 4th character the holder type (P = individual/proprietorship, F = firm, C = company, H = HUF)."
+}

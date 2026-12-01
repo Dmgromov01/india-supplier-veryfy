@@ -1,0 +1,9 @@
+{
+ "name_input": "Am-Tech Industries",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "RESEARCH INCOMPLETE — no reliable data obtained. Tooling failure: the web_search backend (searx) returned 'Connection refused' on every query; DuckDuckGo HTML endpoint timed out; Bing returned only generic 'AM' dictionary results and ignored quoted phrases and site: operators, so no India-specific page for 'Am-Tech Industries' could be retrieved. Only usable check: OpenSanctions entity search (data current as of 2026-11-30) for 'Am-Tech Industries' returned 2 fuzzy matches, both non-Indian and unrelated (MTN Company, South Africa; Ericsson, Sweden) — therefore no sanctions/PEP match attributable to this company, recorded as null rather than a confirmed 'no hit'. NOT VERIFIED and left null because not public/not retrievable: OFAC SDN, UN, EU, UK and BIS Entity List screening; Indian court cases (party role and status); regulator actions and dated negative news; credit rating (agency, date, status); any evidence of supplies to Russia or CIS. Per project rules, absence of found data is not a rejection ground and no adverse inference is drawn; the company is not rejected. Note also that the claimed name 'Am-Tech Industries' is a generic trade name with no PAN/CIN/state supplied, so even with working search the entity could not be uniquely identified — recommend re-running this check with a CIN or PAN and a functioning search backend before any risk conclusion is relied upon."
+}

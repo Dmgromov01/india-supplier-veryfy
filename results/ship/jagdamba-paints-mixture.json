@@ -1,0 +1,8 @@
+{
+ "name_input": "Jagdamba Paints & Mixture",
+ "export_status": "unknown",
+ "export_evidence": "No export shipment record with date, destination, HS code or B/L number could be retrieved. ImportKey pages for both slug variants (jagdamba-paints-mixture and jagdamba-paints-and-mixture) returned only the paywalled shell: \"Join ImportKey to view the import and export data records of companies all over the world.\" — zero shipment rows visible (0 rows seen out of an undisclosed counter; the page shows no shipment count at all). Volza, Eximpedia and Trademo free views all returned HTTP 403 Forbidden.",
+ "domestic_status": "unknown",
+ "domestic_evidence": "No GST turnover band, GeM/CPPP tender, contract or annual-report split found. Search backends were unavailable (DuckDuckGo/searx connection refused; Google HTTP 429; Bing returned only unrelated results), so no domestic supply record was located. No evidence line can be quoted because no relevant page was reached.",
+ "note": "Следов поставок не найдено — ни экспортных, ни внутренних. Это результат отсутствия доступа к данным, а не доказательство отсутствия отгрузок: ImportKey отдаёт только заглушку без строк, volza/eximpedia/trademo — 403, поисковики недоступны. Выручка: null (не публична в доступных источниках). Объём экспорта: null. Юрлицо, CIN и PAN не подтверждены — заявленное имя 'NARESH KUMAR GUPTA' выглядит как имя физлица/проприетора, а не название компании, и не проверено. HS 320810 (краски/лаки на основе полиэстеров) не подтверждён фактической отгрузкой; код оставлен как заявленный. Требуется повторная проверка при восстановлении доступа к таможенным базам и GST-порталу."
+}

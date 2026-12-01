@@ -1,0 +1,18 @@
+{
+ "name_input": "SAHARAN OVERNERS; NEHA MARKETING INDIA; VAJRA INDUSTRIES; JOYS OF NATURE; JFK INDIA",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Входная запись не является одним юрлицом: это склейка пяти разных наименований (Saharan Overseas; Neha Marketing India; Vajra Industries; Joys of Nature; JFK India) плюс отдельно указанное 'NEHA SAHARAN', которое, судя по формату, является именем физлица/проприетора, а не названием компании. Ни одно из наименований не удалось верифицировать по реестру: поисковый бэкенд (DuckDuckGo/searx) был недоступен на момент проверки, а публичные реестровые профили (zaubacorp, thecompanycheck, instafinancials, mca.gov.in) отдают 403/429 при прямом запросе. Поэтому CIN/LLPIN, PAN, GSTIN, дата регистрации, штат и статус MCA не установлены — null, данные не выдумывались. Выручка FY25/FY26 не найдена (аудиторской отчётности в открытом доступе не обнаружено) — null. Роль не определена (unknown). ВАЖНО: отклонять (rejected) НЕЛЬЗЯ — отсутствие подтверждения не равно несуществованию юрлица; по правилам проекта отклонение возможно только при доказанной ликвидации/банкротстве/struck off. Требуется повторная проверка с рабочим поиском и уточнение у заказчика: какое именно из пяти наименований является контрагентом, есть ли у него CIN/GSTIN, и является ли 'NEHA SAHARAN' проприетором (тогда нужен trade name и GSTIN физлица). HS 080212 (миндаль, свежий/сухой) к юрлицу не привязан — проверка HS вне рамок данной роли."
+}

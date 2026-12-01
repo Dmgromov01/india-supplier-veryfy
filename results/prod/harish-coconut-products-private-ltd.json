@@ -1,0 +1,22 @@
+{
+ "name_input": "HARISH COCONUT PRODUCTS PRIVATE LTD",
+ "declared_hs": "530500",
+ "actual_hs_list": [
+  "5305",
+  "530500",
+  "140490",
+  "560790",
+  "5602",
+  "5603",
+  "5305 (coir fibre, bales/rope/sheet)",
+  "1404.90 (coir pith / coco peat, husk chips)",
+  "5607.90 / 5609 (coir yarn, rope, twine)",
+  "5602.10 / 5603 (coir geo-textiles, needle-felt/nonwoven erosion blankets)",
+  "4602 / 4601.99 (coir pots, coir poles, mulch mats, weed-control mats)",
+  "5305.00 (raw/processed coconut fibre — declared line)"
+ ],
+ "match_status": "partial",
+ "product_summary": "Сайт harishcoconutproducts.com (2/141, Kanjampatti Pirivu, Unjavelampatti (PO), Pollachi 642 003, Tamil Nadu) — вертикально интегрированный переработчик кокосовой шелухи. Реальные товарные линии по разделам сайта: (1) Potting Soil & Substrates — coir pith / coco peat (compressed 5 kg blocks, 650 g discs, washed, buffered, rubberised, low EC / high EC), coco crush, husk chips, custom substrates, growbags; (2) Coconut Fibre — coconut fibre 150 kg compressed bales, fibre sheet, coir rope; (3) Gardening — coir pots, coir poles / extendable planter poles, mulch mats, weed-control mats; (4) Erosion Control — coir geo-textiles (base material coconut fibre, GSM 400/600/900, breadth 2.1 m, length 50 m) и продукт «Biolog». Отдельно в меню сайта присутствуют чужие бизнес-сегменты «Mattress & Bedding» и «Flexible PU Foam» — это, судя по структуре, корпоративное меню группы/партнёров, а не товарные линии данного юрлица; по ним нет ни описаний, ни спецификаций на сайте, поэтому в фактические коды не включены.",
+ "role_hint": "manufacturer",
+ "comment": "Заявленный код 530500 (кокосовое волокно, сырьё/первичная обработка) соответствует лишь одной из линий — Coconut Fibre (compressed bale, fibre sheet). Статус: partial. Фактическая номенклатура шире и включает сильно переработанную продукцию, которая по ТН ВЭД уходит из 5305: coco peat / coir pith и husk chips — 1404.90 (растительные материалы для плетения/набивки прочие) либо 2703-подобные субституты не применимы, корректнее 1404.90; coir yarn/rope — 5607.90 или 5308.90; coir geo-textiles (нетканое полотно из кокосового волокна) — 5602.10 / 5603; coir pots, poles, mulch mats, weed-control mats — 4601.99 / 4602. Ошибка декларации в узости: заявлен только сырьевой код, тогда как основной экспортный ассортимент (coco peat блоки/диски, growbags, geo-textiles) под 5305 не попадает. Отраслевая классификация «Продукты питания и FMCG» — неверна: компания работает в агро-субстратах, садоводстве и эрозионном контроле ( horticulture / coir industry), пищевой продукции на сайте нет. Признаков трейдера не обнаружено: сайт описывает собственный процесс defibring, сушки, прессования, заявляет «Vertically Integrated Process» и награду Ministry of MSME как крупнейшего экспортёра кокосовой продукции — это самопрезентация, статус manufacturer заявлен, не подтверждён независимо. Все товарные позиции выше — «заявлено, не подтверждено»: ни одна не сверена с таможенной декларацией или B/L, доступ к таможенным линиям в рамках этой проверки не осуществлялся. HS-несоответствие не является основанием для отклонения (правило 3): компания сохраняется в базе, фактический код исправляется на 5305 + 1404.90 + 5602/5603 + 4601/4602, вердикт accepted_hs_corrected. Выручка, объём экспорта, CIN/PAN — не проверялись и не публикуются (null)."
+}

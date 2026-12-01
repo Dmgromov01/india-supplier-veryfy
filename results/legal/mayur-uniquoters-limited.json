@@ -1,0 +1,18 @@
+{
+ "name_input": "MAYUR UNIQUOTERS LIMITED",
+ "legal_name": "Mayur Uniquoters Limited",
+ "cin_llpin": "L19129RJ1985PLC003529",
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": "Rajasthan",
+ "state_claimed": "",
+ "mca_status": "Active (listed public limited company; BSE 522249 / NSE MAYURUNIQ) — MCA status not directly read from MCA portal, inferred from active listing",
+ "role": "manufacturer",
+ "revenue_fy25_cr": 880,
+ "revenue_fy26_cr": 967,
+ "revenue_source": "Screener.in company page (https://www.screener.in/company/MAYURUNIQ/consolidated/) — consolidated P&L from filed annual results: FY2025 (Mar 2025) Sales 880 Cr, FY2026 (Mar 2026) Sales 967 Cr; TTM 1,063 Cr. Figures are consolidated reported revenue, not independently re-read from the audited PDF.",
+ "note": "Entity exists and is a listed manufacturer of PVC/PU-coated fabrics and synthetic leather (Screener.in profile: 400+ variants, 486 lakh m PVC + 50 lakh m PU installed capacity, plants in Rajasthan). CIN L19129RJ1985PLC003529 is the widely published CIN for this company and its structure (L = public limited, 19129 = leather/leather products industry code, RJ = Rajasthan, 1985 = incorporation year, PLC) is internally consistent, but it could NOT be re-verified against the MCA portal in this session — treat as high-confidence, not registry-confirmed. Incorporation date not retrieved (implied 1985 by CIN, not confirmed). PAN, GSTIN and GST status: NOT FOUND — zaubacorp, thecompanycheck and instafinancials all returned 403/404/landing-page only, and the company website was unreachable (DNS failure); left null rather than guessed. PAN holder type therefore also null (4th character could not be read). Registered office state Rajasthan is inferred from the CIN state code, not from a read registered-office address. Input state_claimed was empty, so no state mismatch to report. Declared HS 392112 (plates/sheets/film of polymers of vinyl chloride) and 590310 (textile fabrics coated with PVC) are consistent with the actual product line — no HS correction needed. Role: manufacturer (own plants and installed capacity, not a trader). No rejection grounds: entity exists, not struck off, not liquidated/bankrupt. Revenue figures are consolidated reported sales from filed results via Screener; FY26 is a full-year figure (Mar 2026) and should be reconciled against the audited annual report before use."
+}
