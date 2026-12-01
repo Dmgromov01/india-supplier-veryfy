@@ -1,0 +1,9 @@
+{
+ "name_input": "Ozone India Pvt ltd",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "RESEARCH NOT COMPLETED - no verifiable data obtained. Tooling failure: web_search returned 'Connection refused' (searx backend down) on both queries; Google returned only a redirect/consent interstitial; DuckDuckGo HTML returned HTTP 403 and lite.duckduckgo.com timed out; Bing returned 8 generic results about the ozone gas molecule (Wikipedia/EPA/NASA/Britannica) and ignored the quoted company name, so no company-specific page was retrieved; zaubacorp.com returned HTTP 403. Therefore NO source was read for this company and every risk field is null by rule (no invented data). Explicitly: this is NOT a clean bill of health - sanctions exposure (OFAC SDN/UN/EU/UK/BIS), Indian court cases, regulator actions, credit rating and any Russia/CIS supply evidence are all UNVERIFIED, not absent. Name ambiguity is a material risk: the input name 'Ozone India Pvt ltd' vs claimed legal name 'OZONE OVERSEAS PRIVATE LIMITED' could not be reconciled, and 'Ozone' is a common Indian brand token (e.g. multiple unrelated 'Ozone' entities), so any future hit must be matched on CIN/PAN before attribution. Per project rules this company must not be rejected on the basis of this null result - it should be re-queued for risk research once search access is restored. Recommended next sources: OFAC SDN search + EU/UK consolidated lists + BIS Entity List by exact legal name; NCLT/NCLAT and eCourts/High Court party search; IBBI/insolvency and MCA charge/ADT-1 filings; CRISIL/ICRA/CARE/India Ratings/Brickwork rating rationales; Indian trade press and customs-derived trade data for Russia/CIS destinations."
+}

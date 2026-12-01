@@ -1,0 +1,18 @@
+{
+ "name_input": "GROZ",
+ "legal_name": "GROZ ENGINEERING TOOLS PRIVATE LIMITED",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "manufacturer",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data could not be verified in this run: the web_search backend was unavailable (connection refused) and all registry aggregator pages attempted (zaubacorp.com, thecompanycheck.com, falconebiz.com, instafinancials.com company page) returned HTTP 403 or only generic site navigation without company data; Google/Bing/DDG HTML endpoints returned no usable results. Therefore CIN, PAN, GSTIN, GST status, incorporation date, registered-office state, MCA status and audited revenue FY25/FY26 are all left null - NOT invented. No rejection basis found or claimed: nothing indicates the entity is non-existent, struck off, liquidated or bankrupt, so the company is retained in the base pending re-verification. Role 'manufacturer' is a provisional classification only (the claimed name and HS codes 820770/841320/846781/850680 are consistent with hand-tool and hardware manufacturing), not confirmed from MCA NIC/object clause. Note also that the input's industry_claimed 'Металлургия и горнодобыча' (metallurgy & mining) does not match the declared HS codes, which point to hand tools, jacks, and batteries - HS mismatch is not a rejection ground per project rules; the code should be corrected to the actual one once verified. Action required: re-run with working search/registry access (MCA master data, GST public profile) to fill CIN, PAN, GSTIN, state and revenue."
+}

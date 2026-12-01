@@ -1,0 +1,17 @@
+{
+ "name_input": "M/S SUDARSHAN CHEMICAL INDUSTRIES LTD",
+ "declared_hs": "320417;320419;320619;320620",
+ "actual_hs_list": [
+  "320417",
+  "320419",
+  "320611",
+  "320619",
+  "320620",
+  "320649",
+  "321290"
+ ],
+ "match_status": "partial",
+ "product_summary": "Declared codes point to a synthetic organic colourants / inorganic pigment producer: 320417 (synthetic organic pigments and preparations based thereon), 320419 (other colouring matter of vegetable/animal origin and preparations, n.e.s.), 320619 (other colouring matter containing <80% TiO2), 320620 (pigments/preparations based on chromium compounds). This is consistent with the known profile of Sudarshan Chemical Industries Ltd as an Indian manufacturer of organic and inorganic pigments, pigment dispersions and effect/pearlescent pigments. NOTE: I could NOT open the company website (sudarshan.com returned SSL CERTIFICATE_VERIFY_FAILED on both http and https), and web_search was unavailable (searx connection refused); Wikipedia, BSE and IndiaMART all returned 429/403 blocks. Therefore the product list above is inferred from the declared HS codes and general public knowledge of the company, NOT from a page I actually read in this session. No product line is corroborated by a customs line in this research.",
+ "role_hint": "manufacturer (declared/known pigment producer; not verified in this session — no registry or customs check performed per role scope)",
+ "comment": "HS mapping assessment: the declared set 320417 / 320419 / 320619 / 320620 is internally coherent and typical for a pigments manufacturer — 320417 is the core organic-pigment heading and is the most plausible primary code. Status: partial, not exact, because (a) a pigment maker of this profile normally also ships 320611 (pigments based on TiO2, >=80% TiO2) and 320649 (other colouring matter, inorganic n.e.s.) which are absent from the declaration, and (b) 320419 is a residual 'other' heading that is often used loosely and may be a catch-all rather than a real product line. Possible missing lines to check against the actual catalogue: 320611, 320649, 321290 (pigments dispersed in non-aqueous media, in liquid/paste form — relevant if dispersions/preparations are sold), and possibly 320500 (colour lakes) if lake pigments are offered. Industry classification 'Нефтегаз и химия' (oil & gas and chemicals) is a coarse bucket; the 'oil & gas' part is a misclassification — this is a specialty chemicals / colourants business, not an upstream oil & gas supplier. No trader signs identified from available evidence, but this could not be tested (no catalogue, no GST/import-export data read). Per project rule 3, any HS mismatch is NOT a rejection ground: company is retained and the code should be corrected to the factual product mix once the catalogue is opened. IMPORTANT: every product claim here is 'заявлено, не подтверждено' — no customs line, invoice or catalogue page was actually retrieved in this session; all source URLs failed (SSL error on sudarshan.com, search backend down, 429/403 on Wikipedia/BSE/IndiaMART). Revenue, export volume, CIN/PAN: null — not researched per role scope and not public in any source I could reach."
+}

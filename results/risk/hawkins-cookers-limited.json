@@ -1,0 +1,9 @@
+{
+ "name_input": "Hawkins Cookers Limited",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "RESEARCH INCOMPLETE — no verified findings, all fields null by design (not a clean bill of health). Tooling failure: the web_search backend returned 'Connection refused' on every query for the whole session, so no news/court/sanctions searches could be run. Direct-source attempts also failed: OFAC Sanctions List Search (sanctionssearch.ofac.treas.gov) is a JavaScript application and returns no query results over plain HTTP GET; BSE India announcements API returned HTTP 403; ICRA rating search endpoint returned HTTP 404; CRISIL rating-list search returned 404. The company website (hawkinscookers.com) is live and resolves to Hawkins Cookers Limited, confirming the entity is an operating, publicly listed Indian pressure-cooker/cookware manufacturer, but its investor-relations, 'About the Company' and 'Shareholder Offer' subpages all returned HTTP 404, so no filings, litigation disclosures or rating rationales could be read. Nothing here should be read as evidence of absence: sanctions exposure (OFAC SDN, UN, EU, UK, BIS Entity List), Indian court cases with party role and status, regulator actions, credit rating with date and status, and any Russia/CIS supply evidence are all UNVERIFIED. Recommended next step: re-run with a working search backend and query (a) OFAC SDN/consolidated list and BIS Entity List by exact name, (b) NCLT/NCLAT and High Court cause lists, (c) SEBI orders and BSE/NSE corporate announcements, (d) CRISIL/ICRA/CARE/India Ratings rationales, (e) Indian trade press for Russia/CIS exports. Per project rules, no rejection is implied or recommended on this basis."
+}

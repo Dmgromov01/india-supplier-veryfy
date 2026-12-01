@@ -1,0 +1,18 @@
+{
+ "name_input": "BIMEDSTAR SCIENTIFIC PRIVATE LIMITED",
+ "legal_name": "BIMEDSTAR SCIENTIFIC PRIVATE LIMITED (as claimed; unverified)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Verification NOT completed - no registry data obtained. Tooling failures: DuckDuckGo/searx backend refused connections; zaubacorp.com, thecompanycheck.com, instafinancials.com and mca.gov.in all returned HTTP 403; Bing returned only unrelated results (no hit for 'Bimedstar' in any query). Therefore CIN, PAN, GSTIN, incorporation date, registered state, MCA status and revenue could not be confirmed from any public source and are recorded as null rather than guessed. No evidence either way on existence: the entity is NOT rejected (rejection requires proof of non-existence/strike-off/liquidation/bankruptcy, which was not obtained). Note the input itself is internally inconsistent: declared HS 902780 is a category for instruments/apparatus for physical or chemical analysis (medical/lab diagnostic equipment), while industry_claimed is 'IT и электроника' - the HS code should be treated as the factual one and the industry label corrected, per project rule 3 (HS mismatch is not a rejection ground). Also note the claimed legal name 'BIMEDSTAR SCIENTIFIC PRIVATE LTD' is a colloquial form; the MCA-registered form would be '... PRIVATE LIMITED' - needs confirmation. Role cannot be assigned without MCA/GST records. Recommend re-run when registry access is restored."
+}

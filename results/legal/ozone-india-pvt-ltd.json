@@ -1,0 +1,18 @@
+{
+ "name_input": "Ozone India Pvt ltd",
+ "legal_name": "OZONE OVERSEAS PRIVATE LIMITED (as claimed in input; not independently verified in this session)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry verification NOT completed - no data could be retrieved. Tooling failures: web_search backend returned 'Connection refused' (searx) on both queries; DuckDuckGo HTML endpoint returned HTTP 403; Google returned only a redirect/consent interstitial; Bing returned 116,000 generic results about the ozone gas molecule (O3) with zero relevant hits for the company, i.e. the query was not honoured. Direct fetches of registry aggregators were blocked or empty: zaubacorp.com 403, thecompanycheck.com 403, tofler.in 403, instafinancials.com 404, quickcompany.in 404. Consequently CIN/LLPIN, PAN (and therefore PAN holder type from the 4th character), GSTIN, GST status, incorporation date, registered-office state and MCA status are all null - NOT because they are non-public, but because no source could be read. Revenue FY25/FY26 null: no audited accounts or official filings were accessible. Role left as 'unknown' - the input name ('Ozone India Pvt ltd') does not match the claimed legal name ('OZONE OVERSEAS PRIVATE LIMITED'), and no MCA record was read to establish whether the entity is a manufacturer or trader; the declared HS codes (830130, 830160, 830241, 830242 - furniture/architectural hardware) are consistent with a hardware manufacturer/trader but this is inference only, not evidence. Per project rules no rejection is applied: absence of readable records is not proof of non-existence, strike-off, liquidation or bankruptcy. ACTION REQUIRED: re-run this company when MCA/GST lookup access is restored (e.g. mca.gov.in company master data, GST taxpayer search) before any verdict is issued."
+}
