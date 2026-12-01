@@ -1,0 +1,18 @@
+{
+ "name_input": "Shiva Enterprise",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Идентификация невозможна по доступным источникам. 'Shiva Enterprise' — крайне распространённое в Индии имя: под ним существуют десятки несвязанных фирм (sole proprietorship, partnership и private limited) в разных штатах, поэтому без адреса, города, PAN или GSTIN привязка к конкретному юрлицу была бы выдумкой. Попытки проверки: web_search вернул ошибку бэкенда (searx: Connection refused); DuckDuckGo — таймаут; Bing по запросам '\"Shiva Enterprise\" CIN GSTIN India', '\"SHIVA ENTERPRISE\" zaubacorp OR thecompanycheck OR indiafilings', '\"Shiva Enterprise\" GST number GSTIN' выдал нерелевантную выдачу (LinkedIn, вакансии) без профилей реестра; zaubacorp.com, thecompanycheck.com, instafinancials.com — HTTP 403; mca.gov.in — HTTP 403; knowyourgst.com — HTTP 500. Ни CIN/LLPIN, ни PAN, ни GSTIN, ни даты инкорпорации, ни MCA-статуса, ни выручки подтвердить не удалось — все поля null, ничего не достраивалось по догадке. Роль (manufacturer/trader) не установлена: заявленный HS 870120 (бывшие в употреблении грузовые автомобили/шасси с двигателем) не является доказательством роли. Отклонение НЕ применяется: отсутствие данных — не основание для rejected по правилам проекта (rejected только при несуществовании/ликвидации/банкротстве, что здесь не установлено и не опровергнуто). Требуется уточнение от заказчика: город/штат, GSTIN или PAN, либо ссылка на профиль IndiaMART/сайт — после этого проверка выполнима. Статус: заявлено, не подтверждено; следов поставок не проверялось (вне роли legal/registry)."
+}

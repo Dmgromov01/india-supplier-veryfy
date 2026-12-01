@@ -1,0 +1,18 @@
+{
+ "name_input": "MLA INDUSTRIES",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Идентификация не выполнена: ни один публичный реестровый источник не удалось прочитать. Ход проверки: (1) web_search (DuckDuckGo/searx) — бэкенд недоступен, 'Connection refused' на всех запросах; (2) zaubacorp.com — HTTP 403; (3) thecompanycheck.com — 404; (4) instafinancials.com — 404; (5) tofler.in/search — 404; (6) mca.gov.in Master Data — HTTP 403; (7) Google/Bing через http_get — выдача нерелевантна (поисковики игнорируют кавычки и операторы, возвращают результаты про Modern Language Association / Meat & Livestock Australia), т.е. подтвердить существование юрлица по названию не удалось. ВАЖНО по сути входных данных: в поле legal_claimed указано 'MANISHKUMAR LAXMICHAND SHAH' — это имя физлица, а не наименование юрлица; 'MLA INDUSTRIES' с высокой вероятностью является проприетаршипом/торговым наименованием (sole proprietorship) либо партнёрством, у которых CIN/LLPIN и MCA-статус отсутствуют по определению, а PAN принадлежит физлицу (4-й символ 'P' — individual). Проверить это не удалось, поэтому все поля null, а не предположения. PAN/GSTIN/CIN не выдумывались. Выручка FY25/FY26: для проприетаршипа аудиторская отчётность в открытом доступе обычно отсутствует — null. Роль: unknown (заявленный HS 350510 — декстрины/модифицированные крахмалы, клеи; по заявлению это может быть производство или торговля, но фактических данных нет). ВЕРДИКТ: НЕ отклонять — правило 3 требует доказательств несуществования/ликвидации/банкротства, а таких доказательств нет; отсутствие данных о регистрации не равно отсутствию юрлица. Статус: 'заявлено, не подтверждено', требуется повторная проверка при восстановлении доступа к реестрам (MCA Master Data, GST-портал по PAN физлица, GeM/IndiaMART-профиль с GSTIN)."
+}

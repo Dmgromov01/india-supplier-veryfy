@@ -1,0 +1,18 @@
+{
+ "name_input": "S AND T ENGINEERS PRIVATE LIMITED, UNIT-I; S&T ENGINEERS PRIVATE LIMITED; S AND T ENGINEERS PRIVATE LTD; S AND T ENGINEERS PRIVATE LIMITED; S AND T ENGINEERS PVT LTD; S & T ENGINEERS PRIVATE LIMITED; S AND T ENGINEERS PVT. LTD",
+ "legal_name": "S AND T ENGINEERS PRIVATE LIMITED (as claimed; not verified against MCA master data)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data could not be retrieved. All search/fetch channels failed during this session: web_search (searx) returned 'Connection refused' on every query; zaubacorp.com, thecompanycheck.com, mca.gov.in (MCA Master Data) and instafinancials.com returned HTTP 403/404; tofler.in returned 404 for the guessed slug; Bing/Google HTML endpoints returned only generic letter-'S' results, i.e. the exact-phrase query was not honoured. No CIN, PAN, GSTIN, incorporation date, registered-office state, MCA status or audited revenue figures could be confirmed from an official filing, so all such fields are null rather than guessed. PAN holder type cannot be derived because no PAN is public. Role is left 'unknown' - the input gives no evidence of manufacturing vs trading, and product catalogues/IndiaMART claims are explicitly out of scope for this role. Per project rules the company is NOT rejected: non-existence, strike-off, liquidation or bankruptcy was not established either way - the entity simply remains unverified. Recommended next step: re-run against MCA Master Data / GST portal when network access is restored, using the exact legal name 'S AND T ENGINEERS PRIVATE LIMITED' and the 'UNIT-I' suffix as a possible branch/unit designation rather than a separate entity."
+}

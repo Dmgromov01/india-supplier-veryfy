@@ -1,0 +1,19 @@
+{
+ "name_input": "TECHNO EXPORTS",
+ "declared_hs": "400110;530500;530810;570220",
+ "actual_hs_list": [
+  "5305.00 (coconut/coir fibre, raw — curled/machine-twisted coir fibre, coir fibre bales)",
+  "5305.00 (coir pith / coco peat — now handled by sister concerns Fibre Family / Fiber Family Products Pvt Ltd)",
+  "5602.29 / 5602.21 (rubberized coir sheets / needle felt — nonwoven, of coir)",
+  "5702.20 (coir doormats, coir matting, coir rugs — confirmed)",
+  "5702.20 / 5702.39 (jute & coir doormats, jute rugs, jute mattings)",
+  "4016.91 / 4016.99 (rubber doormats — hollow, grill, pin mats; rubber moulded coir matting)",
+  "6307.90 / 5705.00 (polypropylene mats, combination mats, coir garden articles, coir logs/geotextiles)",
+  "5307.10 / 5607.90 (coir yarn, coir rope, coir fender, manila rope fender)",
+  "4001.10 (natural rubber latex — historical line only, 1991 origin story, not in current catalogue)"
+ ],
+ "match_status": "partial",
+ "product_summary": "Kerala/Tamil Nadu (Cherthala HO; Pollachi factory) manufacturer-exporter of coir-based products since 1991. Real catalogue per technoexports.com: (1) Industrial Coir — machine-twisted/curled coir fibre, raw coconut fibre bales, rubberized coir; (2) Doormats — coir PVC-tufted, coir rope mats, traditional coir, wire-brush, coir bootscraper, rubber hollow/grill/pin mats, coir & rubber moulded matting, polypropylene mats; (3) Rugs & Carpets — coir rugs, jute rugs, mattings; (4) Others — coir fender, manila rope fender, coco peat, coir geotextiles & coir logs, coir garden articles. Coco peat business transferred to sister concerns Fibre Family / Fiber Family Products Pvt Ltd. ISO 9001:2015; claims Star Export House and multiple National Awards for export performance in curled coir and rubberized coir.",
+ "role_hint": "manufacturer_trader",
+ "comment": "HS mapping vs declared codes: 570220 — EXACT match (coir doormats/matting/rugs are the core product line, explicitly listed on site). 530500 — PARTIAL: correct for raw coir/coconut fibre and curled coir, but the declared code does not cover the company's largest value lines (rubberized coir nonwovens 5602, rubber mats 4016, coir yarn/rope 5307/5607, PP mats 6307/5705). 530810 — PARTIAL/loosely applicable: coir yarn is normally 5308.10, but the site lists coir rope/fender rather than yarn as a headline product; jute lines are rugs/mattings (5702), not yarn. 400110 — WRONG for current business: natural rubber latex appears only in the 1991 founding narrative (exported to Soviet Russia); it is absent from the present product catalogue, so this code is a legacy/historical line, not a current one. Industry misclassification: declared industry 'Нефтегаз и химия' (oil & gas / chemicals) is incorrect — this is a coir/jute/rubber textile and floor-covering manufacturer (HS ch. 53, 56, 57, 40). Trader signs: founded as a trading firm in 1991, later added own factory (Pollachi, 1994) — hence manufacturer_trader; coco-peat line is routed through sister concerns, so any coco-peat shipment under this name would be trader-side. Product lines missing from the declaration: rubberized coir sheets/nonwovens (5602), rubber doormats (4016), coir yarn/rope/fender (5307/5607), PP and combination mats (6307/5705), coir geotextiles/logs and garden articles. All product data above is from the company's own website (technoexports.com home, /about-us/, /product-category/industrial-coir/) — no customs line was available to me in this task, therefore every product line is 'заявлено, не подтверждено' at shipment level. Note: search tooling was largely unavailable during this check (DuckDuckGo 403, Bing returning unrelated results), so no third-party catalogue (IndiaMART, trade directories) could be cross-checked; the site is the sole source. Per project rules the HS mismatch is not a rejection ground — company retained, codes to be corrected to the actual mix above."
+}

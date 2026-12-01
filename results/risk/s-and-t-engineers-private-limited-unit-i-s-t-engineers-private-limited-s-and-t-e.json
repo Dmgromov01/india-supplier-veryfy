@@ -1,0 +1,9 @@
+{
+ "name_input": "S AND T ENGINEERS PRIVATE LIMITED, UNIT-I; S&T ENGINEERS PRIVATE LIMITED; S AND T ENGINEERS PRIVATE LTD; S AND T ENGINEERS PRIVATE LIMITED; S AND T ENGINEERS PVT LTD; S & T ENGINEERS PRIVATE LIMITED; S AND T ENGINEERS PVT. LTD",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "Данные не собраны: инструменты поиска были недоступны в ходе проверки. web_search (DuckDuckGo/searx) возвращал 'Connection refused' на всех запросах; прямые запросы к Bing и Google Search отдавали нерелевантную выдачу (парсер не обрабатывал кавычки/амперсанд, результаты — общие страницы про букву 'S'); indiankanoon.org и thecompanycheck.com вернули HTTP 403; lite.duckduckgo.com — таймаут. OFAC Sanctions List Search (sanctionssearch.ofac.treas.gov) — JS-приложение, прямой запрос по имени через http_get невозможен, получена только страница-оболочка без результатов поиска. Проверить списки OFAC SDN, UN, EU, UK, BIS Entity List, а также индийские судебные реестры (eCourts, NCLT, Indian Kanoon), рейтинги (CRISIL/ICRA/CARE) и сообщения о поставках в РФ/СНГ фактически не удалось. Все поля оставлены null — это означает 'не проверено / нет публичных данных в доступных источниках', а НЕ отсутствие рисков. ВАЖНО: наименование в высшей степени неоднозначно — 'S and T Engineers' / 'S&T Engineers' — распространённое индийское инженерное название, в базе, вероятно, несколько разных юрлиц (включая вариант 'UNIT-I', что указывает на многозаводскую структуру). Без CIN/PAN и адреса сопоставление с санкционными и судебными записями невозможно без высокого риска ложного срабатывания. Рекомендация: повторить проверку при восстановлении доступа к поиску и запросить у поставщика CIN, PAN, полный адрес и год регистрации. По правилу 2 проекта санкции/суды/уголовные дела в любом случае не являются основанием для отклонения — только нейтральная пометка 'есть сложности'."
+}

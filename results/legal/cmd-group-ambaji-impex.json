@@ -1,0 +1,18 @@
+{
+ "name_input": "CMD GROUP ( AMBAJI IMPEX)",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry verification could not be completed. The input is internally inconsistent and does not identify a verifiable legal entity: the 'name' field is a trade/group label ('CMD GROUP (AMBAJI IMPEX)'), while the 'legal_claimed' field contains a personal name ('SUNIDHI SHARMA'), not a company name. No CIN/LLPIN, PAN or GSTIN was supplied, and no state was claimed. Tooling failed during this session: web_search returned a backend connection error (searx: Connection refused); DuckDuckGo HTML timed out; Bing returned only irrelevant geo-mismatched results (US job listings, Range Rover trim pages) for every query; zaubacorp.com, instafinancials.com and mca.gov.in all returned HTTP 403 Forbidden; tofler.in search endpoint returned a 404 page. Therefore no exact legal entity name, CIN/LLPIN, PAN (and hence no 4th-character holder-type determination), GSTIN, GST status, incorporation date, registered-office state, MCA status or audited revenue for FY25/FY26 could be sourced. All such fields are set to null rather than guessed. Per project rules, this is NOT a rejection: absence of verifiable registry data is not evidence that the entity does not exist, is struck off, liquidated or bankrupt, so no rejected verdict is issued. Role is recorded as 'unknown' because the manufacturer/trader distinction cannot be established without filings. Note also that the declared HS codes (540211, 540490, 560490, 701912 - synthetic filament yarn, nonwovens, glass-fibre yarns) are textile/fibreglass inputs and do not match the claimed industry 'food and FMCG'; per rule 3 this is not a rejection ground and would only support an accepted_hs_corrected verdict once the entity itself is confirmed. Recommended next step: obtain the exact registered company name plus CIN or GSTIN from the supplier, then re-run verification against MCA master data and the GST taxpayer profile."
+}
