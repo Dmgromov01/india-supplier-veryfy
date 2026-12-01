@@ -1,0 +1,9 @@
+{
+ "name_input": "J S PARTNERS",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "RESEARCH NOT COMPLETED - no verifiable data obtained. Tooling failure: the web_search backend returned 'Connection refused' on every attempt (3 tries); DuckDuckGo HTML/lite endpoints timed out; Google returned HTTP 429; Bing returned a degraded/cached generic result set that ignored the query (only results about the letter 'J' and Johnson & Johnson), so it could not be used as evidence; zaubacorp.com returned HTTP 403. Consequently NOTHING could be verified for this entity: no OFAC SDN / UN / EU / UK / BIS Entity List screening result, no Indian court records (NCLT/High Court/eCourts), no regulator actions, no credit rating, and no evidence of supplies to Russia or the CIS. All fields are null because they are not public/not retrieved - none of these nulls should be read as 'clean'. Additional identification problem: 'J S PARTNERS' is a generic name with no PAN, CIN, state or address supplied, so even with working search it would be ambiguous and likely to produce false-positive matches against unrelated Indian firms. Per project rules this is NOT a rejection ground and no negative inference is drawn; the company stays in the database. Recommended next step: re-run this screening when search access is restored, and request PAN/CIN/GSTIN plus registered state from the supplier to disambiguate before any sanctions or litigation check is treated as conclusive."
+}
