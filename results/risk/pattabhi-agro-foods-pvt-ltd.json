@@ -1,0 +1,9 @@
+{
+ "name_input": "Pattabhi Agro Foods pvt ltd",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "Проверка НЕ ВЫПОЛНЕНА по техническим причинам: инструмент web_search возвращал 'Connection refused' (searx недоступен), а http_get к поисковикам (Google, Bing, DuckDuckGo HTML) отдавал либо 403, либо полностью нерелевантную выдачу (MLB standings, инструкции по записи аудио на iPhone) — то есть результаты не относятся к запросу и не могут считаться источником. Прямые попытки: zaubacorp.com — 403; indiankanoon.org — 403; предполагаемый сайт pattabhiagrofoods.com — DNS не резолвится (домен может быть иным, не подтверждено). Ни по одному из направлений (санкционные списки OFAC SDN/UN/EU/UK/BIS Entity List, индийские судебные дела, действия регуляторов и негативные новости, кредитный рейтинг, поставки в РФ/СНГ) подтверждённых данных получить не удалось. Все поля оставлены null — это означает 'не проверено / нет публичных данных в доступных источниках', а НЕ 'чисто'. Не выдумывать: никаких CIN, PAN, номеров дел, дат и рейтингов не приводится. Требуется повторный запуск проверки при работающем поиске; приоритетные источники: OFAC SDN search, UN Consolidated List, EU/UK sanctions lists, BIS Entity List, eCourts/NJDG, indiankanoon, IBBI, сайты рейтинговых агентств (CRISIL/ICRA/CARE/India Ratings), Volza/ImportGenius/ImportYeti для направлений отгрузок."
+}

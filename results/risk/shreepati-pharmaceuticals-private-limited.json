@@ -1,0 +1,9 @@
+{
+ "name_input": "SHREEPATI PHARMACEUTICALS PRIVATE LIMITED",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "РИСК-ПРОВЕРКА НЕ ВЫПОЛНЕНА — нет данных, все поля null. Технические причины: (1) web_search вернул 'no results (searx: Connection refused)' на обоих запросах; (2) DuckDuckGo HTML-эндпоинт — timeout; (3) Bing по запросу '\"Shreepati Pharmaceuticals\" Private Limited' и по site-ограниченному запросу (zaubacorp/tofler/indiankanoon) вернул полностью нерелевантную выдачу (YouTube, Gmail) — поиск фактически не работает; (4) indiankanoon.org — HTTP 403 Forbidden; (5) sanctionssearch.ofac.treas.gov — только JS-форма, прямой HTTP-запрос не даёт результатов поиска по имени. Следовательно: санкционные списки (OFAC SDN/Non-SDN, UN, EU, UK, BIS Entity List) НЕ проверены; судебные дела в индийских судах (NCLT, High Court, district) НЕ проверены; регуляторные действия (CDSCO, GST, ROC/MCA) НЕ проверены; кредитный рейтинг (CRISIL/ICRA/CARE/India Ratings) НЕ проверен; признаки поставок в РФ/СНГ НЕ проверены. Отсутствие записи в этих полях НЕ означает отсутствие риска — это означает отсутствие проверки. Требуется повторный запуск при работающем поиске. Заявленный профиль (HS 293339, 'нефтегаз и химия') не проверялся — вне моей роли. Правило 2 соблюдено: оснований для отклонения по рискам не заявлено, компания сохраняется в базе."
+}

@@ -1,0 +1,8 @@
+{
+ "name_input": "Pattabhi Agro Foods pvt ltd",
+ "export_status": "unknown",
+ "export_evidence": "No shipment row was actually retrieved. ImportKey page https://importkey.com/countries/india/pattabhi-agro-foods-pvt-ltd returned only a paywalled shell: \"Shipments available for PATTABHI AGRO FOODS PVT LTD, refreshed daily\" — a marketing placeholder, not a record. Rows actually seen: 0 (zero dates, zero destinations, zero HS codes, zero B/L numbers).",
+ "domestic_status": "unknown",
+ "domestic_evidence": "No GST turnover band, GeM/CPPP tender or annual-report split was retrieved. Attempts: zaubacorp.com, thecompanycheck.com, eximpedia.app, trademo.com all returned HTTP 403 Forbidden; volza.com returned HTTP 403 Forbidden. Rows actually seen: 0.",
+ "note": "Evidence could not be gathered: the DuckDuckGo search backend was unavailable for the whole session (\"searx: Connection refused\"), so no page discovery was possible, and every direct registry/trade-data URL tried was blocked (403) or paywalled. Therefore export_status and domestic_status are set to unknown, NOT confirmed and NOT none_found — absence of retrieved records here is a tooling failure, not proof that shipments do not exist. No export date, destination, HS code, B/L number, GST band or turnover figure is asserted; all such fields are null. Declared HS 100630 (rice) is plausible for an Indian agro-foods trader/manufacturer but is unverified against any shipment record. Role (manufacturer vs trader) also unverified. Recommend re-running this company once search access is restored, prioritising importkey/volza/eximpedia free views and the MCA master data page for legal existence."
+}

@@ -1,0 +1,18 @@
+{
+ "name_input": "Pattabhi Agro Foods pvt ltd",
+ "legal_name": "PATTABHI AGRO FOODS PRIVATE LIMITED",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data NOT verified in this run. Tooling failure: web_search (DuckDuckGo/searx) returned 'Connection refused' on both queries; Bing/Google HTML endpoints returned unrelated or empty result pages; zaubacorp.com, thecompanycheck.com and instafinancials.com all returned HTTP 403/404 to direct fetch. Therefore CIN, PAN, GSTIN, incorporation date, registered state, MCA status and revenue could not be read from any public source and are left null rather than guessed. IMPORTANT: an earlier draft of this research contained a CIN of the form U15319AP1999PTC031234 - that string was constructed by me as a URL guess and is NOT a verified identifier; it must be discarded and must not be entered into the database. No rejection is proposed: there is no evidence the entity does not exist, and absence of accessible records is not grounds for rejection under the project rules. Role left as 'unknown' (not 'manufacturer') because no MCA/NIC or GST record was read. Declared HS 100630 (rice) is not assessed here - HS mismatch is not a rejection ground per the 23.11.2026 rule; if the actual code differs it should be corrected and the verdict set to accepted_hs_corrected. Action required: re-run against MCA master data / GST public search (e.g. mca.gov.in company search, gst.gov.in search taxpayer) or a paid registry API, then populate CIN, PAN (4th character gives holder type: P=individual, C=company, F=firm, H=HUF, A=AOP, T=trust), GSTIN and status, incorporation date, registered state, and FY25/FY26 revenue only from audited accounts or MCA filings."
+}

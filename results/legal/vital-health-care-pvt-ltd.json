@@ -1,0 +1,18 @@
+{
+ "name_input": "VITAL HEALTH CARE PVT. LTD",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data could not be verified. The web_search tool returned a backend error (searx: connection refused) on all queries, and direct fetches of registry aggregators (zaubacorp.com, thecompanycheck.com, instafinancials.com) returned HTTP 403/404. Bing/Google HTML fallbacks returned only generic unrelated 'Vital' results, no Indian company record. Therefore no CIN, PAN, GSTIN, incorporation date, MCA status or revenue figure could be sourced and all such fields are left null rather than guessed. IMPORTANT NAME DISCREPANCY: the input name 'VITAL HEALTH CARE PVT. LTD' and the claimed legal name 'VITAL LABORATORIES PRIVATE LIMITED' are two different names; it is unconfirmed whether they are the same entity, a name change, or two distinct companies. No rejection is applied because non-existence/strike-off/liquidation could not be established either way - status is unverified, not rejected. Also note the declared HS 293399 (heterocyclic compounds) is inconsistent with a 'health care'/'laboratories' profile, but per project rules HS mismatch is not a rejection ground; the code should be corrected to the actual product code once the entity and its product line are confirmed. Recommended next step: manual MCA master-data lookup by exact name on mca.gov.in and GST portal search, plus a request to the supplier for its CIN/GSTIN certificate."
+}
