@@ -1,0 +1,18 @@
+{
+ "name_input": "AN INDUSTRIES",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "NOT VERIFIED - no public registry record could be retrieved. The input's 'legal_claimed' field contains a personal name (NEEL RAJESHBHAI SHAH), not a company name, which suggests this is a proprietorship/firm rather than a company; a proprietorship has no CIN/LLPIN and no MCA status, and its PAN would be an individual PAN (4th character 'P'), not a business PAN ('C' for company, 'F' for firm). None of this could be confirmed: DuckDuckGo search backend returned 'Connection refused' on all attempts, Google returned HTTP 429, Bing returned only irrelevant generic results for both the company name and the proprietor name, Zauba Corp returned HTTP 403 and Tofler returned HTTP 404. Therefore legal_name, CIN/LLPIN, PAN, GSTIN, GST status, incorporation date, registered state and MCA status are all null - not public/not retrievable in this session, NOT evidence of non-existence. Role left as 'unknown' (no evidence of manufacturing or trading activity found). Revenue FY25/FY26 null: no audited accounts or official filings located. Per project rules this entity is NOT rejected - rejection requires proof of non-existence, strike-off, liquidation or bankruptcy, and no such proof was found; absence of retrievable records is not proof. Recommended follow-up: manual lookup on the GST portal (search by trade name 'AN INDUSTRIES' + proprietor name) and on MCA/GeM/IndiaMART with the proprietor's name to establish whether a GSTIN exists and its registration state, since the input gives no state at all. Declared HS 870899 (motor-vehicle parts) is unverified against any actual GST/registration record."
+}

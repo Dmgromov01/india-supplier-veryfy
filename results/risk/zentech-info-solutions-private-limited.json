@@ -1,0 +1,9 @@
+{
+ "name_input": "ZENTECH INFO SOLUTIONS PRIVATE LIMITED",
+ "sanctions_hit": false,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "Sanctions screening: OpenSanctions consolidated dataset (sanctions + PEP + regulatory, data current as of 2026-11-30) returned 'No matching entities were found' for both 'Zentech Info Solutions' and 'Zentech' — https://www.opensanctions.org/search/?q=Zentech%20Info%20Solutions. OFAC SDN/Non-SDN list search page was reachable (lists last updated 11/23/2026) but its lookup is a JS form and could not be queried via GET, so no direct OFAC/UN/EU/UK/BIS entity-list confirmation was obtained — sanctions_hit=false is based on OpenSanctions only, not a full primary-list check. Court cases: NOT VERIFIED — indiankanoon.org returned HTTP 403 and the DuckDuckGo search backend was unreachable ('Connection refused') for every query, so no Indian court/party-role/status data could be retrieved; value left null rather than assumed clean. Credit rating: no public rating found; null (not public / not verified). Negative news and regulator actions: not verified, null — search tooling unavailable during this run. RF/CIS supply evidence: none found, but this is a null result from a failed search, not a confirmed absence; null. Company registry pages (ZaubaCorp, TheCompanyCheck) returned HTTP 403, so no ownership or filing data was obtained. Per project rules, no rejection is proposed on any of these grounds; this record is incomplete on courts, ratings and news and should be re-run when search access is restored."
+}
