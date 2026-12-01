@@ -1,0 +1,9 @@
+{
+ "name_input": "P K OVERSEAS PVT LTD",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "Проверка не завершена: ни один из целевых источников не дал результата. (1) Веб-поиск (DuckDuckGo/searx) недоступен — 'Connection refused'; повторные попытки через html.duckduckgo.com и duckduckgo.com/html — HTTP 403. (2) Bing по запросам '\"P K Overseas\" Private Limited rice exporter' и '\"PK Overseas\" OR \"P K Overseas\" private limited India zauba tofler' вернул нерелевантную выдачу (фильм PK, буква алфавита) — совпадений по компании нет, но это не доказательство отсутствия. (3) Indian Kanoon (indiankanoon.org) — HTTP 403 на обоих вариантах запроса, судебные дела не проверены. (4) MCA (search.mca.gov.in) — DNS не резолвится, реестр недоступен. (5) OFAC Sanctions List Search — только JS-форма, GET-запрос не возвращает результатов; статический файл treasury.gov/ofac/downloads/sdn.csv получен, но обрезан на 6000 символах (начало алфавитного списка, программы CUBA/SDGT), поэтому проверить наличие/отсутствие записи 'P K OVERSEAS' по нему невозможно. UN Consolidated, EU, UK OFSI, BIS Entity List не проверялись — лимит вызовов. Итог: sanctions_hit, court_cases, rating, news_risk, rf_supply = null — данных нет, НЕ означает 'чисто'. Название крайне неспецифичное (инициалы + 'Overseas'), в Индии вероятно несколько юрлиц с таким именем; без CIN/PAN/адреса однозначная идентификация невозможна, и любые найденные записи нельзя достоверно привязать к этому поставщику. Рекомендация: запросить у поставщика CIN/PAN и полный адрес, затем повторить проверку по OFAC/UN/EU/UK/BIS, Indian Kanoon и e-courts по точному юрлицу. Санкционных, судебных или регуляторных оснований для отклонения не установлено; согласно правилу 2 такие основания отклонением не являются в любом случае."
+}
