@@ -1,0 +1,9 @@
+{
+ "name_input": "MANAKSIA STEELS LTD.; MANAKSIA STEELS LTD.; MANAKSIA STEELS LIMITED",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "RISK-ONLY CHECK NOT COMPLETED — tooling failure. The web_search backend (DuckDuckGo/searx) returned 'Connection refused' on all 4 attempts, so no sanctions, court, regulator, rating or Russia/CIS-supply screening could be performed. Direct fetches: manaksia.com root page loaded and confirms Manaksia Steels Ltd is part of the Manaksia group (Kolkata-based conglomerate, listed parent Manaksia Limited, CIN L74950WB1984PLC038336, regd. office Turner Morrison Building, 6 Lyons Range, Kolkata) — this is group/identity context only, NOT a risk finding. https://www.manaksia.com/steels/ returned 404; BSE page returned only boilerplate; CRISIL ratings-list URL returned 404. All risk fields therefore set to null = NOT PUBLICLY VERIFIED IN THIS RUN, not 'clean'. No sanctions hit, court case, rating action or Russia/CIS supply record was found, but equally none was ruled out. Recommend re-running this company once search access is restored, checking: OFAC SDN/UN/EU/UK/BIS lists, NCLT/NCLAT and SEBI orders, ICRA/CRISIL/CARE rating rationales, and Indian trade-data for RF/CIS destinations. Per project rules, absence of these checks is not a rejection ground and no negative inference should be drawn."
+}

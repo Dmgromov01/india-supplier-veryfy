@@ -1,0 +1,18 @@
+{
+ "name_input": "M/S AYUROMA CENTRE",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Не удалось подтвердить существование юрлица по публичным источникам. Поиск (DuckDuckGo-бэкенд недоступен, Bing выдавал нерелевантную выдачу) по строкам \"AYUROMA CENTRE\", \"AYUROMA\" + Katiyar не дал ни одного релевантного результата; MCA (mca.gov.in), ZaubaCorp и InstaFinancials вернули 403/блокировку, поэтому CIN/LLPIN, PAN, GSTIN, дата регистрации, штат и статус MCA не установлены — null. Префикс \"M/S\" в названии типичен для проприетарной фирмы (sole proprietorship), у которой нет CIN и, как правило, нет публичной отчётности; PAN физлица-владельца (Anurag Katiyar) в открытых источниках не публикуется, поэтому pan_holder_type определить нельзя. Выручка FY25/FY26 отсутствует в аудиторской/официальной отчётности — null. Роль (manufacturer/trader) не определена: заявленный HS 330129 (эфирные масла) и отрасль \"Нефтегаз и химия\" ничем не подтверждены. ВАЖНО: отклонение НЕ применяется — отсутствие данных не равно отсутствию юрлица; статус — 'заявлено, не подтверждено', требуется запрос у поставщика копии GST-регистрации (GSTIN, legal name, trade name, адрес) и PAN, а также подтверждение фактичности отгрузок отдельной проверкой."
+}

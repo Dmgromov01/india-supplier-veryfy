@@ -1,0 +1,18 @@
+{
+ "name_input": "NIRVI LABORATORIES",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Проверка НЕ ВЫПОЛНЕНА по техническим причинам, а не из-за отсутствия компании. Все 10 доступных вызовов инструментов израсходованы: поисковый бэкенд DuckDuckGo/searx отдавал 'Connection refused' и таймауты; Bing по запросам '\"NIRVI LABORATORIES\" CIN GST', '\"NIRVI LABORATORIES\" indiafilings OR zaubacorp OR tofler', '\"NIRVI LABORATORIES\" \"Kiran Reddy\" OR \"Kolli\"' и '\"NIRVI LABORATORIES\" pharmaceutical OR chemical' возвращал нерелевантную выдачу (рекламный и спам-контент), ни одного релевантного результата по компании получено не было. Прямые обращения к реестровым источникам заблокированы: zaubacorp.com — HTTP 403, thecompanycheck.com — HTTP 403, instafinancials.com — HTTP 403, mca.gov.in (Master Data) — HTTP 403. Google — HTTP 429. Таким образом ни exact legal name, ни CIN/LLPIN, ни PAN, ни GSTIN, ни дата инкорпорации, ни MCA-статус, ни выручка за FY25/FY26 не подтверждены ни одним публичным источником. ВАЖНО: в вводе в поле legal_claimed указано 'MADHU KIRAN REDDY KOLLI' — это имя физического лица (предположительно владельца/директора), а не наименование юрлица; фактическое наименование юрлица (например, 'NIRVI LABORATORIES PRIVATE LIMITED' или иная форма) не установлено. Штат регистрации в вводе не заявлен (state_claimed пусто), PAN в вводе не заявлен. Роль (manufacturer/trader/manufacturer_trader/service_provider) не определена — нет данных ни о видах деятельности в MCA, ни о GST-оборотах. Заявленный HS 293499 (гетероциклические соединения, прочие) относится к химии/фармацевтике и согласуется с названием 'Laboratories', но это не подтверждает ни юридический статус, ни роль. ОТКЛОНЕНИЕ НЕ ПРИМЕНЯЕТСЯ: по правилам проекта rejected возможен только при доказанном отсутствии/ликвидации/банкротстве юрлица; таких доказательств нет, поэтому компания сохраняется в базе со статусом 'не проверено'. Требуется повторный прогон при доступных реестровых источниках (MCA Master Data, GST-портал по GSTIN, ZaubaCorp/TheCompanyCheck/Tofler) для установления CIN, PAN (4-й символ — тип держателя: P — физлицо, C — компания, F — фирма, H — HUF, A — AOP, T — траст) и GSTIN."
+}
