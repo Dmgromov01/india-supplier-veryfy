@@ -1,0 +1,18 @@
+{
+ "name_input": "VIHITA CHEM PVT LTD",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Реестровые данные не подтверждены. Все попытки получить первоисточник не удались: web_search вернул ошибку бэкенда (searx: connection refused), затем Google/Bing выдавали нерелевантную выдачу (автомобили/спорттовары) вместо результатов по компании; zaubacorp.com, thecompanycheck.com — HTTP 403; tofler.in и instafinancials.com — 404 по предполагаемому слагу; mca.gov.in — DNS не разрешается; indiamart.com — HTTP 429; falconebiz.com — таймаут. Ни точное юр. наименование, ни CIN, ни PAN, ни GSTIN, ни дата инкорпорации, ни штат регистрации, ни статус MCA не установлены — все поля null, ничего не выдумано. Роль определить нельзя (нет данных о видах деятельности в MCA), поэтому 'unknown', а не 'manufacturer'/'trader'. Выручка FY25/FY26 недоступна: аудиторская отчётность не найдена, поля null. Отклонение НЕ применяется: отсутствие подтверждения существования юрлица из-за недоступности реестров — не основание для rejected по правилам проекта; компания остаётся в базе как непроверенная (verification pending). Заявленный HS 290930/293339 (ароматические простые эфиры / гетероциклические соединения) не проверялся — по правилам HS не влияет на вердикт. Требуется повторная проверка при доступности MCA21 / GST-портала или коммерческих реестров (Zauba, Tofler, IndiaFilings) — желательно с указанием штата или города из первичной заявки, чтобы сузить поиск."
+}

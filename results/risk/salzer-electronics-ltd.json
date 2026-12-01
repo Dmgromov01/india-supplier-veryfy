@@ -1,0 +1,9 @@
+{
+ "name_input": "SALZER ELECTRONICS LTD",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "RISK-ONLY CHECK INCOMPLETE — no adverse finding, but also no verification. Tooling failure: DuckDuckGo search backend returned 'Connection refused' on both attempts, so no news/court/sanctions/rating search could be run. Direct fetches: OFAC Sanctions List Search page loaded (SDN list last updated 11/23/2026) but it is a JS form and cannot be queried via http_get — no name query was actually executed, therefore sanctions_hit is null, NOT 'clear'. Indian Kanoon (indiankanoon.org) failed DNS resolution — court_cases null. ICRA rating search URL returned 404; CARE Ratings entity URL returned 404; screener.in company page returned 404 — rating null. Company site root (salzerelectronics.com) loaded but returned only the title 'Electrical Switches Manufacturers, Cam Rotary Switches'; /investors/, /about-us/, /contact-us/ all 404 — no annual report, exchange filing or disclosure could be read, so no negative news, regulator action or Russia/CIS supply evidence could be assessed (rf_supply null). BSE page for scrip 517059 loaded only as a JS shell; the announcement PDF endpoint returned an empty PDF stub. No claim of sanctions exposure, litigation, rating action or RF/CIS supply is made in either direction — all fields are null because nothing public was retrievable, not because the company was cleared. Recommend re-run when search is restored, checking: OFAC SDN/consolidated list by name, BIS Entity List, EU/UK consolidated lists, NCLT/NCLAT and High Court dockets, SEBI orders, and CRISIL/ICRA/CARE/India Ratings rationales. Per project rules, any sanctions/court/criminal matter found would be noted neutrally and would not be a rejection ground."
+}
