@@ -1,0 +1,18 @@
+{
+ "name_input": "Alfaiz Enterprises",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Не удалось подтвердить существование юрлица по открытым реестровым источникам. Поисковый бэкенд (DuckDuckGo/searx) был недоступен (connection refused / timeout), Google вернул 429, Bing выдал нерелевантную выдачу без единого индийского реестрового профиля. Реестровые агрегаторы Zauba Corp и InstaFinancials отдали HTTP 403, thecompanycheck — 404 по запросу 'alfaiz-enterprises'. В результате ни точное юрлицо, ни CIN/LLPIN, ни PAN, ни GSTIN, ни дата инкорпорации, ни MCA-статус не установлены — все поля null, ничего не выдумано. Название 'Alfaiz Enterprises' / 'AL FAIZ ENTERPRISES' типично для единоличного проприетарного предприятия (sole proprietorship), у которого CIN отсутствует по определению, а PAN/GSTIN не публикуются в открытых реестрах без доступа к GST-порталу — это гипотеза, не подтверждённый факт. Выручка FY25/FY26 недоступна: для проприетарных фирм аудиторская отчётность в MCA не подаётся. Роль (manufacturer/trader) не определена. Отклонение НЕ применяется: отсутствие подтверждения существования из-за недоступности источников — не доказательство несуществования юрлица (правило 3). Требуется повторная проверка при доступном поиске и/или запрос у поставщика GSTIN и PAN для верификации на gst.gov.in и в MCA."
+}

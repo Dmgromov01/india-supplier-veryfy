@@ -1,0 +1,9 @@
+{
+ "name_input": "PMG ENGINEERING PRIVATE LIMITED; PMG ENGINEERING PRIVATE LIMIRED",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "RISK RESEARCH NOT COMPLETED - no verified data obtained. Tooling failure: the web_search backend returned 'Connection refused' on every attempt (3 tries), so no name-based screening was possible. Fallback attempts also failed: Google (HTTP 429), DuckDuckGo HTML (timeout), ZaubaCorp (HTTP 403), IndianKanoon (HTTP 403). Bing returned only generic 'PMG' results (PMG Notes, PMG advertising agency, Property Markets Group, PMG South Africa) and ignored the quoted India-specific terms, so nothing on an Indian 'PMG Engineering Private Limited' could be confirmed. OFAC Sanctions List Search page loaded but is a JavaScript form that cannot be queried via plain GET, so no SDN/Non-SDN match could be run; UN, EU, UK OFSI and BIS Entity List screens were not reachable within the call budget. Therefore: sanctions_hit, court_cases, rating, news_risk and rf_supply are all null because NOTHING IS PUBLICLY VERIFIED IN THIS SESSION - these nulls mean 'not checked', NOT 'clean'. Do not read the absence of a hit as a negative screen. Also note the input name contains a typo variant ('LIMIRED') and no PAN/CIN/state was supplied, which makes disambiguation from unrelated 'PMG' entities abroad impossible without registry data. Recommended next step: re-run screening when the search backend is restored, using MCA/ZaubaCorp/Tofler for the CIN, IndianKanoon and eCourts/NCLT for litigation, and the OFAC/UN/EU/UK consolidated lists plus BIS Entity List for sanctions; per project rules any sanctions, court or criminal findings are to be recorded neutrally as 'есть сложности' and are not rejection grounds."
+}
