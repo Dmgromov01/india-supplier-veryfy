@@ -1,0 +1,16 @@
+{
+ "name_input": "THERMET SOLUTIONS PRIVATE LIMITED",
+ "declared_hs": "903180",
+ "actual_hs_list": [
+  "903180",
+  "902780",
+  "902519",
+  "847989",
+  "852349",
+  "852380"
+ ],
+ "match_status": "partial",
+ "product_summary": "Bengaluru (Bilekahalli, Bengaluru 560076) company specialising in heat-treatment / quenching metrology. Real product lines per own website (thermetsolutions.com/products/): (1) Reference QuenchProbe — in-situ quenchant cooling-characteristics tester, hardware with patent-pending probe design; (2) Automated Inconel Quench Probe per ASTM D6200-01 / ISO 9950 / ASTM D6482-02 — temperature-measuring probe with USB data logger and temperature control; (3) InverseSOLVER — software for inverse heat-conduction problem (IHCP) boundary heat-flux estimation; (4) TmmFE_HT — thermo-mechanical-metallurgical finite-element software for steel heat-treatment simulation; (5) test rigs / equipment for standard ASTM tests, plus services: quenchant testing, probe recalibration traceable to standard oil, TTT diagram generation, metallurgical analysis, consultancy. Clients listed: American Refining Group, Witmans Advanced Fluids, Larsen & Toubro, Tamilnadu Heat Treatment and Fettling Services, NBC Bearings, Kaiser Aluminum, Caterpillar. No customs line, invoice or shipping record was found or checked in this pass — all product lines are 'заявлено, не подтверждено'.",
+ "role_hint": "manufacturer_trader",
+ "comment": "HS 903180 ('measuring or checking instruments, appliances and machines, n.e.c.') is a defensible heading for the QuenchProbe / Inconel quench probe hardware — these are temperature-measuring/checking instruments for a physical property (cooling curve) of quenchants, so 9031.80 is plausible and the declared code is NOT wrong. Match is 'partial' rather than 'exact' because the declaration covers only the hardware and omits the rest of the real product mix: (a) the probe is fundamentally a temperature-measurement device with data logging — 9025.19 (thermometers/pyrometers) or 9027.80 (physical/chemical analysis instruments) are equally arguable alternatives and the correct sub-heading cannot be settled without a customs line; (b) InverseSOLVER and TmmFE_HT are pure software — 8523.49 (software on media) or 8523.80 if downloaded, not 9031; (c) test rigs / custom equipment for ASTM D6200/D6482 testing would more likely fall under 8479.89 or 9027.80. Industry label 'IT и электроника' is a misclassification: the company is a metallurgical/heat-treatment instrumentation and engineering-consultancy firm (metallurgy + measurement instruments + simulation software), not an IT/electronics trader. Trader signs: it resells/rebrands third-party academic IP (InverseSOLVER and TmmFE_HT are stated to be developed by Prof. T.S. Prasanna Kumar, IIT Madras) and offers services alongside goods, so role is manufacturer_trader rather than pure manufacturer. Per project rule 3, no rejection on HS grounds — company is kept and the code set is corrected/expanded to 903180 + 902780 + 902519 + 847989 + 852349/852380. Note: no PAN, CIN, revenue or export data was researched in this pass (out of scope); nothing here is corroborated by a customs record, so every product line remains 'заявлено, не подтверждено'. Sources: https://thermetsolutions.com and https://thermetsolutions.com/products/ (accessed this session)."
+}

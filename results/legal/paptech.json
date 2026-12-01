@@ -1,0 +1,18 @@
+{
+ "name_input": "PAPTECH",
+ "legal_name": "PAPTECH INDIA PRIVATE LIMITED (as claimed; not verified against MCA)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data could not be verified. The web_search tool returned a backend error (searx: connection refused) on both queries; direct fetches of registry aggregators (zaubacorp.com, thecompanycheck.com, tofler.in, instafinancials.com) returned HTTP 403/404, and Google/Bing/DuckDuckGo fallbacks returned HTTP 429, timeouts or completely irrelevant results (NHL scores, MLA citation guides) — i.e. no usable search index. Therefore CIN/LLPIN, PAN, GSTIN, GST status, incorporation date, registered-office state and MCA status are all null: not public/not retrievable in this session, NOT confirmed absent. No audited accounts or official filings were located, so revenue FY25 and FY26 are null (not estimated). Role is 'unknown' — the claimed name contains 'INDIA PRIVATE LIMITED' but no MCA record was read to confirm the entity exists, its activity, or whether it is a manufacturer or trader. Per project rules, no rejection is recorded: non-existence/strike-off/liquidation/bankruptcy was NOT established, only that verification failed. Declared HS 284700 (hydrogen peroxide) is not a rejection ground and is left untouched. Recommended action: re-run verification when MCA master data / GST public search is reachable, and obtain the company's CIN or GSTIN from the supplier directly to anchor the lookup."
+}

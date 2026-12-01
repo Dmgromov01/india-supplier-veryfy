@@ -1,0 +1,18 @@
+{
+ "name_input": "LUDLOW JUTE & SPECIALITIES LTD",
+ "legal_name": "Ludlow Jute & Specialities Limited",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": "West Bengal (per company website: mill/campus at Chengail, near Kolkata, Howrah district, WB) — registry record not directly verified",
+ "state_claimed": "",
+ "mca_status": "Active — company maintains a live investor-relations section (financial results, shareholding patterns, SEBI LODR disclosures) on its own website, which implies an active listed entity; MCA master data page not retrievable (Zauba/TheCompanyCheck returned HTTP 403, search backend refused connections)",
+ "role": "manufacturer",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": "Not obtained. Audited FY25/FY26 figures were not retrievable within the tool budget: the company's financial-results page returned HTTP 404, BSE page returned only a shell, and screener.in lookup by ticker/name failed (the BSE code 526851 I tried resolves to Arex Industries Ltd, so it is NOT this company's code — do not use it). No revenue figure is asserted.",
+ "note": "Legal entity name confirmed as 'Ludlow Jute & Specialities Limited' from the company's own website (ludlowjute.com), which describes a jute mill at Chengail near Kolkata, established 1921 by Ludlow Corp. (USA), now owned/managed by the Kankaria Group, with 1.2 million sq ft of factory premises. Role: manufacturer (own mill, own product lines: hessian cloth, sacking, jute yarn, felt, tape, bags) — not a trader. Declared HS 630510 (sacks/bags of jute) is consistent with the actual product range, so no HS correction is needed. Industry claimed as 'food & FMCG' is wrong — the company is a jute/textile manufacturer; that is a classification error in the input, not a reason to reject. CIN, PAN, GSTIN, incorporation date and MCA status could NOT be verified from a primary/public registry source: web_search was unavailable (connection refused) and the aggregator pages (zaubacorp, thecompanycheck) returned HTTP 403. These fields are left null rather than guessed. No rejection grounds found: the entity demonstrably exists and operates (live website, investor disclosures, 100+ year operating history). Per project rules, shipment/customs verification is outside this role's scope and was not researched."
+}

@@ -1,0 +1,18 @@
+{
+ "name_input": "KAIZEN ENTERPRISES",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Идентификация невозможна по доступным источникам. 'KAIZEN ENTERPRISES' — не уникальное наименование: под ним в Индии существуют десятки несвязанных организаций (sole proprietorship / partnership / Pvt Ltd) в разных штатах, поэтому без PAN/GSTIN/адреса привязка к конкретному юрлицу была бы выдумкой. Попытки проверки: web_search вернул ошибку бэкенда (searx: connection refused); zaubacorp.com — HTTP 403; indiamart.com — HTTP 429; instafinancials.com — HTTP 403; thecompanycheck.com — 404; tofler.in — 404; Google — 429; Bing по запросам '\"KAIZEN ENTERPRISES\" GSTIN CIN' и '\"KAIZEN ENTERPRISES\" \"U\" CIN MCA company' выдал только общие статьи о японской концепции kaizen, ни одного реестрового профиля. Следовательно: точное юрлицо, CIN/LLPIN, PAN (и тип держателя по 4-му символу), GSTIN, статус GST, дата инкорпорации, штат регистрации и статус MCA — null (не публично доступно / не подтверждено). Штат в инпуте не заявлен (state_claimed пусто), сверять нечего. Роль: unknown — по наименованию и заявленным HS-кодам (841391, 847490, 847790, 848330 — части насосов, дробильно-измельчительного и перерабатывающего оборудования, подшипники) нельзя отнести к manufacturer или trader; каталоги и сайты по правилам проекта фактом не считаются. Выручка FY25/FY26 — null: аудированной отчётности или официальных филингов не найдено (для sole proprietorship такие данные в открытом доступе обычно отсутствуют). ВЕРДИКТ: НЕ отклонять — нет оснований из правила 3 (отсутствие данных о ликвидации/банкротстве/несуществовании не равно несуществованию юрлица). Статус: 'заявлено, не подтверждено'; следов поставок не проверялось (вне роли). Для завершения проверки нужны от поставщика: полное юрлицо, PAN, GSTIN, адрес регистрации — тогда возможна верификация по MCA/GST-порталу."
+}
