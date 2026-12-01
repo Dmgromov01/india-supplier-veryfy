@@ -1,0 +1,24 @@
+{
+ "name_input": "mectech",
+ "declared_hs": "847920",
+ "actual_hs_list": [
+  "847920",
+  "841989",
+  "842129",
+  "841940",
+  "847982",
+  "841350",
+  "841360",
+  "841990",
+  "151319",
+  "151790",
+  "382600",
+  "152200",
+  "152000",
+  "151620"
+ ],
+ "match_status": "partial",
+ "product_summary": "Официальный сайт mectech.co.in (Mectech Process Engineers Pvt. Ltd.) — не металлургия, а масложировая/олеохимическая промышленность. Реальные линейки по разделам сайта: Oil Seed Preparation (подготовка масличных семян), Oil Extraction (форпрессование/экстракция, экспеллеры), Solvent Extraction Plant, Oil & Fats Refining (continuous bleaching, continuous deodorization, physical refinery, chemical refinery, winterization, dewaxing, fractionation, palm olein to super olein), специализированные рафинации (sesame, mango kernel, cottonseed, rice bran, sunflower, soybean, corn, groundnut, hazelnut, canola), Oleo Chemical (glycerin refining, esterification, fatty acid distillation, hydrogenation, soap stock splitting, continuous saponification, fat splitting, interesterification, glycerine recovery/evaporation), Filtration (Mecklear gravity filter, vertical/horizontal pressure leaf filter, candle filter, pulse jet candle filter, self-cleaning disk filter, automatic brush filter, strainer), Bio-Diesel plant (EN 14214 / BIS 15607), Compressed Biogas, Pilot Plant, Value-added plants (bakery shortening & margarine, MCT from coconut oil & PKO, lecithin, tocotrienol, spent earth oil recovery).",
+ "role_hint": "manufacturer",
+ "comment": "HS 847920 «машины для обработки животных/растительных жиров и масел» — попадание частичное, но неполное: это лишь одна из линеек. Заявленный код покрывает экстракцию/рафинацию масел, но НЕ покрывает: (1) фильтрационное оборудование — 842129 (прочие фильтры/очистители жидкостей) и 8421xx для leaf/candle/disk-фильтров; (2) теплообменную и дистилляционную аппаратуру олеохимии (жирные кислоты, глицерин, этерификация, гидрирование) — 841940 (дистилляционные/ректификационные аппараты), 841989 (аппараты с нагревом/охлаждением прочие); (3) гомогенизаторы/мешалки/интерэстерификацию — 847982; (4) насосы и дозирование — 841350/841360; (5) части установок — 841990. Отдельно: часть номенклатуры — не машины, а продукты/полуфабрикаты, которые нельзя закрывать 847920: биодизель 382600, MCT/фракционированные жиры 1516xx, лецитин 152200, соапсток/кислоты жирные 152000/3823xx. Отраслевая классификация в заявке («Металлургия и горнодобыча») НЕ соответствует действительности — фактически пищевое/масложировое и олеохимическое машиностроение (turnkey EPC-поставщик), признаков металлургического или горного оборудования на сайте нет. Признаки трейдера: компания позиционирует себя как производитель («manufacturing of customized plant & machinery, turnkey projects»), но по сайту нельзя отделить собственное производство от закупки узлов у субпоставщиков — это заявлено, не подтверждено. Все перечисленные линейки взяты из структуры сайта mectech.co.in; ни одна позиция не сверена с таможенной строкой, поэтому фактичность отгрузок по этим кодам — заявлено, не подтверждено. Код 847920 сохраняется как базовый, требуется расширение номенклатуры; отклонение по HS не применяется (правило 3). Примечание: домен mectech.in ведёт на постороннюю фирму MecTech Solutions (Хайдарабад, аэраторы/диффузоры, mec-tech.in) — не путать с данным поставщиком."
+}

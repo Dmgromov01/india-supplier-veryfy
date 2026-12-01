@@ -1,0 +1,18 @@
+{
+ "name_input": "STDM FOOD AND BEVERAGES PVT LTD",
+ "legal_name": "STDM FOOD AND BEVERAGES PRIVATE LIMITED (as claimed in input; not independently verified)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data could NOT be verified in this session. Tooling failed: DuckDuckGo search backend returned 'Connection refused' on both queries; zaubacorp.com, thecompanycheck.com, instafinancials.com and mca.gov.in/mcafoportal all returned HTTP 403 Forbidden; tofler.in search returned a 404 page; Google returned only a redirect stub; Bing returned completely irrelevant results (unrelated YouTube/haircut/reef-tank pages) for every exact-name query, i.e. no usable index hits. Consequently no CIN, PAN, GSTIN, incorporation date, registered-office state, MCA status or audited revenue figure could be sourced. Per project rules, nothing is invented: all such fields are null. No rejection is applied - the entity is NOT shown to be non-existent, struck off, liquidated or bankrupt; the correct status is 'unverified / data not public in accessible sources', not 'rejected'. Role left as 'unknown' because no MCA business-activity or GST trade-name evidence was retrievable; the declared HS 110811 (cereal flours/groats, food processing) is consistent with the claimed 'food & FMCG' industry but is not evidence of manufacturing vs trading. Revenue FY25/FY26: null - no audited accounts or official filings were accessible. Recommended next step: manual lookup of the exact name on MCA V3 company master data and on the GST portal (search by trade name) to obtain CIN, PAN (4th character holder type) and GSTIN, then re-run this record."
+}

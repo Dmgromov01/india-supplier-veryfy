@@ -1,0 +1,8 @@
+{
+ "name_input": "EURODEC PAINTS",
+ "export_status": "unknown",
+ "export_evidence": "importkey.com/countries/india/eurodec-paints (and variant /eurodec-paint) returned only the paywalled shell: \"Join ImportKey to view the import and export data records of companies all over the world.\" — 0 shipment rows visible, no date, destination, HS code or B/L number displayed. Source counter: page claims \"Shipments available for EURODEC PAINTS\" but rows actually seen = 0.",
+ "domestic_status": "unknown",
+ "domestic_evidence": "No GST turnover band, GeM/CPPP tender or contract record retrieved. eximpedia.app and trademo.com returned HTTP 403; importgenius.com returned a JavaScript challenge; DuckDuckGo timed out and Bing returned unrelated results (currency converters / AOL pages), i.e. no usable hit for \"EURODEC PAINTS\". Rows actually seen = 0.",
+ "note": "Следов поставок не найдено — ни экспортных отгрузок, ни подтверждённых внутренних поставок в открытых источниках обнаружить не удалось. Это НЕ означает, что отгрузок не было: все четыре проверенных источника (importkey, eximpedia, trademo, importgenius) закрыты платной подпиской, 403 или JS-защитой, поэтому статус по обоим пунктам — unknown, а не none_found. Заявленное юрлицо \"HAVELI RAM BANSI LAL\" и HS 321000 (краски/лаки) ничем не подтверждены: ни одна запись не найдена, CIN/PAN/выручка/объём экспорта — null, не выдумывались. Реестры и каталоги (IndiaMART, сайт) как доказательство не учитывались. Для окончательного вердикта нужен платный доступ к таможенным данным Индии (DGFT/ICEGATE-выгрузка) или GST-выписка контрагента."
+}

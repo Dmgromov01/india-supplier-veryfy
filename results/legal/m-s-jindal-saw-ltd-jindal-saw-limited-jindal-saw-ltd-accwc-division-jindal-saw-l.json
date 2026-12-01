@@ -1,0 +1,18 @@
+{
+ "name_input": "M/S JINDAL SAW LTD.; JINDAL SAW LIMITED.; JINDAL SAW LTD.(ACCWC DIVISION); JINDAL SAW LTD; JINDAL SAW LTD.; M/S JINDAL SAW LIMITED; M/S JINDAL SAW LIMITED, KAKINADA UNIT, PEDDAPURAM; Jindal Saw Limited",
+ "legal_name": "JINDAL SAW LIMITED",
+ "cin_llpin": "L27104UP1984PLC023979",
+ "pan": "null",
+ "pan_holder_type": "null",
+ "gstin": "null",
+ "gst_status": "null",
+ "incorporation_date": "1984 (exact day/month not confirmed from a primary filing; CIN year code 1984)",
+ "state_registered": "Uttar Pradesh",
+ "state_claimed": "not stated in input",
+ "mca_status": "Active (listed on BSE:500378 and NSE:JINDALSAW; CIN quoted on own website footer, no strike-off/liquidation/insolvency indication found)",
+ "role": "manufacturer",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": 18010.0,
+ "revenue_source": "FY26: Tickertape company revenue forecast page (tickertape.in/stocks/jindal-saw-JIND) shows '2026 Current ₹18.01 Thousand cr.' = ~Rs 18,010 cr consolidated; cross-check: Screener.in consolidated quarterly sales for FY26 (Jun25 4,085 + Sep25 4,234 + Dec25 4,943 + Mar26 4,633) = Rs 17,895 cr. FY25: not captured within tool budget - null.",
+ "note": "Legal entity confirmed from the company's own website footer (jindalsaw.com): 'CIN: L27104UP1984PLC023979', Registered Office A-1, UPSIDC Industrial Area, Nandgaon Road, Kosi Kalan, Mathura District, Uttar Pradesh 281403; Corporate Office 12 Bhikaji Cama Place, New Delhi. Founded 1984 by P.R. Jindal (O.P. Jindal Group). Role = manufacturer: own site describes 16 manufacturing facilities in India and overseas producing iron & steel pipes/tubes, ductile iron pipes, seamless pipes and pellets; Screener.in profile confirms LSAW/HSAW/DI/seamless pipe and pellet manufacturing. The input's 'Kakinada Unit, Peddapuram' reference is consistent with an operating plant in Andhra Pradesh, but the registered office is in Uttar Pradesh - the input gave no state, so no mismatch can be asserted. IMPORTANT HS NOTE: declared HS 730429 (seamless line pipe/tubes of iron or steel) is broadly consistent with the company's actual seamless pipe business, but the input's industry_claimed 'IT и электроника' is factually wrong - this is an iron & steel pipe manufacturer, not IT/electronics. Per project rules this is not a rejection ground; industry field should be corrected to metallurgy/steel pipes. PAN and GSTIN could not be retrieved: zaubacorp.com returned HTTP 403, gstsearch.in and cleartax GST lookup returned 404, and searx web_search was unavailable (connection refused) during this session - recorded as null rather than guessed. PAN holder type therefore also null (cannot be derived without the PAN). No rejection: entity exists, is listed and active."
+}

@@ -1,0 +1,25 @@
+{
+ "name_input": "LEWENS LABS PVT LTD",
+ "declared_hs": "293329;293399;300490",
+ "actual_hs_list": [
+  "294200",
+  "293359",
+  "293349",
+  "293399",
+  "293499",
+  "292429",
+  "292219",
+  "292250",
+  "291819",
+  "293379",
+  "293339",
+  "293220",
+  "293410",
+  "293090",
+  "300490"
+ ],
+ "match_status": "partial",
+ "product_summary": "Сайт lewenslabs.com/products (единственный источник, прочитан 1 раз): компания — разработчик и производитель НИШЕВЫХ API (Active Pharmaceutical Ingredients) и ключевых интермедиатов, площадка GIDC Dahej, Бхаруч, Гуджарат. Заявленный портфель (Product Grade, «Commercially Available»): Acotiamide HCl Hydrate, Apremilast, Dantrolene sodium, Flupirtine Maleate, Iguratimod, Ivabradine HCl, Levodropropizine, Levonadifloxacin, Linagliptin, Mirabegron, Nadifloxacin, Olmesartan Medoxomil, Omadacycline Tosylate, Pidotimod, Relugolix, Rosuvastatin Calcium (CEP grade), Roxadustat, Silodosin, Ticagrelor, Tigecycline, Tofacitinib Citrate, Tolvaptan, Triclofos Sodium, Dotinurad, Gadobutrol, Perindopril, Resmetirom, Samidorphan, Sparsentan, Tribenoside. Отдельный список интермедиатов с CAS: Silodosin (2090120-00-4; 160969-03-9), Mirabegron (521284-19-5; 223673-34-5; 521284-21-9; 391901-45-4; 521284-22-0), Ivabradine (73942-87-7; 866783-13-3). Клиенты (заявлено на сайте): Sun Pharma, Intas, Akums, Alkem, Hetro Labs, Innova Captab, Leeford, Lupin. Готовых лекарственных форм (finished dosage) в портфеле не заявлено — только API и интермедиаты.",
+ "role_hint": "manufacturer (API/интермедиаты, собственная площадка Dahej; признаков трейдера нет — есть R&D, CAS-номера собственных интермедиатов, клиенты-фармкомпании)",
+ "comment": "СООТВЕТСТВИЕ HS: частичное. Заявленные 293329 (гетероциклы с имидазольным кольцом), 293399 (прочие гетероциклы) и 300490 (лекарственные средства, розничная упаковка) покрывают лишь часть портфеля. 293399 — корректный «остаточный» код для многих позиций (Apremilast, Tofacitinib, Linagliptin, Ticagrelor, Roxadustat, Dotinurad, Resmetirom, Samidorphan, Silodosin и др.), но требует проверки по конкретному кольцу. 293329 подходит для Olmesartan Medoxomil (имидазол) — подтверждается. 300490 НЕ подтверждается: на сайте нет ни одной готовой лекарственной формы, только API/интермедиаты; если отгрузок ГЛФ нет, код из декларации следует убрать. ПРОПУЩЕННЫЕ В ДЕКЛАРАЦИИ ЛИНИИ (требуют добавления): 294200 — Omadacycline Tosylate и Tigecycline (тетрациклины, отдельная товарная позиция 2942, не 2933/2934); 293359/293349 — Apremilast, Relugolix, Tofacitinib (пиримидин/пиридин-гетероциклы); 293499 — Levonadifloxacin, Nadifloxacin (хинолоны, содержат и гетероцикл, и галоген); 292429/292219/292250 — Pidotimod, Levodropropizine, Dantrolene sodium, Acotiamide (амиды/аминоспирты/фенолы-амины, не гетероциклы); 291819 — Rosuvastatin Calcium (фторфенол-производное, позиция 2918); 293379/293339 — Perindopril, Flupirtine, Ivabradine; 293220 — Tribenoside; 293410 — Iguratimod; 293090 — Triclofos Sodium (органо-сера); 293349 — Mirabegron (тиазол). ОТРАСЛЕВАЯ КЛАССИФИКАЦИЯ: заявленная «Нефтегаз и химия» формально не неверна (компания — химический синтез), но по сути это фармацевтическое API-производство (fine chemicals / pharma), а не нефтегаз; рекомендую уточнить отрасль до «Фармацевтика / API». ПРИЗНАКИ ТРЕЙДЕРА: не обнаружены — собственный R&D, CAS-номера интермедиатов, площадка в GIDC Dahej, клиенты-производители. ВАЖНО (правило 5): весь перечень продуктов — это КАТАЛОГ САЙТА. Таможенных/B-L записей, GST-оборотов и контрактов я не проверял (вне моей роли), поэтому фактичность отгрузок по любой из позиций — «заявлено, не подтверждено». Ни одна HS-линия не подтверждена таможенной записью. Отклонения по HS нет и быть не может (правило 3): компания сохраняется, коды корректируются на фактические."
+}
