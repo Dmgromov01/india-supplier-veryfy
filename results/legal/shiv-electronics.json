@@ -1,0 +1,18 @@
+{
+ "name_input": "Shiv Electronics",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Не подтверждено ни одного реквизита. Причина: инструмент веб-поиска (DuckDuckGo/searx) возвращал 'Connection refused' на всех запросах; резервный Bing по запросам \"Shiv Electronics\" + \"HemesH Navnit Patel\" / GSTIN выдавал только нерелевантные результаты (словарные статьи 'shiv', ресторан, Deadlock wiki) — совпадений по компании нет; zaubacorp.com отдал 403, mca.gov.in — 403, Google — 429. Входные данные противоречивы: в поле legal_claimed указано имя физлица (HEMESH NAVNIT PATEL), а не юрлицо, что типично для ИП/проприеторшипа — у такой формы нет CIN и нет аудиторской отчётности в MCA, поэтому CIN, MCA-статус, дата инкорпорации и выручка FY25/FY26 остаются null (не публичны/не применимы). PAN и GSTIN не найдены ни в одном публичном профиле — null, не выдумывались. Штат не заявлен во входных данных (state_claimed пусто), фактический штат регистрации не установлен. Роль не определена (unknown): ни производственных, ни торговых признаков подтвердить не удалось. Вердикт по правилам проекта: НЕ отклонять — отсутствие подтверждения реквизитов не является основанием для rejected (нет доказательств несуществования/ликвидации/банкротства); статус — 'заявлено, не подтверждено', требуется повторная проверка при восстановлении доступа к реестрам (MCA Master Data, GST-портал по PAN/торговому имени, GeM/IndiaMART-профиль)."
+}
