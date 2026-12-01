@@ -1,0 +1,9 @@
+{
+ "name_input": "MEDNEQ LIFE SCIENCES",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "No public risk data could be retrieved. Search tooling was degraded during this run: the DuckDuckGo/searx backend returned 'Connection refused' on all queries, Google returned HTTP 429, and Bing returned only unrelated results for the exact quoted name 'MEDNEQ LIFE SCIENCES' and for 'Medneq Life Sciences India company' — i.e. no indexed match was surfaced, which is itself a signal of a very thin or non-existent public footprint, but is NOT proof of absence. OFAC Sanctions List Search (sanctionssearch.ofac.treas.gov) was reachable but is an interactive form and returned no queryable results via plain GET, so no SDN/Non-SDN screening result was actually obtained — sanctions_hit is null, not 'clear'. No Indian court records (eCourts/NJDG), regulator actions, credit rating (CRISIL/ICRA/CARE/India Ratings), or any Russia/CIS supply evidence could be checked or found. All fields deliberately left null rather than guessed. Recommend re-running screening when search access is restored, and requesting the company's CIN/GSTIN from the client to enable registry and litigation lookups. Per project rules, absence of data is not a rejection ground."
+}

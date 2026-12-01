@@ -1,0 +1,9 @@
+{
+ "name_input": "SPECTONA EXIM LLP",
+ "sanctions_hit": false,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "RISK-ONLY SCOPE. Sanctions: no match in OpenSanctions consolidated dataset (OFAC SDN, UN, EU, UK, BIS and others aggregated), queried 2026-11-30 for both 'Spectona' and 'Spectona Exim' — result 'No matching entities were found' (https://www.opensanctions.org/search/?q=Spectona%20Exim). No separate direct OFAC/UN/EU/UK/BIS list check was possible: the web_search backend was down (connection refused) and Google returned HTTP 429. Court cases: null — could not be verified. IndianKanoon returned HTTP 403 and eCourts/NCLT were not reachable, so absence of litigation is NOT established, only unverified. Regulator actions / negative news: null — no public reporting located; Bing exact-phrase queries returned only irrelevant results, so this is a research gap, not a clean bill of health. Credit rating: null — no CRISIL/ICRA/CARE/India Ratings/Brickwork action found in accessible sources; not public or not rated. RF/CIS supply evidence: null — no customs, B-L, tender or media record of supplies to Russia or CIS found; nothing to confirm or deny. IMPORTANT CAVEAT: the entity name itself could not be independently corroborated in any accessible public source (MCA LLP name search returned HTTP 403), so the risk picture above rests on a name-string screen only and should be re-run once registry access is restored. Per project rules, no sanctions/court/criminal finding here would be a rejection ground in any case; this is a neutral risk note."
+}
