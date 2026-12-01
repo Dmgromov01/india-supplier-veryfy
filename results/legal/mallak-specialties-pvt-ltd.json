@@ -1,0 +1,18 @@
+{
+ "name_input": "MALLAK SPECIALTIES PVT LTD",
+ "legal_name": "MALLAK SPECIALTIES PRIVATE LIMITED (as claimed in input; not independently verified)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Verification NOT completed - no registry data could be retrieved. Tooling failures: the web_search backend returned 'Connection refused' on both queries; zaubacorp.com, thecompanycheck.com and instafinancials.com returned HTTP 403; tofler.in search returned a 404 page; Google returned only a redirect interstitial; Bing returned unrelated results (leftover-turkey recipes, church newsletters) for the exact-name queries; the guessed domain mallakspecialties.com does not resolve (DNS error). Consequently CIN, PAN, GSTIN, GST status, incorporation date, registered-office state, MCA status and revenue are all null - NOT verified, not 'absent'. No basis to reject: the entity was not shown to be non-existent, struck off, liquidated or bankrupt, so per the project rules it is not rejected; it is simply unverified. Role left as 'unknown' (no evidence of manufacturing plant, GST turnover or trading activity). Declared HS 320417 (synthetic organic colouring matter / pigments) is consistent with the claimed 'oil-gas & chemicals' industry, but HS is not a rejection criterion and was not checked against any actual export record. Recommended next step: re-run against MCA master data (mca.gov.in / MCA-21 'Check Company Name') and the GST taxpayer search portal once the search backend is restored, or supply the CIN/GSTIN directly."
+}

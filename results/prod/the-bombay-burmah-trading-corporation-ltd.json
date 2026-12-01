@@ -1,0 +1,21 @@
+{
+ "name_input": "The Bombay Burmah Trading Corporation Ltd",
+ "declared_hs": "090230;090240",
+ "actual_hs_list": [
+  "090240",
+  "090230",
+  "090210",
+  "090220",
+  "210690 (possible, unconfirmed)",
+  "180690 (biscuits - group/associate, unconfirmed)",
+  "0402/0406 (dairy - group/associate, unconfirmed)",
+  "8544/8536/8537 (auto electrical components - unconfirmed)",
+  "3006 (dental materials - unconfirmed)",
+  "8423 (weighing products - unconfirmed)",
+  "0602 (horticulture/live plants - unconfirmed)"
+ ],
+ "match_status": "partial",
+ "product_summary": "Own website (bbtcl.com, Tea Plantation page): 2,822 ha of tea in South India (Mudis Group, Singampatti Group incl. Oothu organic estate, Dunsandle/Nilgiri), ~8 mln kg of tea per year, described as 'manufacturers and exporters of naturally grown Organic Tea'; factories on the estates, i.e. bulk made tea, not retail-packed. Company Profile page additionally lists: tea, coffee, other plantation products, biscuit and dairy products, auto electric and white goods parts, weighing products, horticulture and landscaping services, healthcare products (dental, orthopaedic, ophthalmic). Other Business page: Electromags Automotive Products Pvt Ltd (auto electrical, ATM and white-goods components) as a division; Dental Products of India (dental materials manufacture, ~5 decades); horticulture (plants and flowers). No product-level catalogue, no HS codes and no customs lines published on the site.",
+ "role_hint": "manufacturer_trader",
+ "comment": "Declared 090230 (black tea, packed <=3 kg) and 090240 (black tea, other/bulk) are the correct family for the core business and are corroborated by the site's own description of estate factories producing ~8 mln kg of made tea annually for export - so the tea codes are plausible and consistent, but no customs line was available to me, therefore the tea volumes/export claim itself is 'заявлено, не подтверждено'. Match = partial, not exact: (1) the site describes bulk estate tea and organic tea, which points primarily to 090240 (and 090220 for organic bulk green/other), while 090230 (retail packs <=3 kg) is not evidenced by any packaging/catalogue page - the online-store link is dead (404); (2) 090210/090220 (green tea, incl. organic) are not declared although organic tea is the flagship product line; (3) the declaration covers only tea, while the company's own Company Profile lists coffee and other plantation products, biscuits, dairy, auto electrical/white-goods components, weighing products, dental/orthopaedic/ophthalmic products and horticulture - a large part of the product range is missing from the declaration. Industry label 'Продукты питания и FMCG' is only partly right: tea is an agricultural/plantation commodity (bulk B2B), and a material share of the business is industrial components and healthcare/dental materials, so the company is a diversified conglomerate holding, not an FMCG food company. Trader signs: the company is a 1863 trading house by origin (teak trade from Burma) and the profile stresses 'competency in trade'; several listed lines (biscuits, dairy, some healthcare items) appear to come via group companies/associates rather than own plants, so a manufacturer_trader role is the honest classification. Per project rules the HS mismatch is not a rejection ground: company is retained, codes corrected to the actual tea range (090240/090230/090220/090210) with the non-tea lines flagged as declared-but-unconfirmed. No registry, revenue or customs-volume research was done in this step."
+}

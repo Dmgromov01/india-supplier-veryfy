@@ -1,0 +1,15 @@
+{
+ "name_input": "MALLAK SPECIALTIES PVT LTD",
+ "declared_hs": "320417",
+ "actual_hs_list": [
+  "2915.70",
+  "2918.19",
+  "3404.90",
+  "2923.90",
+  "2909.49"
+ ],
+ "match_status": "wrong",
+ "product_summary": "Собственный сайт проверить не удалось: домен mallak.com отвечает заглушкой WordPress «not much here right now…» (http://www.mallak.com/), mallakspecialties.com не резолвится. Реальные товарные линии восстановлены только по отраслевым рыночным отчётам, где компания указана как производитель: (1) metallic stearates — стеараты металлов (Polaris Market Research, https://www.polarismarketresearch.com/press-releases/metallic-stearates-market; Articletrunk, https://www.articletrunk.com/metallic-stearate-market-size-share-growth-analysis-industry-report-by-2030/); (2) sodium allylsulfonate — аллилсульфонат натрия (Cognitive Market Research, https://www.cognitivemarketresearch.com/sodium-allylsulfonate-market-report); (3) triethylene glycol monoethyl ether — гликолевый эфир (Verified Market Reports, https://www.verifiedmarketreports.com/product/triethylene-glycol-monoethyl-ether-market/). Ни одна из этих линий не является красящим веществом/пигментом. Отдельно в каталоге Zip Leaf фигурирует «Mallak Dyechem Ltd.» (Mumbai, dyestuff/pigments/intermediates, https://www.zipleaf.in/Products/Pigments) — это ДРУГОЕ юрлицо, его пигментный профиль нельзя переносить на Mallak Specialties Pvt Ltd. Следов поставок (таможенных/B-L записей, GST-оборотов, контрактов) по этой компании в рамках продуктовой проверки не найдено — все товарные линии имеют статус «заявлено, не подтверждено» (источник — сторонние маркетинговые отчёты, а не запись отгрузки).",
+ "role_hint": "manufacturer (по отраслевым отчётам; собственного подтверждения производства/мощностей найти не удалось — заявлено, не подтверждено)",
+ "comment": "HS 320417 — синтетические органические пигменты (Pigment Yellow 13 и аналоги), это код красителей. Фактический профиль компании — олеохимия и спецхимия: стеараты металлов (HS 2915.70 — стеариновая кислота и её соли/эфиры; при поставке готовых металлических стеаратов как препаратов возможен 3404.90 или 2915.70 в зависимости от состава), аллилсульфонат натрия (органическое сульфосоединение — 2904.10/2923.90 по характеру соли сульфокислоты, точный подзаголовок требует подтверждения по ТН ВЭД/ITC-HS), гликолевые эфиры (2909.49). Совпадения с заявленным 320417 нет — статус wrong, вероятна путаница с Mallak Dyechem Ltd. (пигменты/красители, Мумбаи). Согласно правилу 3 компания НЕ отклоняется: сохраняется в базе, код исправляется на фактический, вердикт accepted_hs_corrected. Оговорка: фактические коды выведены из описаний продуктов в сторонних отчётах, а не из таможенной линии; ни экспортных, ни внутренних отгрузок по документам не подтверждено — «заявлено, не подтверждено». Отраслевая классификация «Нефтегаз и химия» неточна: это specialty chemicals / oleochemicals, не нефтегаз. Выручка, объём экспорта, PAN, CIN, штат — null, в рамках продуктовой проверки не исследовались."
+}

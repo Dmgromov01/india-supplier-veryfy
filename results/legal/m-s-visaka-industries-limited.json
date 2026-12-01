@@ -1,0 +1,18 @@
+{
+ "name_input": "M/S VISAKA INDUSTRIES LIMITED",
+ "legal_name": "Visaka Industries Limited",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "manufacturer",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data NOT verified in this run. Search backend (searx) returned 'Connection refused' for all queries; registry aggregators (zaubacorp, thecompanycheck) returned HTTP 403; Wikipedia 429; screener.in 404; moneycontrol/NSE/BSE pages returned only navigation shells without company data; company site visaka.co returned empty body. Therefore CIN, PAN, GSTIN, GST status, incorporation date, registered-office state and MCA status are all null — not public/not retrievable here, nothing invented. Legal name 'Visaka Industries Limited' is the name claimed in the input and is consistent with the listed-company name used in the input's own legal_claimed field, but was not independently confirmed against an MCA record in this run. Role 'manufacturer' is a provisional classification based on the claimed product line (fibre-cement roofing sheets / building boards, HS 6811/6809) and is not confirmed by a registry filing. Revenue FY25 and FY26: null — audited accounts / annual report could not be opened, so no figure is asserted. No rejection grounds found (no evidence of non-existence, strike-off, liquidation or bankruptcy), so the company is retained in the base. HS codes 680919/681140/681181/681182 are consistent with a fibre-cement/cement-board manufacturer, so no HS correction is flagged. Recommended follow-up: re-run with working search to pull MCA master data (CIN, incorporation date, status, registered office) and a GST public profile, plus the FY25/FY26 annual report for revenue."
+}
