@@ -1,0 +1,18 @@
+{
+ "name_input": "GLORIOUS GRAANITES",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Реестровая проверка НЕ ВЫПОЛНЕНА по техническим причинам, а не из-за отсутствия компании. Инструменты поиска в этой сессии неработоспособны: web_search вернул 'Connection refused' (searx), DuckDuckGo (html и lite) — timeout, Google — HTTP 429, TheCompanyCheck — HTTP 403, а Bing на любые запросы (в т.ч. точную строку \"GLORIOUS GRAANITES\", \"Glorious Granites\" + GSTIN/CIN/udyam) отдавал нерелевантный кэш (gloriousgaming.com, словарные статьи, районы Хайдарабада). Ни одной страницы реестра (MCA/ZAUBACORP/Tofler/IndiaFilings/GST-портал) или публичного GST-профиля получить не удалось. Поэтому exact legal entity name, CIN/LLPIN, PAN (и тип держателя по 4-му символу), GSTIN, GST status, дата инкорпорации, штат регистрации, MCA status и выручка FY25/FY26 — null: не публично доступны в рамках сессии, выдумывать запрещено. Роль — unknown (нет данных, является ли это юрлицом, ИП/proprietorship или partnership; написание 'GRAANITES' с двойной 'A' может быть опечаткой в исходных данных — требует сверки). Штат в исходных данных не заявлен (state_claimed пусто), сверять не с чем. ВАЖНО: компания НЕ отклонена — оснований для rejected (несуществование, struck off, ликвидация, банкротство) не установлено; отсутствие результатов поиска доказательством не является. Требуется повторный прогон проверки при восстановлении доступа к реестрам (MCA master data, GST-портал по торговому наименованию, Udyam-регистрация)."
+}

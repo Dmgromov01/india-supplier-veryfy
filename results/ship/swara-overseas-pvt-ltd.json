@@ -1,0 +1,8 @@
+{
+ "name_input": "Swara overseas pvt ltd",
+ "export_status": "unknown",
+ "export_evidence": "ImportKey profile page for the company exists but renders no shipment rows: \"Shipments available for SWARA OVERSEAS PRIVATE LIMITED, refreshed daily\" — this is a generic paywall boilerplate line, not a shipment record. No bill-of-lading number, date, destination or HS code was visible. Source counter: 2 ImportKey slug variants tried (swara-overseas-pvt-ltd, swara-overseas-private-limited), both resolved to a profile shell; rows actually seen: 0.",
+ "domestic_status": "unknown",
+ "domestic_evidence": "No GST turnover band, GeM/CPPP tender, contract or annual-report split was retrieved. ZaubaCorp returned HTTP 403; no public domestic-supply record was read. Rows actually seen: 0.",
+ "note": "Evidence could not be established: the DuckDuckGo/searx search backend was down for the whole session (\"Connection refused\"), so no search results were obtainable. Volza, Eximpedia and Trademo returned HTTP 403; ImportGenius returned a JavaScript challenge; ZaubaCorp returned HTTP 403. ImportKey's two slug variants both loaded only a paywalled shell with no visible shipment rows, so the existence of the profile page is NOT treated as proof of shipments. Per Rule 5, no export or domestic supply fact is asserted: следов поставок не найдено в доступных источниках, статус остаётся unknown, а не 'условно принят'. Declared HS codes 071320 (dried chickpeas) and 100630 (semi-milled/wholly milled rice) were not verified against any actual shipment line and are left as declared only. Revenue and export volume: null (not public in any source read). No CIN/PAN asserted. Recommended re-check when search backend is restored, or via paid Volza/Eximpedia view."
+}

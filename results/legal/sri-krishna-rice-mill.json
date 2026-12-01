@@ -1,0 +1,18 @@
+{
+ "name_input": "Sri krishna Rice Mill",
+ "legal_name": "SRI KRISHNA RICE MILL",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Идентификация не завершена: ни один публичный реестровый источник не удалось прочитать. Что пробовали (10 вызовов): web_search (DuckDuckGo/searx) — бэкенд недоступен, 'Connection refused'; zaubacorp.com — HTTP 403; thecompanycheck.com — только лендинг, поиск требует логина; quickcompany.in — HTTP 404; instafinancials.com — HTTP 403; google.com/search — HTTP 429; html.duckduckgo.com и lite.duckduckgo.com — таймаут; bing.com — выдаёт нерелевантные результаты про SRI International, релевантных сниппетов по индийской компании нет. ВЫВОД: CIN/LLPIN, PAN, GSTIN, дата регистрации, штат, MCA-статус и выручка НЕ подтверждены — все поля null, ничего не выдумано. Название 'Sri Krishna Rice Mill' — типовое для индийских рисовых мельниц (обычно proprietorship/partnership, без CIN), под него в Индии существует множество несвязанных единиц в разных штатах (AP, Telangana, WB, Bihar, UP), поэтому без GSTIN или адреса однозначная привязка невозможна. Роль: предположительно manufacturer (рисовая мельница), но формально unknown — не подтверждено. НЕ отклонять: оснований для rejected нет (нет данных о ликвидации/банкротстве/отсутствии юрлица), но и подтверждения существования конкретного юрлица нет. Требуется от заказчика GSTIN или полный адрес/штат для повторной проверки. HS 100630 (рис) соответствует профилю названия, но фактический код не проверялся (вне роли)."
+}

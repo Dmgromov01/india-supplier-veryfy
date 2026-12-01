@@ -1,0 +1,14 @@
+{
+ "name_input": "Kalpar Engineering Pvt. Ltd",
+ "declared_hs": "401390",
+ "actual_hs_list": [
+  "830220",
+  "871690",
+  "392690",
+  "401290"
+ ],
+ "match_status": "wrong",
+ "product_summary": "Сайт kalpar.in (https://kalpar.in/ и https://kalpar.in/products/): «Kalpar Engineering Pvt. Ltd., is among the largest castor wheel manufacturer in India. Having manufacturing base in Gujarat, India, Kalpar is producing more than 2 million castors per year including standard and custom design castor wheels» (с 1995 г.). Реальный продуктовый ряд — колёса и ролики для мебели/тележек/промышленности, 22 линейки: Air Cargo Castors, All Purpose Castors, Central Lock Castors, Dual Wheel Castors, Escalator Castors, Furniture Castors, Heavy Duty Castors, Light Duty Nylon Wheel Castors, Light Duty PU Wheel Castors, Light Duty Rubber Nylon Wheel Castors, Light Duty TPE Wheel Castors, Medium Heavy Duty Castors, OEM Castors, On Toes Castors, Plastic Moulded Castors, Scaffolding Castors, Semi MHD Castors, Sleek Castors, Speciality Castors, Spring Loaded Castors, Stainless Steel Castors. Ключевой момент: это НЕ резиновые изделия как таковые, а готовые касторы/колёсные опоры — металлическая арматура (кронштейн, вилка, подшипник) в сборе с ободом/шиной из разных материалов (нейлон, PU, TPE, резина, сталь).",
+ "role_hint": "manufacturer",
+ "comment": "HS 401390 («прочие изделия из вулканизованной резины, кроме твёрдой») — неверный код для этого профиля. Касторы в сборе классифицируются по функции/конструкции, а не по материалу колеса: 8302 20 (колёса-ролики, включая касторы, с арматурой из недрагоценных металлов) — основной корректный код; 8716 90 — части тележек/прицепов, если поставка идёт как комплектующие к тележкам; 3926 90 — если поставляются отдельные пластиковые колёса/втулки без металлической арматуры; 4012 90 — только для отдельных резиновых шин/ободьев без арматуры. Отдельные линейки (Light Duty Nylon/PU/TPE) вообще не резиновые, поэтому 401390 покрывает лишь малую часть ассортимента. Отраслевая привязка «Авиастроение и транспорт» в заявке неточна: реально это material handling / интралогистика, складская и мебельная фурнитура; «авиа» присутствует только как ниша Air Cargo Castors (аэропортовые тележки), а не как авиастроение. Признаков трейдерства на сайте нет — заявлено собственное производство в Гуджарате (2 млн касторов/год), но объёмы и отгрузки не проверялись (вне рамок этой задачи). Все коды, кроме заявленного 401390, — заявлено, не подтверждено: таможенных строк по конкретным товарам в открытых источниках не сверялось. Согласно правилу 3 компания сохраняется в базе, код исправляется на фактический, вердикт accepted_hs_corrected."
+}

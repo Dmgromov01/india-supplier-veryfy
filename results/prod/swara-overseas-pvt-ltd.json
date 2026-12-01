@@ -1,0 +1,19 @@
+{
+ "name_input": "Swara overseas pvt ltd",
+ "declared_hs": "071320;100630",
+ "actual_hs_list": [
+  "100630 (semi-milled/wholly milled rice — basmati & non-basmati)",
+  "071320 (dried chickpeas/kabuli chana — only if 'lentils/pulses' line includes chana; not named explicitly on site)",
+  "071331 / 071339 (dried beans/other dried leguminous vegetables — 'Lentils' line, exact 6-digit depends on species: 071340 lentils, 071331/071333 beans)",
+  "0904-0910 range (pepper, chillies, turmeric, cumin, coriander etc. — 'Spices' line, species not specified)",
+  "151110 / 151190 (crude/refined palm oil)",
+  "151211 / 151219 (sunflower oil)",
+  "170199 (white sugar)",
+  "071040 / 200580 (American sweet corn — frozen or prepared; site lists 'American Sweet Corn' under Import/Export)",
+  "100590 (maize, if sweet corn traded as grain)"
+ ],
+ "match_status": "partial",
+ "product_summary": "Website (swaraoverseas.com, Nagpur, Maharashtra — Plot No 25, Flat No 102 Vinayak II Apartment, Bhange Vihar, Trimurti Nagar, Nagpur 440022) presents itself as a grain and spice exporter. Named product lines on the homepage and in the footer: Basmati Rice, Non-Basmati Rice, Lentils, Spices, Premium Agri-Products, plus Palm Oil, White Sugar, Sunflower Oil, and 'American Sweet Corn' (listed under the Import/Export menu). Self-described market footprint: USA, UK, Middle East, Africa, Australia & New Zealand. No product-level detail pages were reachable (all sub-URLs returned 404), so species/variety-level HS mapping for spices and lentils cannot be pinned below HS-6.",
+ "role_hint": "trader",
+ "comment": "Declared codes 071320 (dried chickpeas) and 100630 (milled rice) are only partially corroborated. Rice (100630) is a genuine, explicitly named core line — consistent. Chickpeas (071320) are NOT named anywhere on the site: the site says 'Lentils' and 'Premium Agri-Products', which is a different HS family (071340 lentils, 071331/071333 beans). So 071320 is plausible only as an inference from a generic pulses line — status: заявлено, не подтверждено. Major declared-line gaps: the site's own headline products Palm Oil (1511), Sunflower Oil (1512), White Sugar (1701) and American Sweet Corn (0710/2005) are entirely absent from the declared HS pair — these are edible-oil and sugar chapters, a different industry segment from the declared pulses/rice pair. Industry label 'Продукты питания и FMCG' is broadly correct but too coarse: the real profile is agri-commodity trading (cereals + pulses + spices + edible oils + sugar), i.e. a multi-commodity agri-trader, not an FMCG manufacturer. Trader signs: no manufacturing plant, mill or processing facility is named anywhere on the site; the company describes itself as sourcing 'from a network of trusted suppliers' and speaks of 'Rice manufacturers & exporters' as a category rather than claiming its own mill — consistent with a trader/aggregator role, though the site also uses the phrase 'Quality Begins in Mill', which is marketing language, not evidence of ownership. No customs line, shipping bill or B-L reference is available in this review, so every product claim above is 'заявлено, не подтверждено' — the site asserts exports to USA/UK/Middle East/Africa/Australia but shows no shipment record. Per project rules the HS mismatch is NOT grounds for rejection: company is retained, declared codes should be corrected/extended to the actual traded basket (at minimum add 1511, 1512, 1701, 071340/071331, 0710/2005, and the relevant 09xx spice codes), verdict accepted_hs_corrected. Note: registry, revenue and customs-volume checks were out of scope for this review and were not performed."
+}
