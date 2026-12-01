@@ -1,0 +1,9 @@
+{
+ "name_input": "ARTEK SURFIN CHEMICALS LIMITED",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "Проверка НЕ ВЫПОЛНЕНА по техническим причинам: поисковый бэкенд (DuckDuckGo/searx) возвращал 'Connection refused' на все запросы, прямые запросы к сайту компании и к реестрам (zaubacorp) — DNS-ошибка / HTTP 403, Google — HTTP 429. Страница OFAC Sanctions List Search открылась, но это JS-форма без возможности передать запрос через http_get, поэтому фактического матчинга по SDN/Non-SDN не произведено. Ни один из пяти блоков (санкции, суды, рейтинг, негативные новости, поставки в РФ/СНГ) не подтверждён и не опровергнут. Все поля оставлены null — данные не выдумывались. Требуется повторный прогон при доступных инструментах: OFAC SDN/Consolidated (в т.ч. RUSSIA-EO14024), UN/UK/EU списки, BIS Entity List, eCourts/NCLT/NCLAT, IBBI, SEBI/RBI/CPCB действия, CRISIL/ICRA/CARE, таможенные и B/L записи по направлению РФ/СНГ. Отклонять компанию по этим данным нельзя (правило 2 и 3): отсутствие результата проверки — не основание для rejected."
+}

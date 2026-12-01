@@ -1,0 +1,18 @@
+{
+ "name_input": "BLK FERRITES PVT. LTD",
+ "legal_name": "BLK FERRITES PRIVATE LIMITED (as claimed in input; not independently verified)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "NOT VERIFIED - no registry data retrieved. Research blocked by tooling failure: the web_search tool returned 'Connection refused' on every call; direct fetches of registry aggregators were blocked or empty (zaubacorp.com and thecompanycheck.com returned HTTP 403, instafinancials.com returned HTTP 404, tofler.in returned 404 for the guessed slug); Google returned HTTP 429; DuckDuckGo timed out; Bing returned only irrelevant results for the token 'BLK' (BlackRock, blk-app dating app, BLK Cosmetics) and ignored the quoted phrase 'BLK FERRITES', so no Indian company page was surfaced. Consequently CIN/LLPIN, PAN (and its 4th-character holder type), GSTIN, GST status, incorporation date, registered-office state, MCA status and audited revenue for FY25/FY26 are all null - none of these are public in any source I was able to open, and I will not infer or fabricate them. Note: an earlier attempt to open a zaubacorp URL containing a CIN was a guess on my part and is NOT evidence of anything; that CIN is discarded and must not be used. Role is left 'unknown' because the manufacturer/trader distinction could not be established from any filing. Per project rules this company is NOT rejected: non-existence, strike-off, liquidation or bankruptcy could not be established either way, and absence of data is not grounds for rejection. HS codes 850490/850511 (parts of transformers/inductors; permanent magnets) are consistent with a ferrite-components business but were not checked against any filing, as HS verification is outside this role. ACTION REQUIRED: re-run this company when the search backend is restored, querying MCA master data by exact name 'BLK FERRITES PRIVATE LIMITED' plus GSTIN lookup on the GST portal, and pull FY25/FY26 revenue from MCA AOC-4 filings or audited accounts."
+}

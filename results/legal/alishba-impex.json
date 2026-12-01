@@ -1,0 +1,18 @@
+{
+ "name_input": "ALISHBA IMPEX",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "NOT VERIFIED - no public registry record retrieved. Tooling failure, not a negative finding: web_search backend returned 'Connection refused' on all attempts; Google and IndiaMART returned HTTP 429; ZaubaCorp returned HTTP 403; Tofler and QuickCompany had no matching page. No CIN/LLPIN, PAN, GSTIN, incorporation date, MCA status or audited revenue could be confirmed, so all such fields are null rather than guessed. The input 'legal_claimed' value 'MOHAMMAD DANISH KHAN' is a personal name, not a company legal name, and could not be matched to any registered entity; it is plausibly a proprietor name (suggesting a sole proprietorship, which would have no CIN and no MCA record - unconfirmed). No state was claimed in the input, so state comparison is not applicable. Role left as 'unknown' - the 'IMPEX' suffix and HS 7020 (other articles of glass) hint at trading/import-export activity but this is inference from the name only, not evidence. No revenue figures exist publicly for a non-verified entity; audited accounts were not located. Per project rules this company is NOT rejected: non-existence, strike-off, liquidation or bankruptcy was not established. Recommended action: re-run verification when search access is restored, checking MCA master data, the GST taxpayer search portal, and Udyam registration (for a proprietorship)."
+}
