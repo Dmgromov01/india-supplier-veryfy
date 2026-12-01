@@ -1,0 +1,18 @@
+{
+ "name_input": "Apoteca Pharma Private Limited",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data could not be verified: the web_search backend was unavailable (connection refused on all queries) and every registry/profile source attempted returned an error or no data — zaubacorp.com (HTTP 403), thecompanycheck.com (HTTP 403), instafinancials.com (HTTP 404), tofler.in (HTTP 404), mca.gov.in master-data page (HTTP 403), Google (HTTP 429), DuckDuckGo HTML (timeout), Bing (returned unrelated hotel results, no usable hits). Therefore legal_name, CIN, PAN, GSTIN, GST status, incorporation date, registered state, MCA status and revenue are all null — not public/not retrievable in this session, and none are guessed. No rejection is applied: non-existence, strike-off, liquidation or bankruptcy is NOT established, and per project rules rejection requires positive evidence of one of those. Role left as 'unknown' because no registry or filing evidence distinguishes manufacturer from trader. Note the input is internally inconsistent: the claimed legal name 'MAXIMUS COMPLETION SYSTEMS' does not match the input company name 'Apoteca Pharma Private Limited', and the declared HS code 732690 (iron/steel articles) does not match a pharma-sounding name — per rules this is NOT a rejection ground; the HS code should be corrected to the actual product once the real entity and product are confirmed. Recommend re-running verification when search access is restored, using MCA master data by CIN/name and a GST public profile lookup."
+}

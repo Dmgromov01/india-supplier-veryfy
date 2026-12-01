@@ -1,0 +1,18 @@
+{
+ "name_input": "YARAMAN COFFEE PRIVATE LIMITED; YARAMAN COFFEE PRIVATE LIMITED; NANDAN COFFEE; Yaraman Coffee Private Limited",
+ "legal_name": "YARAMAN COFFEE PRIVATE LIMITED (as claimed in input; not independently verified)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data could not be retrieved. The web_search tool returned 'Connection refused' (searx backend down) on both queries; direct fetches of Zauba Corp, TheCompanyCheck, InstaFinancials and Tofler returned HTTP 403/404, MCA master-data portal returned HTTP 403, and Bing/Google/DuckDuckGo fallbacks returned either irrelevant results (unrelated StackOverflow/YouTube pages) or HTTP 429/timeouts. Therefore CIN, PAN, GSTIN, GST status, incorporation date, registered-office state, MCA status and audited revenue for FY25/FY26 are all null - NOT verified, not 'not existing'. Per project rules, rejection is only permitted when the entity is proven non-existent/struck off/liquidated/bankrupt; no such proof was obtained, so the company is NOT rejected and remains in the database with role 'unknown' pending verification. Note also that the input bundles three different names (YARAMAN COFFEE PRIVATE LIMITED, NANDAN COFFEE, Yaraman Coffee Private Limited) - it is unconfirmed whether 'NANDAN COFFEE' is a trade name of the same legal entity or a separate proprietorship/firm; this must be resolved before any GSTIN or PAN is attributed. Declared HS 090111 (coffee, not roasted, not decaffeinated) is plausible for a coffee entity but is not a basis for any verdict here. Recommended next step: manual MCA/company-name search and GST portal lookup by the exact legal name, plus a GSTIN check for 'Nandan Coffee'."
+}

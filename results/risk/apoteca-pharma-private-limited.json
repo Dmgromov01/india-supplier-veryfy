@@ -1,0 +1,9 @@
+{
+ "name_input": "Apoteca Pharma Private Limited",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "Проверка НЕ ВЫПОЛНЕНА по существу: поисковый бэкенд (DuckDuckGo/searx) возвращал ошибку соединения, Bing отдавал нерелевантную выдачу (маркетплейсы, Spectrum, Facebook Marketplace), Google — HTTP 429, ZaubaCorp — 403, Tofler — 404, IndiaMART — 429. Ни одного первоисточника по компании получить не удалось. Санкционные списки (OFAC SDN, UN, EU, UK, BIS Entity List), судебные реестры (eCourts, NCLT), рейтинговые агентства (CRISIL/ICRA/CARE/India Ratings) и негативные новости НЕ проверены — null означает 'не установлено', а не 'отсутствует'. Отдельно фиксирую расхождение во входных данных: name='Apoteca Pharma Private Limited' (фармацевтика по названию), legal_claimed='MAXIMUS COMPLETION SYSTEMS', industry_claimed='Металлургия и горнодобыча', declared_hs=732690 (изделия из чёрных металлов) — название, заявленное юрлицо и отрасль не согласуются между собой; вероятна ошибка сопоставления карточки. Требуется повторный прогон с рабочим поиском и уточнение, какое именно юрлицо проверяется. По правилам проекта компания не отклоняется; вердикт по рискам не выносится до фактической проверки."
+}
