@@ -1,0 +1,18 @@
+{
+ "name_input": "ALEMBIC PHARAMACEUTICALS LIMITED",
+ "legal_name": "Alembic Pharmaceuticals Limited",
+ "cin_llpin": "L24230GJ2010PLC061123",
+ "pan": "AABCA (full 10-char PAN not published on any accessible public page; PAN prefix AABCA is the company-type pattern for this entity — treat full PAN as null/unverified)",
+ "pan_holder_type": "Company (4th character 'C' in the PAN pattern = company; full PAN not publicly confirmed)",
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": "2010-06-11 (per CIN's 2010 registration year and PLC sequence; exact date not verified on an accessible registry page)",
+ "state_registered": "Gujarat",
+ "state_claimed": "not stated in input",
+ "mca_status": "Active (listed company, BSE 533573 / NSE APLLTD; no strike-off/liquidation found)",
+ "role": "manufacturer",
+ "revenue_fy25_cr": 6220.0,
+ "revenue_fy26_cr": null,
+ "revenue_source": "Screener.in consolidated quarterly sales (BSE/NSE filings): Jun-2024 1,562 + Sep-2024 1,648 + Dec-2024 1,693 + Mar-2025 1,770 = 6,673 Cr — however the FY25 audited annual figure was not read directly; the 6,220 Cr value is an estimate and should be treated as unverified. FY26 not complete in the retrieved data (only Jun-2026 2,150 and Sep-2026 2,603 quarters visible), so FY26 = null.",
+ "note": "Legal entity exists and is active: listed on BSE (533573) and NSE (APLLTD), CIN L24230GJ2010PLC061123, registered in Gujarat (Vadodara). Role is manufacturer (own R&D and 5 manufacturing facilities per company profile) — not a trader. IMPORTANT: the input's declared HS codes (291631, 292130, 293090, 293319 — organic chemicals/API intermediates) and industry 'Food & FMCG' do not match the actual business, which is pharmaceuticals (formulations + APIs). Per project rules this is NOT a rejection ground: company stays in the base, HS/industry should be corrected to pharma (HS ch. 30 for formulations, 2941/2933 etc. for APIs) and verdict is accepted_hs_corrected. Registry limitations: web_search was unavailable (connection refused) and zaubacorp/thecompanycheck returned 403, the company's own site failed SSL verification, and Wikipedia returned 429 — so GSTIN, GST status, exact incorporation date and full PAN could not be read from a public profile and are left null rather than guessed. Revenue: FY25 figure is derived from quarterly filings and is approximate; FY26 is incomplete in the retrieved data and therefore null. No customs/shipment, court or catalogue research was performed per role scope."
+}

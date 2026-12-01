@@ -1,0 +1,18 @@
+{
+ "name_input": "GLORIA GEMS TRADING PRIVATE LIMITED",
+ "legal_name": "GLORIA GEMS TRADING PRIVATE LIMITED (as claimed; not verified against MCA)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data could not be retrieved. The web_search tool was down (searx connection refused) for the whole session; direct fetches of registry/profile sources failed: zaubacorp.com and thecompanycheck.com returned HTTP 403, instafinancials.com returned HTTP 404 for the slug, falconebiz.com returned HTTP 403, mca.gov.in returned HTTP 403 and search.mca.gov.in did not resolve. Google/Bing HTML fetches returned only unrelated results (the word 'Gloria' dominated), so no CIN, PAN, GSTIN, incorporation date, registered-office state, MCA status or audited revenue could be confirmed. All fields set to null per rules - nothing invented. IMPORTANT: no evidence of non-existence was found either, so the entity is NOT rejected; it stays in the database with status unverified pending a re-check when registry access is available. Two input inconsistencies to flag for the analyst: (1) declared HS 710239 is 'diamonds non-industrial, worked' (Chapter 71 - gems and jewellery), which contradicts the claimed industry 'Food products and FMCG'; per project rules this is NOT a rejection ground - the company is retained and the HS code should be corrected to the actual traded product once verified (verdict would be accepted_hs_corrected). (2) The name 'Gloria Gems Trading' is consistent with a gems/jewellery trader rather than FMCG, reinforcing that the industry_claimed field is likely wrong. Role provisionally 'unknown' - the 'Trading' in the name suggests trader, but that is a name inference, not a verified fact. No revenue figures available: no audited accounts or official filings were accessible, so FY25 and FY26 are null."
+}

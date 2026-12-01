@@ -1,0 +1,18 @@
+{
+ "name_input": "JINDAL DRUGS LTD",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data could not be verified in this session. The web_search tool returned a backend error ('searx: Connection refused') on both queries, and direct fetches of public registry aggregators (zaubacorp.com, thecompanycheck.com, instafinancials.com) returned HTTP 403/404. Bing HTML fallback returned only generic Jindal-group steel/films results and, on one query, irrelevant noise — no page confirming a legal entity named 'Jindal Drugs Private Limited' or 'Jindal Drugs Ltd' was retrieved. Therefore legal_name, CIN, PAN, GSTIN, incorporation date, MCA status and revenue are all null: NOT verified, not 'does not exist'. No rejection is applied — per project rules rejection requires positive proof of non-existence/strike-off/liquidation/bankruptcy, and absence of accessible evidence is not such proof. Note the input is internally inconsistent: name 'JINDAL DRUGS LTD' vs legal_claimed 'JINDAL DRUGS PRIVATE LIMITED' (Ltd vs Pvt Ltd are different entity types and cannot be assumed to be the same company); declared HS 151329 (fixed vegetable fats/oils, e.g. palm kernel/babassu oil fractions) is inconsistent with the claimed industry 'Food & FMCG' only loosely and with the 'Drugs' name entirely — HS must be corrected to the actual traded product once the entity is identified, per rule 3 (HS mismatch is not a rejection ground). Role left as 'unknown' because no MCA/GST record was readable. Recommended next step: re-run with working search access and query MCA master data / GST public search for both name variants, plus the state of the registered office, before any verdict."
+}

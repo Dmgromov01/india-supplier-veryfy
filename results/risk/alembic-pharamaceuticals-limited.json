@@ -1,0 +1,9 @@
+{
+ "name_input": "ALEMBIC PHARAMACEUTICALS LIMITED",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "RESEARCH NOT COMPLETED - tooling failure, no data verified. All fields null because nothing could be confirmed from a source, not because a negative check was passed. Attempts: (1) web_search (DuckDuckGo backend) returned 'Connection refused' on two queries (OFAC/BIS sanctions; Indian court cases + USFDA warning letter); (2) duckduckgo.com/html direct fetch timed out; (3) en.wikipedia.org returned HTTP 429 robot block; (4) alembicpharmaceuticals.com failed TLS certificate verification (CERTIFICATE_VERIFY_FAILED); (5) three Bing queries returned irrelevant results (SQLAlchemy 'alembic' migration tool, alembic.com causal-AI firm, alembicguitars.com) and one returned unrelated spam - no usable hits on the pharma company. Therefore sanctions exposure (OFAC SDN/UN/EU/UK/BIS), Indian court cases with party role and status, regulator actions and dated negative news, credit rating with date and status, and any evidence of supplies to Russia/CIS are ALL UNVERIFIED. No claim is made either way. Note for the desk: the record's declared industry ('Продукты питания и FMCG') and declared HS codes (291631;292130;293090;293319 - aromatic/heterocyclic organic chemicals) do not match a pharmaceutical manufacturer profile; that is outside my remit (HS/legal identity) but the mismatch is worth flagging to whoever owns those fields. Recommend re-running this company once search access is restored, or supplying a direct link to the company's investor-relations/credit-rating page and any court/regulator docket for manual review."
+}
