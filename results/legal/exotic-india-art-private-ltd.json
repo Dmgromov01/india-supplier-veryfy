@@ -1,0 +1,18 @@
+{
+ "name_input": "Exotic India Art Private Ltd",
+ "legal_name": "EXOTIC INDIA ART PRIVATE LIMITED (as claimed; not independently verified against MCA master data)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data could not be verified. Tooling failure: web_search backend returned 'Connection refused' on both queries; DuckDuckGo HTML timed out; Google returned HTTP 429; Bing returned only irrelevant dictionary/travel results for every query attempted (quoted company name, CIN, GSTIN, aggregator names). Direct fetches of registry aggregators (zaubacorp.com, thecompanycheck.com) returned HTTP 403 Forbidden. The company's own site exoticindiaart.com is reachable and is an active e-commerce business selling Indian art/statues/books, but its About Us, Contact Us and Terms of Use pages expose no CIN, PAN, GSTIN, incorporation date or registered-office address in the retrieved text, so no legal-entity identifiers can be sourced. Therefore CIN/LLPIN, PAN (and its 4th-character holder type), GSTIN, GST status, incorporation date, registered-office state and MCA status are all null - not public in anything I could retrieve, not inferred. No rejection applied: there is no evidence the entity does not exist, is struck off, liquidated or bankrupt; absence of data is not grounds for rejection under the project rules. Role left as 'unknown' - the site is a retail/e-commerce seller of third-party art and craft goods, which suggests trader rather than manufacturer, but this is an inference from a catalogue and per rule 5 catalogue content is not evidence, so it is not asserted. Revenue FY25/FY26 null: no audited accounts or official filings were retrievable; no figures invented. Note also that the declared HS 940330 (wooden furniture for offices) does not match the observed product range (statues, paintings, books, jewellery, textiles) - per rule 3 this is not a rejection ground; the code should be corrected to the actual goods if the company is retained. Recommend re-running this company once search/registry access is restored, or supplying the CIN directly."
+}

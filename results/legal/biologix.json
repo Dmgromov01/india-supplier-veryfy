@@ -1,0 +1,18 @@
+{
+ "name_input": "BIOLOGIX",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Идентификация невозможна по доступным источникам. Входные данные содержат только бренд-строку 'BIOLOGIX' без юрлица, PAN, GSTIN и штата; declared_hs 300215 (иммунологические продукты, расфасованные) не соответствует заявленной отрасли 'Нефтегаз и химия' — это несоответствие HS, но оно НЕ является основанием для отклонения (правило 3), код подлежит исправлению на фактический после идентификации компании. Поиск: web_search (DuckDuckGo/searx) недоступен — 'Connection refused'; zaubacorp.com и thecompanycheck.com отдают HTTP 403; instafinancials 404; Google 429; DuckDuckGo HTML — timeout. Bing по запросам '\"BIOLOGIX\" India CIN GST', '\"Biologix\" \"Private Limited\" India CIN GST', '\"Biologix\" site:zaubacorp.com' выдал только неиндийские структуры (Biologix USA Inc., Biologix Group Limited (Китай), Biologix Solutions LLC (США), BioLogix Systems Corp. (США), Biologix Pharma (Ближний Восток), Alpha Biologix (Майами), Apex Biologix) — ни одного индийского юрлица с CIN/GSTIN не найдено. Возможные индийские кандидаты по названию (Biologix Healthcare / Biologix India и подобные) НЕ подтверждены — не выдумываю CIN, PAN, GSTIN, дату инкорпорации, штат, статус MCA, выручку FY25/FY26 (все null, данных нет). Вердикт: НЕ отклонён — отсутствие подтверждения существования юрлица по имени-бренду не равно доказательству несуществования (правило 3 требует доказанного отсутствия/ликвидации/банкротства). Требуется от заказчика точное юрлицо, PAN или GSTIN либо ссылка на профиль IndiaMART/GST-портал для повторной проверки. Роль: unknown (трейдер/производитель не установлено). Следов поставок не проверялось — вне рамок роли (legal/registry only)."
+}

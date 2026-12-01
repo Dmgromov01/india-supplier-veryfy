@@ -1,0 +1,18 @@
+{
+ "name_input": "FORECH MINING",
+ "legal_name": "FORECH MINING & CONSTRUCTION INTERNATIONAL LLP (as claimed in input; not independently verified)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry verification NOT completed - no data retrieved. Tooling failed during this run: web_search backend returned 'Connection refused' on both queries; zaubacorp.com, thecompanycheck.com, instafinancials.com and falconebiz.com all returned HTTP 403 Forbidden to direct fetches; quickcompany.in returned 404; Google returned HTTP 429; DuckDuckGo HTML endpoint timed out; Bing returned unrelated/cached results (YouTube, calculator pages) with no usable snippets for the query. Consequently LLPIN, PAN, GSTIN, GST status, incorporation date, registered-office state, MCA status and audited revenue (FY25/FY26) could NOT be confirmed from any public source and are recorded as null rather than guessed. No rejection is applied: there is no evidence the entity does not exist, and per project rules non-existence/strike-off/liquidation/bankruptcy is the only rejection ground - absence of data is not a rejection ground. Role left as 'unknown' pending verification. Note on the input: the claimed name is an LLP, so the identifier to look for is an LLPIN (format AAA-9999), not a CIN; the claimed HS code 400821 (rubber/vulcanised rubber plates, sheets and strip) is inconsistent with the claimed industry 'oil & gas and chemicals' and with a mining/construction-equipment name - per rules this is NOT a rejection ground, the HS code should be corrected to the actual product on verification. Action required: re-run registry lookup (MCA master data / GST public search) when search tooling is available, and obtain audited FY25/FY26 accounts before any revenue figure is entered."
+}

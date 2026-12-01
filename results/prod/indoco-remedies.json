@@ -1,0 +1,18 @@
+{
+ "name_input": "INDOCO REMEDIES",
+ "declared_hs": "293329;294200",
+ "actual_hs_list": [
+  "30049099",
+  "30041090",
+  "30042090",
+  "30043990",
+  "30045090",
+  "29332990",
+  "29349990",
+  "29420090"
+ ],
+ "match_status": "partial",
+ "product_summary": "Indoco Remedies Ltd — fully integrated pharma company, own description on indoco.com: 'engaged in the manufacturing and marketing of Formulations (Finished Dosage Forms) and Active Pharmaceutical Ingredients (APIs)'. Confirmed product lines from the site's own news/disclosure feed: oral solid dosage forms (tablets — Rivaroxaban Tablets USP 2.5/10/15/20 mg, Allopurinol Tablets USP 200 mg, Ticagrelor film-coated tablets, Brivaracetam Oral Solution 10 mg/mL, Lacosamide Oral Solution USP 10 mg/mL), sterile/ophthalmic products (Goa Plant II sterile facility, ophthalmic division transferred to Sunways India), and APIs manufactured at the Patalganga API facility. Therapeutic areas visible in the feed are cardiovascular (rivaroxaban, ticagrelor), CNS/antiepileptic (brivaracetam, lacosamide) and ophthalmic — i.e. heterocyclic APIs and their finished dosage forms.",
+ "role_hint": "manufacturer",
+ "comment": "Источник: https://www.indoco.com/ (главная страница, разделы Business → APIs / FDFs, лента новостей и одобрений ANDA). Сайт — производитель, признаки трейдера отсутствуют: собственные заводы (Goa Plant I/II, Baddi Plant III, API-площадка Patalganga), инспекции UK-MHRA, Malta Medicines Authority, EU GMP, USFDA EIR. Соответствие HS: частичное. Заявленный 293329 (гетероциклические соединения, содержащие имидазольное кольцо) и 294200 (прочие органические соединения) покрывают только API-часть и не покрывают главный товарный поток — готовые лекарственные формы (ГЛФ), которые по ТН ВЭД идут в товарной позиции 3004 (медикаменты в дозированном виде). Фактические коды: 3004xx (таблетки, растворы для приёма внутрь, стерильные и офтальмологические препараты) — основной экспорт; 2933xx/2942xx — только для API-направления. Оговорка: конкретная номенклатура API (перечень молекул) на сайте в открытом доступе не опубликована — страницы /products/apis и /business/apis вернули 404/timeout, поэтому точная привязка 293329 vs 293499 vs 294200 к отдельным молекулам — 'заявлено, не подтверждено'. Ни одна строка не подтверждена таможенной записью в рамках этой проверки (объёмы и отгрузки не исследовались по условиям роли). Отраслевая классификация 'Нефтегаз и химия' — некорректна: компания фармацевтическая (ГЛФ + API), корректная отрасль — 'Фармацевтика'. Вердикт по правилу 3: HS-несоответствие не является основанием для отклонения — компания сохраняется в базе, код исправляется на фактический (3004xx как основной + 2933xx/2942xx для API), статус accepted_hs_corrected."
+}
