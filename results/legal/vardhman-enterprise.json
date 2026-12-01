@@ -1,0 +1,18 @@
+{
+ "name_input": "Vardhman Enterprise",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry verification NOT completed - no data could be retrieved, all fields null. Tooling failure: web_search backend returned 'Connection refused' on every query; zaubacorp.com, instafinancials.com and tofler.in returned HTTP 403; thecompanycheck.com search page returned only marketing content with no result rows; Google returned a redirect/consent page; Bing returned unrelated results (AVA/Advanced Vehicle Assemblies, Pandora) for the exact-phrase queries, i.e. no usable hit. 'Vardhman Enterprise' is a very common Indian trade name (multiple proprietorships/partnerships across states), so without a GSTIN, PAN, city or state in the input it cannot be disambiguated to a single legal entity. No CIN/LLPIN, PAN, GSTIN, incorporation date, MCA status or audited revenue is asserted because none was seen on a public source. Per project rules the company is NOT rejected: non-existence, strike-off, liquidation or bankruptcy was not established - the entity simply remains unverified. Role left as 'unknown' (no evidence of manufacturing plant or trading activity located). Revenue FY25/FY26 null - no audited accounts or official filings accessed. Recommended next step: obtain the supplier's GSTIN or PAN (or registered state/city) from the counterparty and re-run verification; a 15-character GSTIN would immediately confirm state of registration, PAN holder type (4th character of embedded PAN) and GST status via the GST portal."
+}
