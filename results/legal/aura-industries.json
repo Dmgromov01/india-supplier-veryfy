@@ -1,0 +1,18 @@
+{
+ "name_input": "Aura Industries",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Идентификация невозможна по доступным источникам. Входные данные содержат только торговое имя 'Aura Industries' без CIN/PAN/GSTIN и без штата; это имя используется множеством несвязанных индийских фирм (в т.ч. единоличных), поэтому привязка к конкретному юрлицу не установлена. Все попытки доступа к реестровым источникам не удались: zaubacorp.com — HTTP 403, tofler.in — HTTP 403, falconebiz.com — HTTP 403, mca.gov.in (Master Data) — HTTP 403, thecompanycheck.com / quickcompany.in / instafinancials.com — HTTP 404 по запрошенным путям; поисковый бэкенд DuckDuckGo недоступен (connection refused), Bing/Google вернули только нерелевантные результаты по потребительскому бренду 'Aura'. Ни один реестровый факт (юрлицо, CIN, PAN, GSTIN, дата регистрации, штат, статус MCA, выручка) не подтверждён — все поля null, ничего не выдумано. Вердикт НЕ rejected: несуществование/ликвидация/банкротство не установлены, а отсутствие подтверждения не является основанием для отклонения. Требуется от заказчика уточнение: CIN или GSTIN либо штат регистрации и полное юрлицо, после чего проверку можно завершить. Роль (manufacturer/trader) не определена — null/unknown. Выручка FY25/FY26 не найдена в аудированной отчётности или официальных подачах — null."
+}

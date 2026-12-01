@@ -1,0 +1,18 @@
+{
+ "name_input": "AMITEX ENGINEERING SERVICES PRIVATE LIMITED; AMITEX AGRO PRODUCT PVT. LTD. UNIT II; Amitex Agro Product Private Limited",
+ "legal_name": "AMITEX AGRO PRODUCT PRIVATE LIMITED",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data could not be verified in this session. The web_search tool returned a backend error (searx: connection refused) on both queries, and direct fetches of registry aggregators (zaubacorp.com, thecompanycheck.com, instafinancials.com) returned HTTP 403; Google returned HTTP 429 and DuckDuckGo (html/lite endpoints) timed out. Bing returned only irrelevant results, so no CIN, PAN, GSTIN, incorporation date or MCA status could be confirmed from a public source. Nothing is asserted or invented: all registry fields are null. IMPORTANT — the input bundles three different names: 'AMITEX ENGINEERING SERVICES PRIVATE LIMITED', 'AMITEX AGRO PRODUCT PVT. LTD. UNIT II' and 'AMITEX AGRO PRODUCT PRIVATE LIMITED'. These are likely two distinct legal entities (an engineering-services company and an agro-products company, the latter with a Unit II), so the legal entity must be split and each verified separately before any verdict. No rejection is proposed: non-existence, strike-off, liquidation or bankruptcy is NOT established — the entity simply remains unverified. Declared HS codes 152000 and 292320 are mutually inconsistent (edible fats/oils vs. quaternary ammonium salts/lecithins-type chemicals) and cannot be reconciled without the actual product list; per project rules this is not a rejection ground and the code should be corrected to the factual one once the product is known. Role is left 'unknown' rather than guessed as manufacturer or trader. Revenue FY25/FY26: no audited accounts or official filings were accessible, so null. Recommended next step: re-run with a working search backend or MCA/GST portal access, and query each of the two entity names separately."
+}

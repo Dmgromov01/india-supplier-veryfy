@@ -1,0 +1,19 @@
+{
+ "name_input": "LINIT EXPORTS PRIVATE LIMITED",
+ "declared_hs": "731815;731816;732599",
+ "actual_hs_list": [
+  "731815 (screws/bolts of iron or steel, threaded — SS fasteners)",
+  "731816 (nuts of iron or steel, threaded — SS fasteners)",
+  "731822 (other washers of iron or steel — SS fasteners, likely present, not itemised on site)",
+  "730729 / 730722 (SS pipe fittings — butt-weld/threaded tube fittings, other stainless steel)",
+  "841391 (parts of pumps)",
+  "848190 (parts of valves/taps)",
+  "732599 (other cast articles of iron or steel — investment castings, non-malleable)",
+  "732619 (other forged/stamped articles of iron or steel — machined forgings)",
+  "848310 / 848390 (turned shafts and transmission parts — CNC turned components, code depends on end use)"
+ ],
+ "match_status": "partial",
+ "product_summary": "Site linitindia.com lists product lines: Pump Components, Valve Components, Pipe Fittings, CNC Turned Components, Precision Turned Components, Stainless Steel Fasteners, Rubber Moulded Parts, Ring Rolling; plus SS Investment Casting, SS Fitting, Precision Machining, Machined Forgings, CNC/VMC Machining, Sourcing/Procurement/Logistics. Milestones page states origin as 'Merchant Exports of SS Fasteners, Castings, Forgings & Garments (Apparel)' (1998-2001), then in-house SS fastener manufacturing by outsourcing (2004-2006), 1st CNC machine (2006), investment casting foundry acquired at Solapur (2013-2014), acquisition of Shalaka Shafts Pvt Ltd Nashik (2021), new foundry under construction at Solapur (2025). Self-described as 'machined component manufacturing organization' (EHS/OHS policy on mylinit4.com). Declared codes 731815/731816/732599 cover only the threaded SS fasteners and non-malleable cast articles — i.e. roughly 2 of 8+ product lines.",
+ "role_hint": "manufacturer_trader — own CNC/VMC machining plants (Rajkot, Vasai/Mumbai, Solapur, Nashik, Wada/Hamrapur) and an investment-casting foundry, but the site's own milestone history starts as 'merchant exports' and the vision statement calls it an 'Engineering Goods Supply & Procurement Company'; sourcing/procurement/logistics is a listed service line, so a trading/sourcing component is documented by the company itself.",
+ "comment": "HS mapping: PARTIAL. 731815 and 731816 are correct and corroborated by the site's 'Stainless Steel Fasteners' line (screws/bolts and nuts). 732599 is plausible for the investment-casting foundry (Solapur) but the site does not state the castings are non-malleable iron/steel vs. stainless steel investment castings — if they are stainless steel investment castings, 732599 would be wrong and the correct heading would be 7325 sub-line for stainless (still 7325 family) or, for machined finished parts, the parts headings of the end machine. Under Rule 3 this is not a rejection ground; the code set should be corrected/expanded, verdict accepted_hs_corrected. Missing from the declaration: pipe fittings (7307), pump parts (841391), valve parts (848190), machined forgings (732619), CNC turned components (8483xx depending on end use), rubber moulded parts (4016), ring rolling (7326/8482 depending). Industry classification 'Строительство и DIY' (Construction & DIY) is a MISCLASSIFICATION: the company is an engineering/auto-tractor-pump-valve component manufacturer and exporter (Tier 1 supplier to New Holland Tractors/CNH per its own milestones), not a construction/DIY supplier. Trader signs: 'Merchant Exports' origin, 'Supply & Procurement Company' vision, and a Sourcing/Procurement/Logistics service line — mixed manufacturer-trader profile. All product lines above are 'заявлено, не подтверждено': they come from the company's own website menu and milestone text, not from any customs line; no shipment record was checked in this task (out of scope). No PAN/CIN or revenue data researched here — null by design."
+}
