@@ -1,0 +1,18 @@
+{
+ "name_input": "RRK Cotton India Pvt Ltd",
+ "legal_name": "R R K COTTON'S INDIA PRIVATE LIMITED (as claimed in input; not independently verified)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data could not be verified. The web_search tool was unavailable (searx connection refused) for the whole session; direct fetches of zaubacorp.com and thecompanycheck.com returned HTTP 403, instafinancials search returned 404, and Google/Bing/DuckDuckGo queries for the exact legal name 'R R K COTTON'S INDIA PRIVATE LIMITED' returned only irrelevant results (no matching Indian company record surfaced). Therefore CIN/LLPIN, PAN, GSTIN, GST status, incorporation date, registered state and MCA status are all null - not public/not retrievable in this session, NOT evidence of non-existence. No rejection applied: per rules, rejection requires proof the entity does not exist / is struck off / liquidated / bankrupt, and no such proof was found. Role left as 'unknown' (name suggests cotton trading/textile, but no registry object clause or GST activity verified). Revenue FY25/FY26 null - no audited accounts or official filings located. Note the input's declared HS 610910 (knitted cotton T-shirts) is inconsistent with the claimed industry 'Food & FMCG'; per project rules this is not a rejection ground - the company should be retained and the HS code corrected to the actual product line once verified. Recommend re-running with a working search backend or MCA/GST portal access before any decision."
+}

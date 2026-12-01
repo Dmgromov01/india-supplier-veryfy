@@ -1,0 +1,9 @@
+{
+ "name_input": "INDUSTRIAL RUBBER COMPANY",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "RESEARCH NOT COMPLETED - no data collected, all fields null by necessity, not by absence of risk. Tooling failure: the web_search backend returned 'searx: Connection refused' on both queries; direct fetches to duckduckgo.com/html, html.duckduckgo.com, lite.duckduckgo.com and search.marcia.cc all timed out; google.com returned only a JS redirect stub; bing.com ignored the quoted phrase and returned generic dictionary/definition pages for the word 'industrial' (Merriam-Webster, Wikipedia, Cambridge, Global Industrial, etc.) on all three query variants, i.e. zero relevant hits. Consequently NOTHING was verified: no OFAC SDN / UN / EU / UK / BIS Entity List screening, no Indian court records (no party role, no status), no regulator actions, no negative news, no credit rating, and no evidence either way on supplies to Russia or the CIS. Per project rules, absence of a found record is not evidence of absence, so these are recorded as null rather than as 'no hit'. Also note the name 'INDUSTRIAL RUBBER COMPANY' is a highly generic trade name with no PAN, CIN, state or city supplied in the input, which makes disambiguation against Indian registries (MCA, e-courts, Tofler) essentially impossible without a legal identifier - even with working search this would likely return multiple unrelated entities. RECOMMENDATION: re-run this company once search connectivity is restored, and request at minimum a CIN or PAN plus registered state/city from the sourcing team before screening, otherwise any sanctions or litigation result would be unreliable. No rejection is implied or recommended here - this is a data gap, not a finding."
+}

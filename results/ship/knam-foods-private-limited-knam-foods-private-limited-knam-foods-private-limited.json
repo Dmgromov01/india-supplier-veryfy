@@ -1,0 +1,8 @@
+{
+ "name_input": "KNAM FOODS PRIVATE LIMITED; KNAM FOODS PRIVATE LIMITED; KNAM FOODS PRIVATE LIMITED; KNAM FOODS PRIVATE LIMITED",
+ "export_status": "unknown",
+ "export_evidence": "ImportKey page for slug 'knams-foods-private-limited' returned only the generic template: \"Shipments available for KNAMS FOODS PRIVATE LIMITED, refreshed daily\" — 0 actual shipment rows, 0 bill-of-lading numbers, 0 dates, 0 destinations, 0 HS codes rendered. Same empty result for slugs 'knams-foods-pvt-ltd' and 'knams-foods-private-limited'. Source counter: 3 ImportKey pages fetched, 0 shipment records seen.",
+ "domestic_status": "unknown",
+ "domestic_evidence": "No domestic supply evidence retrieved. GeM/CPPP tender search and GST turnover lookup could not be executed: web_search backend returned 'searx: <urlopen error [Errno 111] Connection refused>' on both attempts, and Google direct fetch returned HTTP 429. 0 tender rows, 0 GST turnover figures seen.",
+ "note": "Следов поставок не найдено — но и не опровергнуто: все источники отгрузок оказались недоступны. ImportKey по трём вариантам слага отдал только шаблонную заглушку без единой записи (0 строк), volza/eximpedia/trademo — HTTP 403, importgenius — JS-челлендж, поисковик не работал. Фактических экспортных отгрузок (дата, направление, HS, B/L) не зафиксировано; внутренних поставок (GST-оборот, GeM/CPPP, контракты) не зафиксировано. Заявленный HS 100630 (рис) не подтверждён и не опровергнут — код оставлен как заявленный. Выручка и объём экспорта: null (не публичны / не получены). Требуется повторная проверка при доступности volza/eximpedia или платного ImportKey; вердикт по правилу 5 — 'заявлено, не подтверждено', статус unknown, не accepted."
+}

@@ -1,0 +1,18 @@
+{
+ "name_input": "New Era group",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Идентификация невозможна по доступным источникам. Заявленное имя 'NEW ERA ENTERPRISE' — не уникальное: под ним в Индии существуют десятки несвязанных фирм (sole proprietorship, partnership и Pvt Ltd) в разных штатах, поэтому привязка CIN/PAN/GSTIN к конкретному поставщику без дополнительных идентификаторов (штат, город, GSTIN, PAN, адрес) была бы выдумкой. Попытки проверки: DuckDuckGo search вернул ошибку соединения (searx: Connection refused); zaubacorp.com, instafinancials.com, mca.gov.in — HTTP 403 Forbidden; thecompanycheck.com — 404; Google — 429 Too Many Requests; Bing вернул нерелевантную выдачу без профилей компании. Ни один реестровый факт (юрлицо, CIN, PAN, GSTIN, дата регистрации, MCA-статус, выручка) не подтверждён публичным источником, поэтому все поля null. Отклонение НЕ применяется: отсутствие данных не равно отсутствию юрлица (правило 3). Роль 'unknown' — по названию 'Enterprise' и HS 841391 (детали насосов) нельзя отличить производителя от трейдера; заявленная отрасль 'Металлургия и горнодобыча' с HS 841391 не согласуется, но HS-несоответствие не является основанием для отклонения (правило 3) — код подлежит уточнению после идентификации компании. Требуется от заказчика: штат/город, GSTIN или PAN, либо ссылка на профиль IndiaMART/сайт для однозначной идентификации. Выручка FY25/FY26 — null: аудиторская отчётность не найдена и не может быть найдена без CIN."
+}
