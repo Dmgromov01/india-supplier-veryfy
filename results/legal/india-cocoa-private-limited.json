@@ -1,0 +1,18 @@
+{
+ "name_input": "INDIA COCOA PRIVATE LIMITED",
+ "legal_name": "INDIA COCOA PRIVATE LIMITED",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Реестровые данные НЕ подтверждены. Все попытки получить первоисточник не удались: web_search (DuckDuckGo/searx) вернул 'Connection refused' / таймаут; Bing отдавал только общие результаты про страну Индия (поисковые операторы и кавычки игнорировались), релевантных сниппетов по компании не получено; прямые запросы к реестровым агрегаторам заблокированы или недоступны: zaubacorp.com — HTTP 403, thecompanycheck.com — HTTP 403, instafinancials.com — HTTP 404, quickcompany.in — HTTP 404, falconebiz.com — таймаут; официальный портал MCA (mca.gov.in, Master Data) — HTTP 403. Следовательно CIN/LLPIN, PAN (и тип держателя по 4-му символу), GSTIN, статус GST, дата инкорпорации, штат регистрации, статус MCA и выручка FY25/FY26 не установлены — везде null, цифры не выдумывались. Роль (manufacturer/trader) не определена: без MCA-записи и GST-профиля отнести компанию к категории нельзя, поэтому 'unknown'. Отклонение НЕ применяется: оснований для rejected (несуществование, struck off, ликвидация, банкротство) не установлено, но и существование юрлица документально не подтверждено — статус проверки: 'не проверено, требуется повторный прогон при доступных реестрах'. Заявленный HS 180100 (какао-бобы) не проверялся и, согласно правилам, основанием для отклонения не является. Требуется повторная проверка с доступом к MCA Master Data / GST-порталу или платным реестрам (Tofler, Probe42, CMIE)."
+}

@@ -1,0 +1,18 @@
+{
+ "name_input": "KOMAL INTERNATIONAL",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data could not be retrieved. Search backend (DuckDuckGo/searx) was down for the whole session ('Connection refused'), Bing returned only irrelevant generic 'Komal' results with the quoted terms ignored, and direct registry lookups were blocked: zaubacorp.com returned HTTP 403, thecompanycheck.com search returned HTTP 404, indiamart.com returned HTTP 429. No CIN/LLPIN, PAN, GSTIN, incorporation date, MCA status or audited revenue could be verified from a public source, so all such fields are null rather than guessed. The input itself is internally inconsistent: 'legal_claimed' = 'SUNIL JINDAL' is a person's name, not a legal entity name, which suggests this is a proprietorship or partnership trading as 'KOMAL INTERNATIONAL' rather than a company registered with MCA - in that case there would be no CIN and the PAN 4th character would be 'P' (individual) or the firm's PAN, but this is unconfirmed. No state was claimed in the input, so state comparison is not possible. Declared HS codes (391810 - PVC floor/wall coverings, 570242 and 570331 - machine-made carpets/floor coverings) point to a flooring/floor-coverings trader, consistent with the claimed 'Construction & DIY' industry, but this is inference from the HS codes only, not verified activity. NOT rejected: there is no evidence the entity does not exist - the absence of data is a research limitation, not proof of non-existence. Role left as 'unknown'; needs re-check with a working search backend or a paid registry source (MCA master data, GST portal search by trade name, Tofler/Probe42) before any verdict."
+}

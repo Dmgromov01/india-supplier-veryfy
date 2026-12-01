@@ -1,0 +1,9 @@
+{
+ "name_input": "M K SHAH REALTY",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "RISK-ONLY CHECK NOT COMPLETED — no verifiable data retrieved. Tooling failure: the DuckDuckGo/searx backend returned 'Connection refused' on all web_search calls; Google returned HTTP 429; DuckDuckGo HTML timed out; Bing ignored the quoted entity name and returned only generic results about the letter 'M' (Wikipedia, YouTube, dictionary pages), i.e. zero entity-level hits. Consequently nothing can be asserted about OFAC SDN / UN / EU / UK / BIS Entity List exposure, Indian court cases (party role/status), regulator actions, negative news, credit rating, or any supplies to Russia/CIS. All fields set to null because none of this is public in the sources reachable today — these are NOT negative findings, they are unverified. Name as supplied ('M K SHAH REALTY') is a realty-sounding entity with a declared food/FMCG HS code 090240 (black tea), which is an internal inconsistency worth flagging for the identity/HS team, but per role scope I did not research legal identity or HS codes. No PAN, CIN, state or registration number was supplied, which makes disambiguation of this common Indian name pattern ('M K Shah') effectively impossible without a registry lookup. Recommended next step: re-run once search access is restored, using MCA/ZAUBACORP for the exact legal name, plus OFAC SDN search, UN Consolidated List, EU consolidated list, UK OFSI list, BIS Entity List, and Indian court trackers (eCourts, NCLT, Supreme Court/High Court) — and request PAN/CIN from the supplier to avoid false-positive matching. Per project rules, no rejection is proposed: sanctions/court/criminal matters are never rejection grounds, and absence of data is not evidence of absence."
+}

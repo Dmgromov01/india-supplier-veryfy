@@ -1,0 +1,18 @@
+{
+ "name_input": "M/s PR & R EXIM",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Не подтверждено ни одного реестрового факта. Поисковая инфраструктура в этой сессии нерабочая: DuckDuckGo-бэкенд отдавал 'Connection refused', Bing игнорирует кавычки и возвращает нерелевантные результаты про 'PR' (public relations), zaubacorp.com и instafinancials.com — HTTP 403, thecompanycheck — 404. Ни CIN/LLPIN, ни PAN, ни GSTIN, ни дата регистрации, ни MCA-статус публично не получены. Название 'M/s PR & R EXIM' с префиксом 'M/s' типично для единоличного предприятия (proprietorship) или партнёрства, а не для компании по Companies Act — в таком случае CIN отсутствует по определению, а PAN/GSTIN принадлежат физлицу/фирме и в открытых реестрах компаний не индексируются; это гипотеза по форме названия, НЕ подтверждённый факт. Роль (manufacturer/trader) не установлена — null/unknown. Выручка FY25 и FY26: null, аудированной отчётности или официальных подач не найдено (для proprietorship/partnership обязательной публичной финотчётности в MCA нет). Отклонять НЕЛЬЗЯ: отсутствие данных не равно отсутствию юрлица — по правилам проекта rejected только при несуществовании/ликвидации/банкротстве, что здесь не установлено. Требуется повторная проверка при работающем поиске: GST-портал (gst.gov.in search taxpayer), Udyam/Udyog Aadhaar, DGFT IEC-справочник, а также запрос у поставщика его GSTIN и IEC. HS 100630 (рис) не проверялся и не является основанием для отклонения."
+}
