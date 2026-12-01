@@ -1,0 +1,9 @@
+{
+ "name_input": "Golden Trading Company (Golden GTC)",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "Проверка не завершена по техническим причинам: поисковый бэкенд (DuckDuckGo/searx) возвращал 'Connection refused' на всех запросах, DuckDuckGo HTML — антибот-капча, Google — редирект без результатов, Bing по запросам '\"Golden Trading Company\" India sanctions court' и '\"Golden Trading Company\" India NCLT OR high court OR GST' выдал только нерелевантные общие результаты (Golden Corral, Merriam-Webster и т.п.), т.е. ни одного индийского юрлица с таким названием в выдаче не найдено. Инструмент OFAC Sanctions List Search (sanctionssearch.ofac.treas.gov) доступен только как JS-форма, запрос по имени через http_get выполнить нельзя — скрининг по SDN/Non-SDN фактически НЕ проведён. Аналогично не проверены UN/UK/EU/BIS Entity List, e-courts/NCLT, реестры рейтингов (CRISIL/ICRA/CARE/India Ratings) и следы поставок в РФ/СНГ. Название крайне генерическое ('Golden Trading Company'), без CIN/PAN/штата/адреса однозначная идентификация невозможна — любые найденные упоминания нельзя достоверно привязать к этому поставщику. Все поля оставлены null: данных нет в открытом доступе по итогам выполненного поиска, цифры и записи не выдумывались. Требуется повторный прогон при работающем поиске и с указанием CIN/PAN/адреса. По правилу 2 санкции/суды/уголовные дела в любом случае не являются основанием для отклонения."
+}

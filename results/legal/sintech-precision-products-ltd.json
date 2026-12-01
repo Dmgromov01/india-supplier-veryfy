@@ -1,0 +1,18 @@
+{
+ "name_input": "Sintech Precision Products Ltd",
+ "legal_name": "SINTECH PRECISION PRODUCTS LIMITED (as claimed in input; not independently verified)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data could not be verified. The web_search tool was unavailable (searx connection refused) for the whole session; direct fetches of registry aggregators (zaubacorp.com, thecompanycheck.com, instafinancials.com) returned HTTP 403/404, and Bing/Google/DuckDuckGo HTML endpoints returned only generic 'Sintech' brand results (sintechpumps.com, sintech-automation.com, sintec.us.com etc.) with no MCA/CIN/GSTIN record for 'Sintech Precision Products Limited'. Therefore CIN, PAN, GSTIN, GST status, incorporation date, registered state, MCA status and revenue are all null — not public/not retrievable in this session, and nothing was invented. No rejection applied: absence of a retrievable record is not proof of non-existence, so the entity is kept with role 'unknown' pending manual MCA master-data lookup (check MCA 'company master data' search for the exact name and any LLP variant). Note also that the claimed industry 'Металлургия и горнодобыча' (metallurgy/mining) is inconsistent with the declared HS codes 841381/841391/841410, which are pumps, pump parts and air/vacuum pumps — per project rules this is NOT a rejection ground; the HS code should be corrected to the factual one and the verdict recorded as accepted_hs_corrected once the entity is confirmed. No shipment, court or catalogue research was performed per role scope."
+}
