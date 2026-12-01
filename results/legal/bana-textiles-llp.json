@@ -1,0 +1,18 @@
+{
+ "name_input": "Bana Textiles LLP",
+ "legal_name": "Bana Textiles LLP (as claimed in input; not verified against MCA records)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry verification NOT completed - no data obtained. Tooling failure: DuckDuckGo search backend returned connection refused on both queries; Bing/Google returned only irrelevant results (Banana Republic, Eric Bana, BANA braille authority) with no Indian registry hit for 'Bana Textiles LLP'; zaubacorp.com, thecompanycheck.com, instafinancials.com and mca.gov.in all returned HTTP 403 Forbidden; duckduckgo.com HTML endpoint timed out. Therefore LLPIN, PAN, GSTIN, GST status, incorporation date, registered state, MCA status and FY25/FY26 revenue are all null because they are not publicly retrievable with the available tools - NOT because they were checked and found absent. No rejection applied: absence of a retrievable record is not proof of non-existence, and per project rules rejection requires confirmed non-existence/strike-off/liquidation/bankruptcy. Role left as 'unknown' - the input industry ('Продукты питания и FMCG') is inconsistent with the declared HS codes (610510 knitted men's cotton shirts, 620412 women's cotton dresses, 630210 bed linen), which point to textiles/apparel, so the claimed industry should be treated as unreliable; HS mismatch is not a rejection ground and the code should be corrected to the actual textile codes. Recommended next step: re-run with a working search backend or paid registry access (MCA V3 master data / Tofler / Zauba) to obtain LLPIN and GSTIN before any acceptance decision."
+}

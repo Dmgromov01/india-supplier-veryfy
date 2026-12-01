@@ -1,0 +1,18 @@
+{
+ "name_input": "JS EXPORTS",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Идентификация невозможна по доступным источникам. Название 'JS EXPORTS' — не уникальный идентификатор: под ним в Индии может существовать множество разных юрлиц (LLP, Pvt Ltd, partnership/proprietorship), а также оно совпадает с именами экспортёров-проприетарщиков без CIN. Входные данные не содержали ни PAN, ни штата, ни адреса, ни года — привязка невозможна. Попытки проверки: web_search вернул ошибку бэкенда (searx connection refused) на обоих запросах; zaubacorp.com, instafinancials.com, tofler.in — HTTP 403; thecompanycheck.com — 404; mca.gov.in MDS — 403; Google/Bing выдали нерелевантную выдачу (JavaScript вместо компании), DuckDuckGo — таймаут. Ни один реестровый документ (MCA master data, GST-профиль, аудиторская отчётность) не получен. Соответственно CIN/LLPIN, PAN (и тип держателя по 4-му символу), GSTIN, GST-статус, дата инкорпорации, штат регистрации, MCA-статус и выручка FY25/FY26 — null, данные не выдумывались. Роль определить нельзя: заявленные HS 820411/820559 (ручные инструменты) не дают сведений о том, является ли лицо производителем или трейдером. ВАЖНО: отклонять НЕЛЬЗЯ — отсутствие подтверждения существования юрлица по названию не равно доказательству его несуществования (правило 3). Требуется от поставщика: точное юрлицо (с 'Pvt Ltd'/'LLP'), CIN/GSTIN, PAN, адрес регистрации — после чего проверку можно завершить."
+}
