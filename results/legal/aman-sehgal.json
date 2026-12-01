@@ -1,0 +1,18 @@
+{
+ "name_input": "AMAN SEHGAL",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Входное имя 'AMAN SEHGAL' — это имя физического лица, а не название юридического лица; в claimed-полях нет ни PAN, ни штата, ни CIN. Проверка не выполнена по технической причине: все источники реестров недоступны из этой среды — поисковый бэкенд вернул 'Connection refused' (searx), zaubacorp.com, tofler.in, instafinancials.com и mca.gov.in отдали HTTP 403, html.duckduckgo.com — таймаут, google.com — HTTP 429. Ни одна запись реестра не прочитана, поэтому legal_name, CIN/LLPIN, PAN, GSTIN, дата регистрации, MCA-статус и выручка FY25/FY26 = null (данные не публичны/не получены, не выдуманы). Роль определить нельзя — 'unknown'. ВАЖНО: отклонять НЕЛЬЗЯ — отсутствие подтверждения не равно несуществованию юрлица (правило 3: rejected только при ликвидации/банкротстве/отсутствии юрлица, что здесь не установлено). Требуется повторная проверка при восстановлении доступа к MCA/GST-порталам; вероятнее всего это ИП/проприетор (sole proprietor) либо физлицо-трейдер, тогда CIN отсутствует по природе, а идентификатором будет GSTIN/PAN — их нужно запросить у поставщика напрямую."
+}
