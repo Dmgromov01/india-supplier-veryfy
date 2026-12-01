@@ -1,0 +1,18 @@
+{
+ "name_input": "DEEP CHEM",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry verification NOT completed - no data could be retrieved. The input name 'DEEP CHEM' is a trade/short name with no legal suffix, no PAN and no state supplied, so it cannot be uniquely resolved to a single legal entity. Tooling failures during this run: web_search (DuckDuckGo/searx) returned connection refused on both attempts; zaubacorp.com returned HTTP 403 (blocked); thecompanycheck.com search returned 404; instafinancials.com returned 403; tofler.in search returned 404; Google returned HTTP 429; DuckDuckGo HTML timed out; Bing returned only generic 'deep' results with no Indian company record. Therefore legal entity name, CIN/LLPIN, PAN (and its 4th-character holder type), GSTIN, GST status, incorporation date, registered-office state, MCA status and audited revenue for FY25/FY26 are all UNKNOWN and recorded as null - none of these values were invented. No rejection is applied: absence of a retrievable record is not evidence that the entity does not exist, is struck off, liquidated or bankrupt, and per project rules rejection requires positive proof of one of those conditions. Role is recorded as 'unknown' rather than manufacturer or trader, since no MCA/NIC or GST activity record was obtained. Declared HS 320417 (synthetic organic colouring matter / pigments) is noted but NOT assessed here, as HS verification is outside this role's scope and is not a rejection ground in any case. Recommended next step: re-run with a working search backend, or obtain from the supplier its full legal name with suffix (e.g. 'Deep Chem Pvt Ltd' / 'Deep Chem LLP'), GSTIN and PAN, then verify on MCA V3 / GST portal; note that multiple unrelated Indian firms plausibly use the 'Deep Chem' trade name, so a single-entity match must not be assumed."
+}
