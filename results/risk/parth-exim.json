@@ -1,0 +1,9 @@
+{
+ "name_input": "PARTH EXIM",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "RESEARCH NOT COMPLETED - no data collected. All search tooling failed during this run: web_search returned 'searx: Connection refused' on every attempt; direct fetches to DuckDuckGo HTML and html.duckduckgo.com timed out; Google returned HTTP 429 (rate limited); Bing returned only irrelevant/unrelated results (Twitch pages), i.e. the response was not usable as evidence. Consequently NO verification was possible for any of the required risk fields: sanctions exposure (OFAC SDN / UN / EU / UK / BIS Entity List), Indian court cases (party role and status), regulator actions, negative news with dates, credit rating with date and status, and evidence of supplies to Russia or CIS. All fields are set to null because nothing is public to me in this run - these are NOT findings of 'clean' status and must not be read as such. The name 'PARTH EXIM' is also highly generic and likely matches multiple distinct Indian entities (e.g. leather/footwear and other trading firms), so even a successful name search would require disambiguation by CIN/PAN/address before any risk conclusion. Note also that the declared HS codes (420100, 420330 - leather goods/footwear; 610462, 610463 - knitted apparel) do not match the claimed industry 'food and FMCG'; per project rules this is not a rejection ground and is outside my remit (no HS/legal-identity research performed), but it flags that the entity may be misidentified. RECOMMENDATION: re-run this company once search connectivity is restored, and supply CIN/PAN/registered address to disambiguate. No rejection ground identified - and none could be, since no data was retrieved."
+}

@@ -1,0 +1,18 @@
+{
+ "name_input": "SYNERGIES TRADING",
+ "legal_name": "SYNERGIES TRADING (exact legal form not verified — could be a proprietorship/partnership trade name or a company; no registry record retrieved)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry verification NOT completed — no data found, not a rejection. Tooling failed during this run: the web_search backend returned 'Connection refused' on every query; zaubacorp.com returned HTTP 403; thecompanycheck.com search returned 404; mca.gov.in Master Data returned 403; google.com returned 429; duckduckgo.com and lite.duckduckgo.com timed out; bing.com returned only generic dictionary/irrelevant results for the exact phrase 'Synergies Trading' with no Indian registry hit. Consequently no CIN/LLPIN, PAN, GSTIN, incorporation date, registered state or MCA status could be sourced, so all such fields are null rather than guessed. PAN holder type cannot be derived because no PAN was found (the 4th-character rule requires an actual PAN). Revenue FY25/FY26 null: no audited accounts or official filings located. Role left 'unknown' — the name contains 'Trading', which suggests a trader, but that is an inference from the name only and is not evidence. Input contained no claimed state and no claimed PAN, so no state mismatch can be assessed. Per project rules this company is NOT rejected: absence of public data is not proof of non-existence, and only a confirmed struck-off/liquidated/bankrupt entity may be rejected. Recommended next step: re-run with working search access and query MCA Master Data / GST public search on the exact trade name, and obtain the GSTIN or PAN from the supplier directly, since 'Synergies Trading' is a common trade name and multiple unrelated entities may share it."
+}

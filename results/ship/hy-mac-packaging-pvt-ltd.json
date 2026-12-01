@@ -1,0 +1,8 @@
+{
+ "name_input": "Hy-Mac Packaging Pvt. Ltd",
+ "export_status": "unknown",
+ "export_evidence": "No verifiable shipment row obtained. ImportKey page https://importkey.com/countries/india/hy-mac-packaging-pvt-ltd loaded only as a JavaScript shell: the only text present was the boilerplate 'Shipments available for HY MAC PACKAGING PVT LTD, refreshed daily' with zero rows rendered — source counter 0 rows actually seen. Volza (403), Eximpedia (403), Trademo (403) and ZaubaCorp (403) all blocked access.",
+ "domestic_status": "unknown",
+ "domestic_evidence": "No GST turnover band, GeM/CPPP tender or annual-report split could be retrieved. Search backend (DuckDuckGo/searx) returned 'Connection refused' on every query; Bing returned only irrelevant results for the token 'HY' (YouTube channels, Hyundai, Hy-Vee) and ignored the quoted company name. Zero domestic supply records seen.",
+ "note": "Следов поставок не найдено — ни экспортных, ни внутренних. Это НЕ означает, что отгрузок не было: проверить не удалось, потому что все источники отгрузочных данных (ImportKey, Volza, Eximpedia, Trademo) отдали пустую JS-страницу или 403, а поисковые движки были недоступны. Статус по обоим каналам — unknown, не none_found. Выручка: null (не публична/не найдена). Объём экспорта: null. Заявленный HS 630532 (тканые мешки из синтетических волокон для упаковки) не подтверждён и не опровергнут — фактический код установить не удалось. Заявленная отрасль «Продукты питания и FMCG» не соответствует HS 630532 (упаковочная тара) — вероятно, ошибка в исходной карточке, требует перепроверки, но по правилу 3 основанием для отклонения не является. Рекомендуется повторный прогон при доступных платных источниках (ImportKey/Volza с подпиской) или прямой запрос GST-выписки по PAN."
+}

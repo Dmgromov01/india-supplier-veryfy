@@ -1,0 +1,18 @@
+{
+ "name_input": "DIVYA GLOBAL PVT LTD; DIVYA GLOBAL PVT LTD; DIVYA GLOBAL PVT LTD; DIVYA GLOBAL PVT LTD",
+ "legal_name": "DIVYA GLOBAL PRIVATE LIMITED (as claimed in input; not independently verified)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry verification NOT completed - no data could be retrieved. Tooling failures during this session: web_search backend refused connections (searx: Connection refused) on both queries; zaubacorp.com, thecompanycheck.com and mca.gov.in returned HTTP 403 Forbidden; tofler.in returned 404 for the guessed slug; instafinancials.com returned 404; Google returned HTTP 429; DuckDuckGo HTML endpoint timed out; Bing returned irrelevant results (no usable SERP); Marginalia returned only a bot-throttle page. Consequently CIN/LLPIN, PAN (and its 4th-character holder type), GSTIN, GST status, incorporation date, registered-office state and MCA status are all null because they are not publicly retrievable with the available tools - they are NOT null because the entity was found to be absent. No audited accounts or official filings were accessible, so revenue FY25 and FY26 are null (not estimated). Role is 'unknown': the declared HS codes 442190 (other articles of wood) and 630221 (printed cotton bed linen) are consistent with either a manufacturer or a trader, and the input gives no evidence either way; per project rules a trader is not a ground for rejection and HS mismatch is not a ground for rejection, so no verdict of rejected is issued. IMPORTANT: the input name is a 4x duplicated string with no distinguishing suffix, and 'Divya Global Private Limited' is a common Indian corporate name - there are likely multiple distinct legal entities with this name in different states. Before any decision, the exact CIN must be obtained from MCA master data (or the supplier's GST certificate / invoice) to disambiguate. Status: unverified, pending registry lookup - not rejected."
+}
