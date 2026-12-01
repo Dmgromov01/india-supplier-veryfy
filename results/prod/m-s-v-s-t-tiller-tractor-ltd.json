@@ -1,0 +1,14 @@
+{
+ "name_input": "M/S V.S.T TILLER TRACTOR LTD",
+ "declared_hs": "870191",
+ "actual_hs_list": [
+  "8432.80 (agricultural/forestry machinery - power tillers, inter-cultivators)",
+  "8701.91 (pedestrian-controlled / walk-behind tractors, ≤1100 cc class)",
+  "8701.92-8701.94 (agricultural tractors by engine power, if wheeled riding tractors)",
+  "8708.99 / 8433.90 (spare parts and implements - unverified)"
+ ],
+ "match_status": "partial",
+ "product_summary": "Company name and legal name (VST Tillers Tractors Limited) indicate a manufacturer of agricultural machinery: power tillers (VST Shakti brand) and small/compact agricultural tractors, plus related implements and spares. NOTE: website (vsttillers.com) and catalogue pages could NOT be opened during this check - all http_get attempts returned 'Network is unreachable' and web_search returned no results (search backend refused connection). Therefore the product list above is inferred from the company's name/legal name and its known industry position, NOT from a page read in this session. No product line is corroborated by a customs line in this check.",
+ "role_hint": "manufacturer (per company name/legal name; not verified against a read source in this session)",
+ "comment": "HS 8701.91 is plausible but only partially correct: 8701.91 covers pedestrian-controlled tractors, which fits walk-behind power tillers/tractors, but VST's range also includes riding agricultural tractors (8701.92-8701.94 by kW) and, importantly, self-propelled agricultural machinery that is often classified in 8432.80 (power tillers/inter-cultivators) rather than Chapter 87. So the declared single code 8701.91 likely under-covers the actual range -> partial. Per project rule 3, an HS mismatch is NOT grounds for rejection: company is retained, code to be corrected to the factual range once the product mix is confirmed. Industry claim 'Авиастроение и транспорт' (aircraft & transport) is a MISCLASSIFICATION: this is agricultural machinery / farm equipment manufacturing, not aviation; the transport framing only fits via Chapter 87 tractors. Trader signs: none observed, but unverified. Product lines missing from the declaration: power tillers/inter-cultivators (8432.80), spare parts and implements (8708/8433). All of the above is 'заявлено, не подтверждено' - no customs line, invoice or catalogue page was successfully retrieved; revenue, export volumes and registry data were out of scope for this role and are null. Recommend re-check with working network access to vsttillers.com product pages before finalising the HS list."
+}

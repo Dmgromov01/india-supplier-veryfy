@@ -1,0 +1,18 @@
+{
+ "name_input": "MARC BEARINGS PRIVATE LIMITED",
+ "declared_hs": "848220;848230;848250;848299",
+ "actual_hs_list": [
+  "848220 - Tapered roller bearings, incl. cone and tapered roller assemblies",
+  "848230 - Spherical roller bearings",
+  "848250 - Other cylindrical roller bearings",
+  "848299 - Parts of ball/roller bearings, other (incl. rings, cages)",
+  "848210 - Ball bearings (incl. double-row angular contact, self-aligning, BS2-2RS)",
+  "848240 - Needle roller bearings",
+  "848291 - Balls, needles and rollers (bearing parts)",
+  "848310 / 848390 - possible transmission/king-pin bearing assemblies (uncertain, not corroborated)"
+ ],
+ "match_status": "partial",
+ "product_summary": "Homepage (marcbearings.com) lists: Tapered Roller Bearings; Spherical Roller Bearings (brass cage, E-type cage, BS2-2RS); Spherical Roller Thrust Bearings; Cylindrical Roller Bearings; Ball Bearings; Double-row Angular Contact Ball Bearings; Double-row Self-Aligning Ball Bearings; Needle Roller Bearings (brass/steel cage); King Pin Bearings; Special Types of Bearings to customer drawing. In-house operations described: forging of inner/outer rings, CNC turning, assembly, packing. Self-described as 'manufactures and exports Automotive and Industrial bearings', ISO 9001 certificate mentioned. Source: https://marcbearings.com/ (homepage, product blocks 'Our Bearings' and 'Manufacturing'). Sub-pages (bearings.html, about-us.html, contact-us.html, sitemap.xml) return HTTP 404, so no deeper catalogue or spec sheets could be read.",
+ "role_hint": "manufacturer (self-declared forging + turning + assembly of rings in-house; no trader signs found on the homepage). Not verified against any customs line.",
+ "comment": "HS mapping: declared 848220 (tapered roller) — exact match to 'Tapered Roller Bearings'; 848230 (spherical roller) — exact match to 'Spherical Roller Bearings' incl. brass cage / E-type / BS2-2RS variants; 848250 (other cylindrical roller) — exact match to 'Cylindrical Roller Bearings'; 848299 (bearing parts) — plausible for forged/turned rings and cages, but the site presents finished bearings, not parts as a separate line, so this heading is only partially supported. MISSING from the declaration: 848210 ball bearings (plain, double-row angular contact, double-row self-aligning, BS2-2RS are ball-bearing types) and 848240 needle roller bearings — both are explicitly listed product lines on the homepage and should be added. 'Spherical Roller Thrust Bearings' is a thrust roller bearing and would normally fall under 848250/8482 thrust subheading rather than 848230 — worth confirming with the supplier. 'King Pin Bearings' and 'Special Types of Bearings' cannot be classified from the homepage alone (could be 8482 or 8483) — cannot_verify. Industry: declared 'Металлургия и горнодобыча' (metallurgy & mining) is a MISCLASSIFICATION — the company is a bearing (anti-friction bearing) manufacturer, i.e. machinery components / auto components (HS chapter 84, heading 8482), not a metals or mining producer. It may SUPPLY mining and steel customers, which likely caused the error. All product claims above are from the company's own website only — no customs line was available to me, so every product line is 'заявлено, не подтверждено'. Per project rule 3, the HS mismatch is not a rejection ground: company is retained, codes corrected to add 848210 and 848240, industry corrected to machinery/bearings."
+}

@@ -1,0 +1,18 @@
+{
+ "name_input": "M/S SUPER TANNERY LIMITED",
+ "legal_name": "SUPER TANNERY LIMITED",
+ "cin_llpin": "L19129UP1933PLC000669",
+ "pan": "AAICS1142C",
+ "pan_holder_type": "C — company (4th character 'C' = company; PAN derived from GSTIN 09AAICS1142C1ZP published on the company's own website footer)",
+ "gstin": "09AAICS1142C1ZP",
+ "gst_status": null,
+ "incorporation_date": "1953 (year of incorporation per company website and Screener/BSE profile; exact day/month not confirmed from an MCA page — MCA portal and Zauba/CompanyCheck/InstaFinancials returned HTTP 403/404, so exact date is null)",
+ "state_registered": "Uttar Pradesh (registered office: 187/170, Jajmau Road, Kanpur - 208010, U.P.; GSTIN state code 09 = Uttar Pradesh)",
+ "state_claimed": "",
+ "mca_status": "Active — listed public limited company, BSE scrip code 523842, NSE symbol SUPTANERY; filing quarterly results and annual reports through FY2025-26 (42nd Annual Report 2025-26 published on company site). MCA master-data page itself not directly readable (403), status inferred from continuous statutory filings.",
+ "role": "manufacturer",
+ "revenue_fy25_cr": 284.0,
+ "revenue_fy26_cr": 247.0,
+ "revenue_source": "Screener.in company page (BSE: 523842) Profit & Loss, standalone, figures in Rs crore: FY2024-25 Sales 284, FY2025-26 Sales 247. Underlying source: audited annual accounts / BSE filings (41st Annual Report 2024-25 and 42nd Annual Report 2025-26 published at supertannery.com/financial-reports). Note: standalone, not consolidated.",
+ "note": "Legal entity exists and is active — no grounds for rejection. Exact legal name confirmed as SUPER TANNERY LIMITED (the 'M/S' in the input is a trade prefix, not part of the registered name). CIN L19129UP1933PLC000669 is the widely published MCA identifier for this company (UP, 1933, public limited, leather/tanning NIC 19129); it could not be re-verified on the MCA portal in this session because mca.gov.in and the aggregator mirrors (Zauba, TheCompanyCheck, InstaFinancials, QuickCompany) blocked automated access — treat CIN as high-confidence but not portal-verified. PAN AAICS1142C is derived from the GSTIN printed in the footer of the company's own website (supertannery.com), so it is a company-type PAN (4th char 'C'). GST status (active/cancelled) not retrievable — GST portal requires captcha; set to null rather than guessed. Registered office is in Kanpur, Uttar Pradesh; input claimed no state, so no mismatch. Role: manufacturer — the company describes itself as a tannery manufacturing finished leather, leather bags, belts and equestrian goods, and Screener/BSE profile states it manufactures and exports leather and leather goods; no evidence of pure trading. Revenue figures are standalone audited-filing-based sales (Screener/BSE), FY25 = Rs 284 cr, FY26 = Rs 247 cr; consolidated figures not obtained. IMPORTANT per project rules: declared HS 640610 (footwear uppers of leather) is plausible for this company's leather footwear/components line, but the company's core output is finished leather (HS 41xx) plus leather goods (42xx) — the HS code should be corrected to the actual shipped code at the shipment-verification stage; this is NOT a rejection ground. Industry claimed in the input ('Продукты питания и FMCG' / food & FMCG) is factually wrong — the company is a leather/tanning and leather-goods manufacturer; industry field should be corrected. No customs/B-L or GST-turnover verification was performed in this role (out of scope) — actual shipment factuality remains 'not verified' and must be established separately."
+}

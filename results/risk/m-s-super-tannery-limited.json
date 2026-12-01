@@ -1,0 +1,9 @@
+{
+ "name_input": "M/S SUPER TANNERY LIMITED",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "RISK-ONLY PASS. Research was severely constrained: the search backend (DuckDuckGo/SearX) refused connections on both queries, Google returned HTTP 429, Bing returned irrelevant dictionary results, and CRISIL/Screener/BSE endpoints failed (SSL timeout / 404 / JS-only). Therefore sanctions, court, rating, news and RF-supply fields are null — NOT verified as clean, simply not publicly retrievable within the tool budget. What WAS confirmed from the company's own website (https://www.supertannery.com/, fetched successfully): Super Tannery Ltd, 187/170 Jajmau Road, Kanpur 208010 (UP), GSTIN 09AAICS1142C1ZP, self-described 'world's leading buffalo leather tannery' since 1953, manufacturer of finished leather, leather bags/belts/accessories and equestrian goods, brand 'Equestria'; claims Government-recognised export house with 2-star rating and lists Council of Leather Exports awards for 2019-20 through 2025-26. These are company self-declarations, not independent verification. NOTE ON DATA QUALITY: the claimed industry 'Продукты питания и FMCG' (food/FMCG) is inconsistent with the actual business (leather/tanning/leather goods) — flagging for the analyst, though per project rules this is not a rejection ground. No sanctions, court, regulator or credit-rating record could be retrieved; recommend re-running this company when search infrastructure is restored, checking OFAC SDN/UN/EU/UK/BIS lists by exact name, Indian court records (eCourts/NCLT) and CRISIL/CARE/ICRA rating rationales. No evidence of supplies to Russia or CIS found — and none disproven."
+}

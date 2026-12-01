@@ -1,0 +1,18 @@
+{
+ "name_input": "Pyrotek India Private Limited",
+ "legal_name": "PYROTEK INDIA PRIVATE LIMITED (claimed; not verified against MCA master data)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "manufacturer",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry verification NOT completed - identifiers could not be confirmed from a public source. Attempts: DuckDuckGo search backend returned connection refused (2 queries); zaubacorp.com and thecompanycheck.com returned HTTP 403; instafinancials.com returned HTTP 404; Google returned HTTP 429; Bing returned only generic Pyrotek corporate pages (pyrotek.com, pyroteknc.com, LinkedIn) with no Indian registry record. Therefore CIN, PAN, GSTIN, GST status, incorporation date, registered-office state, MCA status and audited revenue FY25/FY26 are all null - not public/not retrieved, NOT invented. Only indirect evidence found: Pyrotek's own official locations page (https://pyrotek.com/contact/locations) lists three Indian sites - Kolkata (National Business Development Office, Azimganj House, 7 Camac Street, 700017, West Bengal), Chennai/Sriperumbudur Taluk (Plot S-43 & S-43A, SIPCOT Industrial Estate, Pillaipakkam, Kancheepuram Dist, Tamil Nadu 602105) and Pune (Gat No. 1228 & 1229, Pune Nagar Road, Sanaswadi, Taluka Shirur, Pune 412208, Maharashtra). This indicates a manufacturing/plant presence in India (role assessed as manufacturer, though the Indian entity could also be a manufacturer_trader - unconfirmed), but a website location listing is not a registry record and does not establish the legal entity name, CIN or GSTIN. No state was claimed in the input, so no state mismatch can be assessed. Per project rules the company is NOT rejected: there is no evidence of non-existence, strike-off, liquidation or bankruptcy - the entity simply could not be verified with the tools available. HS 382499 (chemical preparations) is not a rejection ground and was not researched. Recommended next step: manual MCA master-data lookup by name and GST portal search on the Pune/Chennai addresses to obtain CIN, PAN and GSTIN, plus MCA-attached audited financials for FY25/FY26 revenue."
+}
