@@ -1,0 +1,9 @@
+{
+ "name_input": "VIR ENGINEERS",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "Проверка не выполнена по существу: инструменты не дали результатов. web_search (DuckDuckGo/searx) возвращал 'Connection refused' на всех запросах; DuckDuckGo HTML — таймаут; Google — редирект-заглушка без выдачи; Bing отдавал нерелевантную общую выдачу (запросы \"Vir Engineers\" Kuntal Kothari и \"Kuntal Hemen Kothari\" проигнорированы, в результатах YouTube/Virginia International Raceway/Vir Biotechnology); zaubacorp.com — HTTP 403. По OFAC: скачан официальный файл SDN (sdn.csv, обновлён 23.11.2026) — в доступном фрагменте выдачи совпадений по 'VIR ENGINEERS' нет, но полный файл не прочитан (лимит 6000 символов), поэтому отсутствие в SDN НЕ подтверждено. UN, EU, UK (OFSI), BIS Entity List не проверялись. Судебные дела (eCourts/NCLT), действия регуляторов, кредитный рейтинг (CRISIL/ICRA/CARE/India Ratings), негативные новости и признаки поставок в РФ/СНГ — данных нет, все поля null. Никаких утверждений о санкциях, судах или поставках не делаю: источников нет. Требуется повторный прогон при доступном поиске; компания остаётся в базе (правило 2 — санкции/суды не основание для отклонения)."
+}

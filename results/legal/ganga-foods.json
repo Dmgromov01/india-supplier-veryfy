@@ -1,0 +1,18 @@
+{
+ "name_input": "GANGA FOODS",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Идентификация юрлица не выполнена: ни один реестровый источник не был доступен в этой сессии. zaubacorp.com, thecompanycheck.com, tofler.in и mca.gov.in вернули HTTP 403 Forbidden; DuckDuckGo-поиск недоступен (connection refused), Bing по запросам '\"GANGA FOODS\" CIN GSTIN' и '\"Ganga Foods\" GSTIN 071290' выдал только нерелевантные результаты про реку Ганга. Название 'GANGA FOODS' — не уникальное: в Индии под ним могут существовать десятки разных юрлиц (Ganga Foods Pvt Ltd, Ganga Foods LLP, проприеторские фирмы в разных штатах), поэтому привязывать конкретный CIN/PAN/GSTIN к входной записи было бы выдумыванием данных. PAN не заявлен во входных данных, штат не заявлен — сверять state_registered со state_claimed не с чем. Роль (manufacturer/trader) не определена: без реестровой карточки вид деятельности по MCA (основной код NIC) не подтверждается; заявленный HS 071220/071290 (сушёные овощи — лук/чеснок) сам по себе роль не доказывает. Выручка FY25/FY26 — null, аудиторской отчётности или официальных филингов не найдено. ВАЖНО: отклонять НЕ следует — отсутствие данных о юрлице в этой сессии не равно несуществованию компании (правило 3: rejected только при подтверждённой ликвидации/банкротстве/struck off). Требуется повторная проверка с доступом к MCA Master Data / GST-порталу и уточнение от поставщика: полное юрлицо (Pvt Ltd / LLP / проприетор), PAN или GSTIN, штат регистрации."
+}

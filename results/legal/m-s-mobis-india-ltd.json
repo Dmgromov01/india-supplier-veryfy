@@ -1,0 +1,18 @@
+{
+ "name_input": "M/S MOBIS INDIA LTD",
+ "legal_name": "MOBIS INDIA LIMITED (as claimed; not verified against MCA master data in this session)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry verification could not be completed. The DuckDuckGo search tool returned a backend connection error (searx: Connection refused) on every query, and direct fetches of registry aggregators (zaubacorp.com, thecompanycheck.com, instafinancials.com) returned HTTP 403 Forbidden; Bing/Google result pages returned only generic Hyundai Mobis global corporate pages with no Indian registry record. Therefore CIN/LLPIN, PAN (and its 4th-character holder type), GSTIN, GST status, incorporation date, registered-office state and MCA status are all null - not public in what was reachable, not because they do not exist. No audited accounts or MCA filings were reachable, so revenue FY25 and FY26 are null. Role left as 'unknown': the claimed name 'MOBIS INDIA LIMITED' and the claimed HS 851829 (audio/electronic equipment) do not match the known Hyundai Mobis group profile (automotive parts, typically HS 8708), so the entity identity itself needs confirmation before any role classification. NOT rejected: there is no evidence the entity does not exist, is struck off, liquidated or bankrupt - the check simply could not be run. Per project rules, HS mismatch is not a rejection ground; if the entity is confirmed, the HS code should be corrected to the actual product code and the verdict recorded as accepted_hs_corrected. Recommended next step: re-run against MCA master data / GST portal when the search backend is restored."
+}

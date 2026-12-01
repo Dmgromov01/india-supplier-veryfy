@@ -1,0 +1,19 @@
+{
+ "name_input": "KOSO INDIA PRIVATE LIMITED",
+ "declared_hs": "591190;730721;730729;842489",
+ "actual_hs_list": [
+  "848180 (taps, cocks, valves and similar appliances for pipes — control valves, severe-service valves, ball valves, butterfly valves, gate valves, chokes)",
+  "848190 (parts of valves and similar appliances — trim, internals, spares)",
+  "841221 / 841229 (hydraulic actuators; pneumatic actuators fall under 841231/841239)",
+  "903281 / 903289 (automatic regulating or controlling instruments — instrumentation/positioners)",
+  "73259910 / 73259999 (castings of iron/steel, rough — Coimbatore foundry output, if sold as castings)",
+  "730721 (stainless steel flanges) — plausible as valve flange component, but not shown as a product line",
+  "730729 (butt-welding pipe fittings of stainless steel) — not shown as a product line",
+  "842489 (mechanical appliances for projecting/dispersing liquids — e.g. desuperheaters could arguably fall here) — weak fit, see comment",
+  "591190 (textile products for technical use, other) — no product line found"
+ ],
+ "match_status": "wrong",
+ "product_summary": "KOSO India Pvt Ltd, H-33 & 34, MIDC Ambad, Nashik 422010, Maharashtra — Indian manufacturing arm of Nihon KOSO Co., Ltd. (Japan), listed as 'KOSO INDIA PRIVATE LTD.' on the group's global network page (koso.co.jp/en). Own site (koso.co.in) states: 'Customized Control Valve Solutions', Nashik plant ~30,000 sq m, '800+ custom valves manufactured every month', and an 'internationally accredited steel foundry in Coimbatore'. Declared product portfolio on the site: 1) Severe Service valves, 2) Control Valves, 3) Chokes, 4) Desuperheaters, 5) Ball Valves, 6) Butterfly Valves, 7) Actuators, 8) Instrumentation, 9) Gate Valves. Served industries: oil & gas, power, LNG, fertilizer, steel, chemical. Reference projects cited: LP bypass solution (Eastern India), 30\" globe valve for a Saudi oil company, ultra-supercritical power valve study (Morocco).",
+ "role_hint": "manufacturer (own Nashik plant + own Coimbatore foundry; subsidiary of a Japanese OEM group). No trader signs found on the site.",
+ "comment": "Industry misclassification: declared as 'Продукты питания и FMCG' (food & FMCG) — this is wrong. The company is an industrial valve / flow-control OEM serving oil & gas, power, LNG, fertilizer, steel and chemicals. Nothing on the site relates to food or FMCG. HS mapping: the core business is valves and valve parts, i.e. 848180 / 848190, plus actuators (8412) and instrumentation (9032) — none of these appear in the declared set. Declared 591190 (technical textile articles) has no corroborating product line at all — wrong. Declared 730721 (SS flanges) and 730729 (SS butt-weld fittings) are at best component-level items; the site does not present flanges or pipe fittings as products, so they are unverified and likely mis-declared as primary codes. Declared 842489 (mechanical projecting/dispersing appliances) is a weak fit: desuperheaters are the only candidate, and desuperheaters are normally classified as 8404/8481-type equipment rather than 8424 — cannot be confirmed from the site. Missing from the declaration: 848180, 848190, 8412 (actuators), 9032 (instrumentation), and 7325 (foundry castings from Coimbatore). Per project rule 3, the HS mismatch is NOT a rejection ground: company is kept, codes corrected to the actual product lines, verdict accepted_hs_corrected. All product claims above are from the company's own website and the group's global-network page — i.e. 'заявлено, не подтверждено' by any customs line; no shipment or customs record was checked in this task (out of scope). Note: the site's own product menu appears twice with slightly different lists (one includes 'Gate Valves', the other does not) — minor inconsistency, not material. No revenue, CIN, PAN or export-volume data researched here per role scope; those fields are null."
+}

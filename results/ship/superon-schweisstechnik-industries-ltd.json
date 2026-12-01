@@ -1,0 +1,8 @@
+{
+ "name_input": "Superon Schweisstechnik Industries Ltd",
+ "export_status": "unknown",
+ "export_evidence": "ImportKey page for slug 'superon-schweisstechnik-industries-ltd' loaded but returned only a paywall shell: \"Join ImportKey to view the import and export data records of companies all over the world.\" — 0 shipment rows actually visible (source counter: page states records exist back to 2008, rows seen: 0). No bill-of-lading number, date, destination or HS code could be read.",
+ "domestic_status": "unknown",
+ "domestic_evidence": "No GST turnover band, GeM/CPPP tender or annual-report split could be retrieved: zaubacorp.com and thecompanycheck.com returned HTTP 403; superon.in failed with SSL error; DuckDuckGo search backend returned 'Connection refused' on all queries. 0 evidence rows seen.",
+ "note": "Evidence collection failed for technical reasons, not because shipments were shown to be absent. ImportKey (0 rows visible, paywall), volza/eximpedia/trademo (HTTP 403), importgenius (JS challenge), zaubacorp/thecompanycheck (HTTP 403), company site (SSL failure), web_search (backend down). Declared HS 722300 (flat-rolled stainless/alloy steel) is not verified against any actual shipment record — no HS correction is proposed because no shipment line was seen. Export and domestic statuses are therefore 'unknown', NOT 'none_found': the absence of visible records here is a tooling limitation and must not be read as 'no supply traces found'. Revenue and export volume: null (not public in anything retrieved). Recommend re-run when search backend is restored, checking importkey slug variants ('superon-schweisstechnik-industries-limited'), volza supplier page, and the company's own annual report for segment/geographic revenue splits."
+}
