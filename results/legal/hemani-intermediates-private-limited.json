@@ -1,0 +1,18 @@
+{
+ "name_input": "HEMANI INTERMEDIATES PRIVATE LIMITED",
+ "legal_name": "HEMANI INTERMEDIATES PRIVATE LIMITED (as claimed; not independently verified in this session)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data could not be retrieved. The web_search tool returned a connection error (searx: Connection refused) for both queries, and direct reads of registry aggregators were blocked: zaubacorp.com and thecompanycheck.com returned HTTP 403, instafinancials.com returned HTTP 404, and mca.gov.in returned HTTP 403. Bing/Google/DuckDuckGo fallbacks returned irrelevant or rate-limited results, so no CIN, PAN, GSTIN, incorporation date, MCA status or audited revenue could be confirmed from a public source. Per the rules, no CIN/PAN/GSTIN/revenue figures are invented - all such fields are null. The entity is NOT rejected: non-existence, strike-off, liquidation or bankruptcy was not established either; status is simply unverified. Input contained no PAN and no state, so state comparison is not applicable. Role cannot be classified without registry/company-object data; the claimed industry (oil/gas & chemicals) and declared HS 292159 (aromatic polyamines/oxygen-function amino compounds) are consistent with an intermediates manufacturer, but this is an inference from the input, not a verified fact. Recommended next step: re-run verification when search backend is restored, or query MCA master data / GST portal directly for the exact legal name."
+}

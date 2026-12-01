@@ -1,0 +1,15 @@
+{
+ "name_input": "YMC INDIA PRIVATE LIMITED",
+ "declared_hs": "281122;293499",
+ "actual_hs_list": [
+  "902790 (chromatographs/HPLC instruments and parts — analytical & process chromatography systems, glass columns)",
+  "382290 or 382219 (packed chromatography columns / ready-to-use separation media — classification depends on whether the column is a prepared reagent or an apparatus part)",
+  "390690 / 391400 (synthetic polymer chromatography resins, bulk resins — ion-exchange / reversed-phase polymer media)",
+  "281122 (silicon dioxide — plausible only for bulk silica gel HPLC media, not corroborated)",
+  "293499 (heterocyclic compounds, n.e.s. — plausible only for chiral selector / derivatised media, not corroborated)"
+ ],
+ "match_status": "partial",
+ "product_summary": "Website (ymcindia.com, homepage + product menu) lists: analytical HPLC columns (reversed phase / normal phase / HILIC), chiral chromatography columns, biochromatography columns, bulk resins, YMC glass columns, continuous chromatography products and technology, process equipment (HPLC/LPLC process systems), custom purification & analytical services, YMC vials, plus partnership lines (Santai Technologies, Nexgen Purification, Y-Cap, Thar Process). Core business is separation & purification technology — chromatography columns, resins and instruments — not bulk chemicals.",
+ "role_hint": "trader",
+ "comment": "Industry claim 'Нефтегаз и химия' (oil & gas and chemicals) is a misclassification: the company is a chromatography / lab-and-process separation technology supplier (CIN U74120UP2008PTC225185 per own site, Noida). Declared HS 281122 (silicon dioxide) and 293499 (heterocyclic compounds) are bulk-chemical codes and do not describe the visible product range — columns, resins, glass columns, HPLC/LPLC systems and vials. At best 281122 could cover bulk silica HPLC media and 293499 a derivatised/chiral media, but neither is corroborated by any customs line or product page I could open (product sub-pages returned 404/403), so both are 'заявлено, не подтверждено'. Actual range points to HS 9027.90 (chromatographs and parts), 3822.90/3822.19 (prepared separation media/columns) and 3906.90/3914.00 (polymer resins); vials would be 7010/3923. Per project rule 3 the HS mismatch is NOT a rejection ground — company stays in the base with corrected codes and verdict accepted_hs_corrected. Trader signs: site presents itself as the Indian distribution/partnership arm of YMC Co. Ltd (Japan) and resells third-party partnership brands (Santai, Nexgen, Thar Process), i.e. importer/distributor rather than manufacturer — role 'trader' (possibly manufacturer_trader if local column packing exists, not evidenced). No export or domestic shipment records were examined in this task (out of scope); no revenue, registry or customs data asserted. Sources: https://www.ymcindia.com/ (homepage, product menu, CIN and Noida address)."
+}

@@ -1,0 +1,9 @@
+{
+ "name_input": "MEGHA CARBONS PRIVATE LIMITED",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "Проверка не выполнена по существу: инструменты недоступны. web_search (DuckDuckGo/searx) вернул 'Connection refused'; прямые запросы к html.duckduckgo.com, lite.duckduckgo.com и search.marcia.cc — таймаут; Bing отдавал кэшированный нерелевантный результат независимо от запроса (не подтверждает отсутствие совпадений); zaubacorp.com и thecompanycheck.com — HTTP 403; Google — HTTP 429. Страница OFAC Sanctions List Search открылась, но это только форма поиска без серверного рендеринга результатов — фактический запрос по имени выполнить не удалось, поэтому sanctions_hit = null (НЕ 'чисто'). Аналогично court_cases, rating, news_risk, rf_supply = null: ни одного подтверждённого источника по компании не получено. Никаких данных не выдумывал. Требуется повторный прогон при доступных поисковых/реестровых источниках (OFAC SDN + consolidated non-SDN, BIS Entity List, EU/UK consolidated, eCourts/NJDG, NCLT, IBBI, CRISIL/ICRA/CARE/India Ratings, таможенные и B/L записи по РФ/СНГ). Правило 2 соблюдено: санкции/суды/уголовные дела в любом случае не являются основанием для отклонения — только нейтральная пометка «есть сложности»."
+}

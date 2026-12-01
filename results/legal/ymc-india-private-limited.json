@@ -1,0 +1,18 @@
+{
+ "name_input": "YMC INDIA PRIVATE LIMITED",
+ "legal_name": "YMC INDIA PRIVATE LIMITED",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "НЕ ПРОВЕРЕНО — нет доступа к реестровым источникам. Все попытки получить данные провалились: web_search вернул 'Connection refused' (бэкенд поиска недоступен); zaubacorp.com, thecompanycheck.com, instafinancials.com — HTTP 403; Google — HTTP 429; DuckDuckGo (html и lite) — timeout; Bing отдал нерелевантный кэш (результаты про YMCA США и бренд одежды YMC, ни одного индийского юрлица); Marginalia — антибот-заглушка. Ни CIN, ни PAN, ни GSTIN, ни дата инкорпорации, ни MCA-статус не подтверждены ни одним источником, поэтому все поля null — цифры и идентификаторы не выдумывались. Юрлицо НЕ отклонено: оснований для rejected (несуществование/ликвидация/банкротство) не установлено, но и существование не подтверждено. Роль 'unknown': характер деятельности (производитель/трейдер) по реестру не определён. Заявленные HS 281122 (диоксид кремния) и 293499 (прочие гетероциклические соединения) — по правилам проекта не являются основанием для отклонения; код подлежит сверке с фактическим при появлении данных. Требуется повторный прогон при восстановлении доступа к MCA/GST-порталам (mca.gov.in, GST-поиск по GSTIN, Zauba/Tofler) либо ручная проверка по выписке MCA."
+}

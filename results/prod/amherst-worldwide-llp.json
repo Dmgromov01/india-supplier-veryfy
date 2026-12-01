@@ -1,0 +1,22 @@
+{
+ "name_input": "Amherst worldwide LLP",
+ "declared_hs": "381190",
+ "actual_hs_list": [
+  "340242",
+  "382499",
+  "382440",
+  "291570",
+  "340213",
+  "382100",
+  "350790",
+  "390530",
+  "390729",
+  "382319",
+  "293090",
+  "283529"
+ ],
+ "match_status": "partial",
+ "product_summary": "Website amherstworldwide.com (read 4 pages: home, about-us, oil-gas-chemicals, plasticizer, enzymes, pharmaceuticals-excipient) shows a broad chemical trading portfolio, not a single product line: (1) Oil & Gas chemicals — corrosion inhibitors, biocide/bactericide, pour point depressant, demulsifiers, defoamers, H2S scavenger, asphaltene/wax inhibitors, desalting chemicals, shale inhibitors, drag reducing agent, LCM (cellulose fibre, gelling agent), weighting agent (hematite), silica flour, PVA, solvents, detergent & catalyst; (2) Surfactants — C12-14 alcohol ethoxylates (CAS 68439-50-9) with full HLB/cloud-point table; (3) Construction chemicals / superplasticizers — PCE water reducers (WR), slump retainers (SR), hybrid PCE (ASTM C494 Type D); (4) Plasticizers — polycarboxylate ether based; (5) Enzymes — Amster-ase, Dextralyse, Polmaxx, Sulphonill, SugarMaxx, Alfa Invert, Mol Star, Mol Booster, Millzyme, Scaleguard CT, Envirozyme A/N, Alfa Odoze-V, DC Culture, Methano Booster, Zymol, Glucozyme Advance (sugar/distillery/wastewater treatment); (6) Pharmaceutical excipients — polysorbates 20/40/60/80/81/85 (CAS 9005-64-5 etc.), Polyoxyl 40 castor oil (61791-12-6), hydrogenated castor oil 40 EO (61788-85-0), Cetomacrogol wax, PEG 200-10000 (25322-68-3), C16-18 alcohol 20 EO (68439-49-6); (7) Pharmaceutical intermediates; (8) Cosmetics & personal care intermediates.",
+ "role_hint": "trader",
+ "comment": "HS 381190 ('other oxidising/reducing preparations, additives, other chemical preparations n.e.s.') is only a partial fit. It can plausibly cover the oilfield additive blends (corrosion inhibitors, demulsifiers, H2S scavenger, PPD, defoamers) and possibly the enzyme/sanitiser blends, but it does NOT cover the bulk of the declared catalogue: alcohol ethoxylates and polysorbates are non-ionic surfactants (3402.42 / 3402.13), PCE superplasticizers are 3824.40, PEGs are 3907.29, PVA is 3905.30, castor-oil derivatives 3823.19, enzymes 3507.90, silica flour 2505/2835, hematite 2601. Per Rule 3 the HS mismatch is NOT a rejection ground — company stays in the base with corrected codes and verdict accepted_hs_corrected. Industry label 'Нефтегаз и химия' is too narrow: the site's own product tree is dominated by sugar/distillery enzymes, pharma excipients and construction admixtures, so the declared industry is a misclassification (partial). Trader signs are explicit: the site calls itself 'Merchant Exporters for Chemical Solutions across numerous Industries' and the About page speaks of 'chemical trade', 'sourcing', 'connect industries with high-quality chemicals' — yet the same pages also say 'we manufacture premium chemical solutions'; no plant, no manufacturing address, no GMP/ISO certificate is published, registered address is a residential/commercial building (Suncity Residency, MIDC Andheri East) and office is inside SEEPZ SEZ. Product lines entirely missing from the single declared HS code: enzymes, pharma excipients, cosmetics intermediates, plasticizers, construction admixtures. All product data above is from the company's own website catalogue only — no customs line was available in this task, therefore every product/HS mapping is 'заявлено, не подтверждено'. No PAN, CIN, revenue or shipment data researched per role scope; null."
+}

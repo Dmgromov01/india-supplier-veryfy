@@ -1,0 +1,18 @@
+{
+ "name_input": "BURAD CHEMICALS PVT LTD",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data could not be verified in this run. The web_search tool returned a backend connection error ('searx: Connection refused') on every query, and direct fetches of registry/aggregator sources all failed: zaubacorp.com (HTTP 403), thecompanycheck.com (HTTP 403), instafinancials.com (HTTP 404), tofler.in search (HTTP 404), quickcompany.in (HTTP 404), mca.gov.in (HTTP 403). Bing fallback returned only irrelevant, unrelated results (sports/inmate-search pages), i.e. no usable hit for 'Burad Chemicals'. Therefore no exact legal entity name, CIN, PAN, GSTIN, incorporation date, registered state, MCA status or audited revenue could be sourced. Per the rules, nothing is invented: all fields are null. IMPORTANT: this is NOT a rejection - the entity is not shown to be non-existent, struck off, liquidated or bankrupt; verification is simply incomplete and must be re-run when registry access (MCA master data / GST public profile) is available. Role left as 'unknown' (no evidence of manufacturing vs trading). Declared HS 382499 (chemical preparations) is not a rejection ground and was not assessed. Revenue FY25/FY26: null - no audited accounts or official filings accessible."
+}

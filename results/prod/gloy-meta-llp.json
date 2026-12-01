@@ -1,0 +1,23 @@
+{
+ "name_input": "GLOY META LLP",
+ "declared_hs": "290960",
+ "actual_hs_list": [
+  "290960",
+  "291590",
+  "291639",
+  "291830",
+  "291819",
+  "320417",
+  "320649",
+  "321290",
+  "381519",
+  "381590",
+  "382499",
+  "390791",
+  "320890"
+ ],
+ "match_status": "partial",
+ "product_summary": "Официальный сайт gloymeta.com (главная страница и раздел MEKP) заявляет производство: (1) Organic Peroxides — MEKP (марки M-50, M-50A, FG-50, FG-40, LG-50), TBPB, TBHP, DTBP, CHP, AAP, BPO, BPO PASTE; (2) Paint Driers / FRP Accelerator — Cobalt Octoate, Manganese Octoate, Lead Octoate, Zirconium Octoate, Barium Octoate, Calcium Octoate, Zinc Octoate, Copper Naphthenate, Cobalt Accelerator; (3) FRP Pigment Paste; (4) Release Agent. Заявленные области применения: paints & coatings, unsaturated polyester resin, printing inks; отрасли — aerospace/defense, marine, piping, water park equipment, button industry, wind energy, printing inks, automotive. Штаб-квартира — Мумбаи, есть собственный производственный участок, R&D-центр и лаборатория (по заявлению сайта).",
+ "role_hint": "manufacturer (заявлено на сайте: 'specializes in the manufacturing of...', собственный завод и R&D-центр). Признаков трейдера в каталоге не выявлено, но фактичность производства по документам не проверялась — вне рамок данной роли.",
+ "comment": "HS 290960 = 'Peroxides of alcohols, ethers, ketones and halogenated derivatives' — это ТОЧНОЕ попадание для ключевой группы: MEKP (methyl ethyl ketone peroxide) и CHP (cumene hydroperoxide) классифицируются в 2909.60. Таким образом заявленный код корректен, но покрывает лишь часть ассортимента. Не покрыты декларацией: (а) диалкилпероксиды TBPB (di-tert-butyl peroxide), DTBP, и гидропероксид TBHP — фактически также 2909.60, т.е. совпадают по коду, но как товарные позиции в декларации не отражены; (б) BPO (benzoyl peroxide) и BPO PASTE — органический пероксид, но не кетон/спирт/эфир, а пероксид кислоты → 2916.39 (peroxyacids and their derivatives) либо 2915.90 в зависимости от формы; AAP (acetyl acetone peroxide) — 2914.19/2914.50 группа кетонов, требует уточнения; (в) Paint Driers — металлические соли органических кислот (октоаты Co, Mn, Pb, Zr, Ba, Ca, Zn; нафтенат меди) → 2915.90/2916.39/2918.19/2918.30 в зависимости от кислоты и металла, а как готовые сиккативы для красок — 3212.90; (г) FRP Pigment Paste → 3204.17 (пигменты и препараты на их основе) или 3212.90; (д) Release Agent → 3824.99 или 3403/3402 в зависимости от состава; (е) Cobalt Accelerator (раствор октоата кобальта в стироле/пластификаторе) → 3815.90 или 2918.19. Итог: код 290960 верен для MEKP/CHP/TBHP/TBPB/DTBP, но декларация неполна — отсутствуют позиции по пероксидам кислот (BPO), сиккативам, пигментным пастам и release agent. Рекомендация: сохранить компанию, оставить 290960 как основной код и дополнить фактическим списком. Отраслевая классификация 'Нефтегаз и химия' — частично некорректна: это specialty chemicals для композитной/лакокрасочной промышленности (FRP, UPR, paints, printing inks), а не нефтегаз. Все перечисленные товары — 'заявлено, не подтверждено': ни одна товарная линия не подтверждена таможенной записью в рамках данной проверки (таможенные данные не исследовались по условиям роли). Сайт не содержит страниц /products/, /about-us/, /contact-us/ (404) — каталог доступен только через боковое меню и карточки отдельных продуктов; реквизиты (CIN, PAN, GSTIN, адрес завода) на сайте не опубликованы — null."
+}

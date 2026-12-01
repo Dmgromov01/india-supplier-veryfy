@@ -1,0 +1,9 @@
+{
+ "name_input": "BURAD CHEMICALS PVT LTD",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "Research could not be completed: the search backend (DuckDuckGo/searx) returned connection errors for every query, Bing returned only unrelated results, and ZaubaCorp/IndiaMART returned HTTP 403/429. The OFAC Sanctions List Search page loaded but its lookup requires an interactive form submission that the GET-only tool cannot perform, so no name was actually screened. Therefore sanctions_hit, court_cases, rating, news_risk and rf_supply are all null — NOT confirmed clean, simply unverified. No public record of this entity was retrieved at all; even its existence as an Indian registered company is unconfirmed from public sources in this session. No evidence of supplies to Russia or the CIS was found, but absence of evidence here reflects tool failure, not a negative finding. Recommend re-running this company when search access is restored, and manually screening the exact registered name against OFAC SDN/SSI, UN, EU, UK OFSI and BIS Entity List, plus Indian court records (eCourts/NCLT) and CRISIL/ICRA/CARE/India Ratings coverage. Per project rules, no rejection is proposed on this basis."
+}
