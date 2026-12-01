@@ -1,0 +1,18 @@
+{
+ "name_input": "UNITED EXPORT COMPANY",
+ "legal_name": "UNITED EXPORT COMPANY (proprietorship name as claimed; legal entity name not verified)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry verification NOT completed - no data could be retrieved. The claimed legal name 'ALFAZ ARIFBHAI KATHIWALA' is an individual's name, which indicates a sole proprietorship (not an MCA-registered company), so no CIN/LLPIN would exist and no MCA status or audited accounts would be publicly available; revenue would only be inferable from GST turnover, which was not accessible. Tooling failed: DuckDuckGo search backend returned connection refused; Google returned HTTP 429; Bing returned only irrelevant results (query terms ignored, results about United Airlines / unrelated pages); Zauba, Tofler, InstaFinancials and mca.gov.in all returned HTTP 403; DuckDuckGo HTML endpoint timed out. Therefore PAN, GSTIN, GST status, incorporation date, registered state and revenue are all null - NOT because they were checked and found absent, but because no public source could be read. No evidence of non-existence, strike-off, liquidation or bankruptcy was found either, so the entity is NOT rejected under the project rules; it is left unverified. Declared HS codes (840590, 841370, 842199, 848180 - pumps, machinery and valve parts) do not match the claimed industry 'IT and electronics'; per project rules this is not a rejection ground and the HS code should be corrected to the factual one. Recommended next step: manual lookup of the proprietor's GSTIN on the GST portal / a public GST profile to confirm the trade name, state of registration and turnover, and to establish whether any real supply activity exists."
+}

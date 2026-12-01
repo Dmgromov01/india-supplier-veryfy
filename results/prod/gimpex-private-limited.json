@@ -1,0 +1,23 @@
+{
+ "name_input": "Gimpex Private Limited",
+ "declared_hs": "853710",
+ "actual_hs_list": [
+  "2511.10 — Barytes (barite), natural barium sulphate",
+  "2506.10 — Quartz (natural sands/quartz)",
+  "2529.10 — Feldspar",
+  "2507.00 — Kaolin / china clay (Clay/Kaolin)",
+  "2521.00 — Limestone flux; limestone and other calcareous stone",
+  "2601.11 / 2601.12 — Iron ore and concentrates; 2601.12 iron ore pellets (agglomerated)",
+  "2606.00 — Bauxite; laterite (laterite itself typically 2530.90 / 2513.10 depending on composition — cannot_verify without spec)",
+  "2701.12 / 2701.19 — Coal (bituminous / other coal)",
+  "2508.10 — Bentonite",
+  "2619.00 — Slag, dross, scalings and similar waste from iron/steel manufacture (mill scale, GBFS)",
+  "2620.99 / 2620.11 — Zinc dross, zinc ash, zinc dust (residues containing mainly zinc)",
+  "7202.xx — Ferro alloys (7202.11 ferro-manganese, 7202.21 ferro-silicon, 7202.50 ferro-silico-chromium etc. — exact grade not stated)",
+  "6815.99 / 6909.xx — Cenosphere (hollow microspheres; classification depends on whether fly-ash based ceramic — cannot_verify without spec)"
+ ],
+ "match_status": "wrong",
+ "product_summary": "Gimpex Private Limited (Chennai, Tamil Nadu; Gimpex House, Linghi Chetty Street, George Town) is an industrial-minerals sourcing/trading and processing house, self-described as a Government of India recognised 'Star Trade House' and a CAPEXIL export award winner. Website product list (gimpex.com/products): Barytes (Barite), Quartz, Feldspar, Clay/Kaolin, Limestone, Iron ore / iron ore pellets, Bauxite / Laterite, Coal, Bentonite, Mill Scale, Cenosphere, Zinc Dross / Zinc Ash / Zinc Dust, Granulated Blast Furnace Slag (GBFS), Ferro Alloys. Declared industries served: oil exploration & fillers, energy, steel making, cement, ceramic, construction & infrastructure, FGD, aluminium, glass, paint & coatings, fertilizer. No electrical, electronic or control-panel products appear anywhere on the site.",
+ "role_hint": "manufacturer_trader — the company states it operates mines and processing units (washing, screening, micronizing, packing) but its own history page describes its origin as a mineral trading house ('transformed us from a regional trader into a global mineral solutions partner') and it explicitly pioneered third-country merchanting of barite. So: processor/trader hybrid, not an equipment maker.",
+ "comment": "HS 853710 (boards, panels, consoles etc. for electric control, for a voltage <= 1000 V) is WRONG and belongs to a completely different industry. The declared industry 'Энергетика' (power engineering) is a misclassification: the site's 'Energy' tab refers to minerals consumed by the energy sector (e.g. barite for drilling mud, limestone for FGD), not to electrical equipment. Per project rule 3 the company is NOT rejected — it is kept and the code corrected to the mineral codes above; verdict accepted_hs_corrected. Product lines entirely missing from the declaration: all 14 mineral categories, notably barite (the company's flagship, 50+ years), iron ore/pellets, bauxite, coal, bentonite, GBFS, mill scale, zinc residues and ferro alloys. Trader signs: 'Star Trade House' status, third-country merchanting, sourcing network across Middle East and Southeast Asia, no product catalogue with technical specifications or HS codes published. All product claims are 'заявлено, не подтверждено' — no customs line, B/L or invoice was checked in this task (out of scope), and the site publishes no HS codes, no shipment records and no buyer references. Note also that several items (cenosphere, laterite, ferro-alloy grades) cannot be pinned to a single HS-6 without a material specification, hence cannot_verify at line level. Sources: http://www.gimpex.com (home), http://www.gimpex.com/products/, http://www.gimpex.com/about-us/. Search backend (DuckDuckGo/searx) was unavailable during this run, so no third-party catalogue (IndiaMART returned HTTP 429) could be cross-checked — noted as a limitation, not as evidence."
+}
