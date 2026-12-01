@@ -1,0 +1,18 @@
+{
+ "name_input": "Neelkanth Plywood Private Limited; NEELKANTH PLYWOOD PVT. LTD",
+ "legal_name": "NEELKANTH PLYWOOD PRIVATE LIMITED (as claimed; not verified against MCA)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data could not be verified in this session. Tooling failures: DuckDuckGo/searx backend refused connections ('Connection refused') on both web_search calls; zaubacorp.com and thecompanycheck.com returned HTTP 403 (bot-blocked); instafinancials.com returned HTTP 404 for the guessed slug; Google returned HTTP 429; Bing returned only irrelevant cached results (PhalkeFactory wiki pages) for all three query variants, so no MCA/GST page was ever reached. Therefore CIN/LLPIN, PAN (and its 4th-character holder type), GSTIN, GST status, incorporation date, registered-office state and MCA status are all null - NOT because they are absent, but because no public source was retrievable. No audited accounts or official filings were accessible, so revenue FY25 and FY26 are null (not estimated). Role left as 'unknown': the name suffix 'Plywood' and declared HS 440724 (plywood with at least one outer ply of tropical wood) suggest a possible manufacturer, but this is inference from the name only, not evidence. Per project rules the entity is NOT rejected: non-existence, strike-off, liquidation or bankruptcy was not established - the record simply could not be checked. Recommended next step: re-run against MCA master data / a paid registry API (e.g. MCA21 company master data, Tofler, IndiaFilings) and a GSTIN lookup by legal name, since free aggregators are blocking automated access. Also note the input gives no state, so the registered-state vs claimed-state comparison cannot be performed."
+}

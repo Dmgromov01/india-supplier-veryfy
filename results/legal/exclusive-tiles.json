@@ -1,0 +1,18 @@
+{
+ "name_input": "EXCLUSIVE TILES",
+ "legal_name": "EXCLUSIVE TILES (unverified trade name; no registry record located)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": "not found in MCA / not verified",
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry verification could not be completed. The input gives a personal name ('KUNAL MOHAN DANGARIYA') as the legal entity, which suggests a sole proprietorship / individual trading as 'EXCLUSIVE TILES' rather than a company - such entities have no CIN/LLPIN and no MCA record, so CIN, incorporation date and MCA status are structurally null. No PAN or GSTIN was supplied in the input and none could be confirmed from a public profile: DuckDuckGo search backend was down (connection refused), Bing returned only irrelevant generic results for the exact-name queries, and registry/aggregator pages (zaubacorp.com, tofler.in, mca.gov.in) returned HTTP 403/429. Therefore GSTIN, GST status, registered state and PAN (with 4th-character holder type) are all null - not public/not retrievable in this session, NOT evidence of non-existence. Revenue FY25/FY26: null - no audited accounts or official filings are public for a proprietorship of this name. Per project rules the entity is NOT rejected: absence of a found record is not proof of non-existence, liquidation or bankruptcy, and no such evidence was found. Role left as 'unknown' (tile trading/manufacturing under HS 690721 is only claimed, not verified). Recommended next step: obtain the GSTIN or PAN directly from the supplier, then re-run verification on the GST portal and MCA master data."
+}

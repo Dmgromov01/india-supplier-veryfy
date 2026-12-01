@@ -1,0 +1,18 @@
+{
+ "name_input": "ESSCO INTERNATIONAL",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "NOT VERIFIED - no registry record could be retrieved. The DuckDuckGo search backend returned 'Connection refused' on both queries; Google returned HTTP 429; Zauba Corp and InstaFinancials returned HTTP 403; TheCompanyCheck search page returned only its marketing landing page with no result rows. Bing returned only unrelated US/foreign 'ESSCO' firms (esscoinc.com, esscoelectric.com, esscoincorporated.com, esscobathware.com etc.) and ignored all India/GSTIN/proprietor qualifiers, so no Indian entity matching 'ESSCO INTERNATIONAL' with proprietor 'Kiran Juneja' was located. Consequently legal_name, CIN/LLPIN, PAN, GSTIN, GST status, incorporation date, registered state, MCA status and FY25/FY26 revenue are all null - none of these are public in any source I could actually open, and I will not invent them. Note on the input: 'KIRAN JUNEJA' is a person's name, not a legal entity name, and the absence of a CIN is consistent with a sole proprietorship or partnership firm rather than a company - such entities have no MCA record at all, only a GSTIN. The claimed industry 'food products and FMCG' is also inconsistent with declared HS 630493 (sacks and bags of polyethylene/polypropylene strip, i.e. woven packaging), so the industry claim should be treated as unconfirmed. Role is set to 'unknown' rather than guessed. Per project rules this is NOT a rejection: there is no evidence the entity does not exist, is struck off, liquidated or bankrupt - the entity simply could not be verified with the tools available. Recommend re-running this company when the search backend is restored, or obtaining the GSTIN directly from the supplier and checking it on the GST portal."
+}

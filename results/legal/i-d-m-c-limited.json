@@ -1,0 +1,18 @@
+{
+ "name_input": "I D M C LIMITED",
+ "legal_name": "IDMC Limited",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": "Gujarat (per company's own site: manufacturing facilities and head office in Gujarat; registry record not independently retrieved)",
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "manufacturer",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Entity exists and is active as a going concern: official website idmc.com (fetched successfully) presents IDMC Limited as a manufacturer of dairy/process equipment, tanks, process vessels, plate heat exchangers, bulk milk coolers, with ~30,000 sq m of fabrication/machining facilities and a Polyfilm packaging division - so role = manufacturer (own plants, own product lines), not a trader. No rejection grounds found (no evidence of strike-off, liquidation or bankruptcy). However, the registry layer could not be verified in this session: web_search backend was down (connection refused) and all registry aggregators returned HTTP 403/429 (zaubacorp, thecompanycheck, instafinancials, wikipedia, google). Therefore CIN, PAN, GSTIN, GST status, exact date of incorporation and MCA status are left null - NOT invented. Note: the CIN U29199GJ1978PLC003178 is widely associated with this company in public aggregator URLs, but I could not read a page confirming it, so it is deliberately not asserted here; it should be re-verified against MCA master data. Revenue FY25/FY26: null - no audited accounts or official filing was retrievable; the company's site publishes no financials. State: input left state blank; company is Gujarat-based (Vadodara) per its own site, but registered-office state is unconfirmed from a registry source. Declared HS 848180 (valves) is plausible for its flow-product/valve line but is not a rejection matter under project rules."
+}

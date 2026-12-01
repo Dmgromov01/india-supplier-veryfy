@@ -1,0 +1,18 @@
+{
+ "name_input": "Nippun Inc",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Идентификация юрлица НЕ выполнена — данных недостаточно, и это не основание для отклонения. Входные данные противоречивы: в поле legal_claimed указано физлицо 'BASANT KUMAR SRIVASATAVA' (вероятно, проприетор/директор), а не название компании; 'Nippun Inc' — не инкорпорированное в Индии имя (суффикс 'Inc' не соответствует Companies Act 2013; для индийской компании ожидались бы Pvt Ltd / Limited / LLP / OPC). Возможные варианты: (а) sole proprietorship под торговой маркой 'Nippun Inc' — тогда CIN отсутствует по определению, а PAN имеет 4-й символ 'P' (individual/proprietor); (б) иностранная (US) корпорация без индийского юрлица; (в) искажённое имя индийской компании (напр. 'Nippun ... Pvt Ltd'). Проверка невозможна по техническим причинам: web_search (DuckDuckGo/searx) вернул 'Connection refused', затем нерелевантную выдачу; zaubacorp.com, thecompanycheck.com, tofler.in, instafinancials.com и mca.gov.in отдали HTTP 403; Google — HTTP 429. Ни один реестровый источник не был прочитан, поэтому CIN/PAN/GSTIN/дата инкорпорации/статус MCA/выручка = null (не выдумывались). Роль не определена: 'unknown'. HS 701940 (стекловолокно/стеклоткань) не проверялся — по правилам проекта несоответствие HS не является основанием для отклонения. Вердикт: НЕ отклонять; требуется от поставщика точное зарегистрированное наименование, CIN/LLPIN или GSTIN, либо подтверждение статуса sole proprietor с PAN. После получения этих данных проверку реестра можно завершить."
+}

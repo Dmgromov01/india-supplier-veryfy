@@ -1,0 +1,9 @@
+{
+ "name_input": "I D M C LIMITED",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "Risk-only check as of 2026-11-23. Sanctions: no match found for 'IDMC Limited' in retrievable sources; OFAC Sanctions List Search (sanctionssearch.ofac.treas.gov, SDN list last updated 11/23/2026) is a JavaScript-driven tool whose query results could not be retrieved via plain HTTP, and the UN/EU/UK/BIS lists could not be queried because the search backend (DuckDuckGo/searx) returned 'Connection refused' for all queries. Therefore sanctions_hit is null = NOT verified, not a confirmed negative. Court cases: no records retrieved; NCLT/NCLAT/eCourts and the IBBI insolvency database were not queryable in this session, so court_cases is null (not public/not retrieved) rather than 'no cases'. Rating: no CRISIL/CARE/ICRA/India Ratings action found; CRISIL ratings-list URL returned 404 and no rating page was reachable, so rating is null with no date. News risk: no negative news located; Bing queries for 'IDMC Limited' returned only name-collision noise (Internal Displacement Monitoring Centre, Informatica IDMC, IDMC-15 congress, idmc.us) plus the company's own site idmc.com, which describes it as a dairy/cattle-feed/pharma/beverage equipment and polyfilm manufacturer in Anand, Gujarat — no adverse coverage identified, but absence of results here is a tooling limitation, not a clean bill of health. RF/CIS supply: no evidence of supplies to Russia or CIS found in any retrievable source; rf_supply null (unconfirmed). Per project rules, sanctions/court/criminal matters are not rejection grounds and none are asserted here. Recommend re-running sanctions screening (OFAC/EU/UK/BIS) and Indian court/insolvency checks manually before any decision; all nulls above must be treated as unverified, not as cleared."
+}

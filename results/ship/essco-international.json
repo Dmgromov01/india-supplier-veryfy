@@ -1,0 +1,8 @@
+{
+ "name_input": "ESSCO INTERNATIONAL",
+ "export_status": "confirmed",
+ "export_evidence": "ImportKey India customs record (1 record seen, counter 'Total Shipments 1 Records detected'): \"2024-01-31 | ESSCO INTERNATIONAL., | ESSCO INTERNATIONAL | ASSORTED ITEMS (RUGS,BATHMATS,THROW,CUSHION)MADE OF COTTON &POLYESTER AS PER INV.402PCS (RETURN EXHIBITIONS GOODS) | FRANKFURTMAIN INTL, GERMANY | Delhi Air Cargo, India | HS 57029210 | BOL 9919826\" — source: https://importkey.com/countries/india/essco-international (rows actually seen: 1 shipment row; buyer table shows 1 counterparty, 2 port lanes).",
+ "domestic_status": "unknown",
+ "domestic_evidence": "No public GST turnover band, GeM/CPPP tender or contract record found for this entity; web_search backend was unavailable (searx connection refused) and volza/eximpedia/trademo returned HTTP 403, so domestic supply could not be checked.",
+ "note": "Only one customs line exists and it is a return of exhibition goods (HEMTEXTILES 2024/2025 Messe Frankfurt booth B11) — i.e. a re-import of own display samples, not a commercial sale to a foreign buyer. So 'confirmed' export status rests on a single 2024-01-31 Delhi Air Cargo → Frankfurt lane; no repeat commercial shipments visible. Declared HS 630493 (bed/table linen of synthetic fibres) does not match the actual recorded HS 57029210 (machine-made carpets/rugs of man-made textile materials) — per project rules this is not a rejection ground: company stays in the base, HS should be corrected to 57029210 (secondary lines: 6304/6302 for throws/cushions). Claimed owner 'KIRAN JUNEJA' and industry 'food & FMCG' are unverified and inconsistent with the observed textile/home-textile product line; no PAN/CIN public. Revenue and export volume: null (not public)."
+}
