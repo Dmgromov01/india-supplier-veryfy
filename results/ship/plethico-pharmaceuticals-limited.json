@@ -1,0 +1,8 @@
+{
+ "name_input": "Plethico Pharmaceuticals Limited",
+ "export_status": "unknown",
+ "export_evidence": null,
+ "domestic_status": "unknown",
+ "domestic_evidence": null,
+ "note": "Следов поставок не подтверждено и не опровергнуто: ни одной фактической записи об отгрузке получить не удалось. ImportKey по двум слагам (plethico-pharmaceuticals-limited, plethico-pharmaceuticals-pvt-ltd) отдал только шаблон-заглушку: 'Join ImportKey to view the import and export data records of companies all over the world' — счётчик записей и таблица отгрузок не отрисованы, фактически видно 0 строк из заявленных платформой 'millions of shipment records'. Volza, Eximpedia, Trademo — HTTP 403; ImportGenius — JS-челлендж, 0 строк. web_search (DuckDuckGo/searx) на всех 4 попытках вернул 'no results (searx: Connection refused)' — поиск по домену, СМИ, NCLT/инсолвентности и GST-оборотам выполнить не удалось. Поэтому: export_status и domestic_status = unknown (не none_found — отсутствие данных о платформах не равно отсутствию отгрузок), выручка и объём экспорта = null, не выдумывались. ВАЖНО по правилу 5: заявления сайта/каталогов фактом не считаются, но и обратного вывода сделать нельзя — статус 'заявлено, не подтверждено' здесь тоже не применим, т.к. страницы-заявления прочитать не удалось. Требуется повторный прогон при работающем поиске: проверить таможенные записи India (импорт/экспорт) по обоим именам, GST-оборот и статус юрлица (CIN/PAN не публичны в полученных источниках — null). HS 330499 (косметика) против заявленной отрасли 'Продукты питания и FMCG' и имени 'Pharmaceuticals' — расхождение не проверено, но по правилу 3 HS не является основанием для отклонения."
+}

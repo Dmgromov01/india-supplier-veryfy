@@ -1,0 +1,18 @@
+{
+ "name_input": "N B AGRI EXPORT",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Не подтверждено ни одного регистрационного реквизита. Причина техническая: поисковый бэкенд (DuckDuckGo/searx) возвращал 'Connection refused' на всех запросах; zaubacorp.com и instafinancials.com отдали HTTP 403, thecompanycheck.com — 404, mca.gov.in — 403, Google — 429, Bing игнорировал кавычки и выдавал нерелевантные результаты (New Balance, NBA и т.п.). Никаких данных о существовании юрлица, CIN/LLPIN, PAN, GSTIN, дате инкорпорации, штате регистрации, статусе MCA и выручке получить не удалось — все поля оставлены null, ничего не домысливалось. Название 'N B AGRI EXPORT' по формату похоже на торговое наименование ИП (proprietorship) или неформального экспортёра, у которого может не быть CIN вовсе, но это лишь предположение, не подтверждённое источником. Роль классифицирована как 'unknown'. Отклонение (rejected) НЕ применяется: отсутствие данных не равно несуществованию юрлица — по правилам проекта отклонять можно только при подтверждённой ликвидации/банкротстве/struck off. Заявленный HS (120242 — арахис/groundnut, не обжаренный; 200811 — продукты из арахиса) не проверялся и по правилам проекта не является основанием для отклонения. Требуется повторная проверка при восстановлении доступа к реестрам (MCA master data, GST-портал) или запрос у поставщика его GSTIN/CIN напрямую."
+}

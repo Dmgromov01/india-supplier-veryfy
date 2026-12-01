@@ -1,0 +1,8 @@
+{
+ "name_input": "GEPL",
+ "export_status": "unknown",
+ "export_evidence": "No shipment row obtained. ImportKey page https://importkey.com/countries/india/gayatri-engimech-private-limited returned only a paywall shell: 'Shipments available for GAYATRI ENGIMECH PRIVATE LIMITED, refreshed daily' — zero actual rows, zero dates, zero B/L numbers, zero destinations visible. volza.com/p/gayatri-engimech/, eximpedia.app, trademo.com, importgenius.com and zaubacorp.com all returned HTTP 403 / JS challenge; DuckDuckGo search backend was down (connection refused) and Bing returned only unrelated 'Gayatri Mantra' results. No export record with date, destination, HS code or B/L number could be retrieved.",
+ "domestic_status": "unknown",
+ "domestic_evidence": "No GST turnover band, GeM/CPPP tender award or annual-report split could be retrieved. All company-data aggregators (thecompanycheck, zaubacorp) blocked with HTTP 403; no accessible GeM/CPPP listing found. GSTIN and turnover: null (not public in accessible sources).",
+ "note": "Следов поставок не найдено — но и не опровергнуто: ни экспортных отгрузок, ни внутренних поставок подтвердить не удалось, все источники закрыты (403/paywall) либо поисковики недоступны в этой сессии. Статус 'unknown', а не 'none_found', именно потому что проверка технически не состоялась, а не потому что записей нет. Заявленный HS 847431 (оборудование для смешивания/перемешивания — бетоносмесители) соответствует профилю 'Gayatri Engimech' как производителя бетоносмесительных установок, но это каталог/сайт, а не факт отгрузки — по правилу 5 в доказательство не идёт. Выручка: null. Объём экспорта: null. Требуется повторная проверка с доступом к платным базам (Volza/Eximpedia) или к GST-порталу."
+}

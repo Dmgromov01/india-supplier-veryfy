@@ -1,0 +1,18 @@
+{
+ "name_input": "BHARATH INDUSTRIAL WORKS",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Реестровая идентификация НЕ выполнена: ни один публичный источник не удалось прочитать. Ход проверки: (1) web_search (DuckDuckGo/searx) — бэкенд недоступен, ошибка соединения; (2) zaubacorp.com — HTTP 403; (3) thecompanycheck.com — HTTP 404 на поисковом URL; (4) google.com/search — HTTP 429; (5) bing.com по запросам «\"BHARATH INDUSTRIAL WORKS\" GSTIN» и «\"Bharath Industrial Works\" Coimbatore OR Chennai GST proprietor» — выдал только нерелевантные результаты (актёр Bharath, колледж), ни одного профиля компании; (6) duckduckgo.com/html — таймаут; (7) indiafilings.com/search — только заглушка поиска без результатов; (8) mca.gov.in Master Data — HTTP 403. Вывод: подтвердить существование юрлица, CIN/LLPIN, PAN, GSTIN, дату регистрации, штат и статус MCA невозможно — все поля null, НЕ выдуманы. Название «BHARATH INDUSTRIAL WORKS» по форме не похоже на компанию (нет суффикса Pvt Ltd/Limited/LLP) — вероятнее всего это проприетарное дело или партнёрство, у которого CIN отсутствует по определению, а PAN/GSTIN доступны только через платные/закрытые реестры; это гипотеза, не подтверждённый факт. Роль (manufacturer/trader) не установлена — null/unknown. Выручка FY25/FY26: для проприетарных фирм аудиторская отчётность в открытом доступе отсутствует, поэтому null. Отклонение (rejected) НЕ применяется: оснований «юрлицо не существует / ликвидировано / банкрот» нет — отсутствие данных не равно отсутствию компании. Требуется повторная проверка при доступном реестре (MCA Master Data, GST-портал по GSTIN, или GSTIN от поставщика)."
+}

@@ -1,0 +1,8 @@
+{
+ "name_input": "TR Global Instruments",
+ "export_status": "unknown",
+ "export_evidence": "ImportKey page for slug 'tr-global-instruments' returned only the empty template: 'Shipments available for TR GLOBAL INSTRUMENTS, refreshed daily' — zero shipment rows, zero dates, zero destinations, zero B/L numbers rendered. Second slug 'tr-global-instrument' returned the identical empty template. Source counter: 2 ImportKey pages opened, 0 shipment records actually seen.",
+ "domestic_status": "unknown",
+ "domestic_evidence": "No GST turnover band, GeM/CPPP tender, contract or annual-report split was found. Search backend (DuckDuckGo/searx) returned 'Connection refused' on both queries, so no domestic-supply page could be located; volza, eximpedia and trademo free views all returned HTTP 403. Source counter: 0 domestic records seen.",
+ "note": "Следов поставок не найдено — ни по экспорту, ни по внутреннему рынку. Это НЕ подтверждение отсутствия отгрузок: это отсутствие доступа к данным. ImportKey отдал только шаблон без строк (0 записей на 2 варианта слага), volza/eximpedia/trademo — 403, поисковик недоступен (connection refused), Google — 429. Заявленный HS 853110 (электрические сигнализаторы/сирены) и заявленное юрлицо 'ESENESS VENTURES' ничем не подтверждены: ни одна таможенная запись, ни один GST-оборот не найдены. Выручка и объём экспорта — null (не выдумываю). Статус 'TR Global Instruments' vs 'ESENESS VENTURES' не сверен — реестры вне области задачи. Рекомендация: повторить проверку при доступном поиске или платном доступе к таможенным данным; до этого — 'заявлено, не подтверждено'."
+}

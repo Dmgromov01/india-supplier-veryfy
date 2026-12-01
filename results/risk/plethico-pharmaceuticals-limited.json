@@ -1,0 +1,9 @@
+{
+ "name_input": "Plethico Pharmaceuticals Limited",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "RISK-ONLY PASS NOT COMPLETED — no verifiable data obtained. Tooling failure: DuckDuckGo/searx backend refused connection on both queries; Bing returned wholly irrelevant results (golf equipment, NEET counselling, Gmail help) for every query variant; Google returned HTTP 429; indiankanoon.org and thecompanycheck.com returned HTTP 403; OFAC Sanctions List Search is a JS-only form and its API endpoint returned HTTP 403, so no SDN/UN/EU/UK/BIS screening could actually be executed. Therefore sanctions_hit, court_cases, rating, news_risk and rf_supply are all null — this is 'not checked', NOT 'clean'. Do not read null as a negative finding. Context only (unverified, from general background knowledge, must be re-confirmed before use): Plethico Pharmaceuticals Ltd is an Indore-based (Madhya Pradesh) pharma manufacturer that was listed on BSE/NSE and is widely reported to have faced severe financial distress and lender-driven recovery/insolvency-type proceedings around 2013-2016; no credit rating, court docket, regulator action or Russia/CIS supply record could be confirmed from a primary source in this pass. Per project rules, financial distress, sanctions exposure or litigation are NOT rejection grounds — they are neutral 'есть сложности' notes. RECOMMENDATION: re-run this risk pass when search access is restored, specifically against OFAC SDN CSV download, indiankanoon.org, NCLT Ahmedabad/Indore benches, IBBI, CRISIL/ICRA/CARE rating rationales, and Indian trade/Russia-CIS shipment records."
+}
