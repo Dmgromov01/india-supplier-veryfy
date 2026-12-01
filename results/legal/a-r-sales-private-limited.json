@@ -1,0 +1,18 @@
+{
+ "name_input": "A.R. Sales Private Limited",
+ "legal_name": "A R SALES PRIVATE LIMITED (as claimed in input; exact MCA spelling NOT verified)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data could not be verified in this session. Tooling failed: web_search backend returned 'Connection refused' (searx) on both queries; DuckDuckGo HTML timed out; Google returned only a redirect stub; Bing returned only generic 'letter A' results for all three query variants (no company hits); MCA master-data page returned HTTP 403; ZaubaCorp and TheCompanyCheck returned HTTP 403; Tofler search returned 404; InstaFinancials returned 404. Therefore CIN/LLPIN, PAN, GSTIN, GST status, incorporation date, registered-office state and MCA status are all null — NOT because they do not exist, but because no public source was reachable. No revenue figures are asserted: audited accounts/official filings were not accessible, so FY25 and FY26 revenue are null. Role cannot be determined from registry data alone and is set to 'unknown' (no basis to classify as manufacturer or trader). Per project rules, this company is NOT rejected: there is no evidence of non-existence, strike-off, liquidation or bankruptcy — absence of accessible records is not proof of absence of the entity. Also note the input itself is thin: no PAN, no state claimed, and the name 'A.R. Sales' is a very common Indian trading name with many possible distinct legal entities (e.g. in Delhi, Tamil Nadu, Maharashtra), so a CIN-level match must be confirmed before any data is attached. Recommended next step: manual MCA master-data lookup by exact name and state, plus GST portal 'Search Taxpayer' by legal name, to obtain CIN, PAN (4th character: P=individual, C=company, F=firm, H=HUF, A=AOP, T=trust) and GSTIN. Declared HS 853710 (electrical control panels) is not a rejection ground per rules and is left as-is pending factual verification."
+}

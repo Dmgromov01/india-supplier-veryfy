@@ -1,0 +1,16 @@
+{
+ "name_input": "SARDA GUM & CHEMICALS",
+ "declared_hs": "130190;130232;130239;391390",
+ "actual_hs_list": [
+  "130232 (guar gum powder - declared, corroborated by product line)",
+  "130190 (other natural gums - cassia tora gum, tamarind xyloglucan, konjac gum, karaya-type gums)",
+  "130239 (mucilages from other plants - carrageenan, psyllium husk powder)",
+  "391390 (xanthan gum, carboxymethyl cellulose / CMC - chemically modified natural polymers)",
+  "130219 (super critical fluid extracts - plant extracts, NOT in declaration)",
+  "130232 / 130239 (guar/cassia splits and food-grade hydrocolloid blends - same headings, different form)"
+ ],
+ "match_status": "partial",
+ "product_summary": "Website sardagum.com lists: Guar Gum Powder; Cassia Tora Gum; Tamarind Xyloglucan; Carrageenan; Konjac Gum; Psyllium Husk Powder; Xanthan Gum; Carboxymethyl Cellulose (CMC); Super Critical Extracts. Applications: food (bakery, sauces/dressings, beverage, confectionery, dairy/ice cream, pet food, plant-based), oil & gas drilling, personal care & pharma, textile printing. About page states 7 manufacturing facilities in Rajasthan (flagship plant Pali Marwar, F-54 2nd Phase Industrial Area), founded 1968, cumulative output ~20,000 MT of gums and dietary fibres, food-grade 40-400 mesh, viscosity 100-10,000 CPS at 1%, FSSC 22000 certified, gluten-free/non-GMO/organic/kosher claims.",
+ "role_hint": "manufacturer (self-described manufacturer and exporter, own plants in Pali, Rajasthan; Mumbai Kalbadevi office is sales/corporate only - no trader signs found)",
+ "comment": "Сверка по сайту (sardagum.com, главная + About Us, прочитано 2 страницы): заявленные коды в основном соответствуют реальному ассортименту. 130232 (гуаровая камедь) — подтверждается товарной линейкой Guar Gum Powder. 130190 (прочие природные камеди) — покрывает Cassia Tora Gum, Tamarind Xyloglucan, Konjac Gum. 130239 (слизи из прочих растений) — покрывает Carrageenan и Psyllium Husk Powder. 391390 — покрывает Xanthan Gum и Carboxymethyl Cellulose (химически модифицированные природные полимеры). Статус: partial, а не exact, по двум причинам: (1) в декларации отсутствует позиция Super Critical Extracts — это растительные экстракты, ориентировочно 130219, отдельная товарная линия, не покрытая заявленными кодами; (2) 391390 в декларации выглядит как «химия», тогда как фактически это пищевые гидроколлоиды (ксантан, КМЦ) — код верный, но отраслевая метка «Нефтегаз и химия» вводит в заблуждение. Отраслевая классификация: компания — пищевой/агро-переработчик гидроколлоидов (food ingredients), а не нефтегазохимия; нефтегаз — лишь одно из применений (буровые растворы), а не отрасль. Признаков трейдера не найдено: собственные 7 заводов в Раджастхане, вертикальная интеграция, сертификация FSSC 22000. Все товарные позиции — «заявлено, не подтверждено»: ни одна строка не сверена с таможенной декларацией или B/L, факт отгрузок в рамках этой роли не проверялся. Код не отклоняет компанию (правило 3): вердикт accepted_hs_corrected — добавить 130219 для экстрактов, уточнить отрасль на «пищевые ингредиенты / гидроколлоиды». Юрлицо на сайте указано как «SARDA GUMS AND CHEMICALS» (в запросе «SARDA GUM & CHEMICALS») — расхождение в названии, требует сверки с регистрационными данными, но это вне рамок данной роли."
+}

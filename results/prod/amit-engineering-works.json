@@ -1,0 +1,9 @@
+{
+ "name_input": "AMIT ENGINEERING WORKS",
+ "declared_hs": "741210",
+ "actual_hs_list": [],
+ "match_status": "cannot_verify",
+ "product_summary": "Реальные продукты не установлены. Ни сайта, ни каталога, ни страницы IndiaMART получить не удалось: DuckDuckGo-бэкенд недоступен (connection refused), IndiaMART отдаёт HTTP 429, Bing по запросам «\"Amit Engineering Works\" India», «\"Amit Engineering Works\" brass OR copper OR indiamart», «\"Amit Engineering Works\" Jamnagar OR Rajkot OR Ahmedabad OR Ludhiana» выдаёт только нерелевантные результаты про имя «Amit» (youtube/amit-learning/wikipedia) — ни одной страницы компании. Следов товарной номенклатуры не найдено.",
+ "role_hint": "unknown",
+ "comment": "HS 741210 = «трубы и трубки из рафинированной меди» (Copper tube fittings/pipe fittings of refined copper). Заявленный код НЕ подтверждён и НЕ опровергнут — нет ни одного источника с перечнем продукции. Внутреннее противоречие в заявке: industry_claimed = «IT и электроника», тогда как HS 741210 относится к медным трубкам/фитингам (сантехника, теплообмен, HVAC) — это признак отраслевой мис-классификации в декларации, а не основание для отклонения (правило 3). Никаких данных о трейдерских признаках (нет каталога, нет бренда, нет адреса) — role_hint = unknown, не выдумываю. Все товарные позиции: заявлено, не подтверждено. Для верификации нужен либо рабочий поиск, либо прямые ссылки на сайт/каталог/карточку IndiaMART от заказчика. Компания сохраняется в базе, вердикт по HS — cannot_verify, код не меняется до появления фактического перечня продукции."
+}

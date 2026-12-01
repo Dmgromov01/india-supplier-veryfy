@@ -1,0 +1,21 @@
+{
+ "name_input": "BHILOSA INDUSTRIES PRIVATE LIMITED",
+ "declared_hs": "540233;550320",
+ "actual_hs_list": [
+  "540233",
+  "540246",
+  "540247",
+  "540252",
+  "540233 (DTY, textured polyester filament yarn)",
+  "540247 / 540246 (FDY, POY - untwisted/single polyester filament yarn)",
+  "550320 (PSF - polyester staple fibre, not carded/combed)",
+  "5509 (spun yarn from PSF - potential downstream, not confirmed as own output)",
+  "600632 / 6006 (circular knitted fabric of synthetic fibres)",
+  "6005 / 6004 (warp knitted greige fabric, incl. pile)",
+  "320649 / 3206 (master batch - black pigment preparation for POY)"
+ ],
+ "match_status": "partial",
+ "product_summary": "Manufacturer of 100% polyester yarns and fibres. Per own site (bhilosa.com/products): DTY Draw Texturised Yarn 50-1000 denier (capacity 638,750 MTPA); FDY Fully Drawn Yarn 30-1000D (328,500 MTPA); ATY Air Textured Yarn 110-1000D (6,000 MTPA); POY Partially Oriented Yarn 52-1700D (620,500 MTPA); black Master Batch for POY (4,320 MTPA, Coperion line); Circular Knitted Fabric 70-100D (18,000 MTPA, Mayer & CIE); Warp Knitted Greige Fabric up to 5530mm width, also nylon/viscose/tri-acetate (32,500+ MTPA, Karl Mayer); PSF Polyester Staple Fibre 0.8-3.0D, 32-51mm cut length, 450 MT/day / 162 KTPA at Naroli, Silvassa (Oerlikon Neumag). Also lists PSY in the menu (page not reachable, 404). Plant: Survey No. 181, Sayali Road, Village Rakholi, Silvassa, DNH&DD; HO: Ascent Worli, Mumbai. ISO 9001:2015, ISO 45001:2018, OEKO-TEX 100.",
+ "role_hint": "manufacturer",
+ "comment": "HS mapping: declared 540233 = 'Textured filament yarn of polyester' (verified, tariffnumber.com CN 54023300) — EXACT match to the DTY line, which is the company's largest single product (638,750 MTPA). Declared 550320 = 'Staple fibres of polyesters, not carded, combed or otherwise processed for spinning' (verified, CN 55032000) — EXACT match to the PSF plant (450 MT/day, Naroli Silvassa). So both declared codes are correct and corroborated by the company's own product/capacity pages. Status = partial, not exact, because the declaration omits several real product lines: FDY and POY (both non-textured single polyester filament yarn, HS 5402.46/5402.47 — a different 6-digit subheading from 540233, so they are NOT covered by the declared code), ATY (air textured, arguably 540233 but a distinct process), warp-knitted and circular-knitted fabrics (Ch. 60), and black master batch (Ch. 32). Industry misclassification: the claimed industry 'Продукты питания и FMCG' (food & FMCG) is WRONG — this is a polyester filament yarn / man-made fibre / knitted fabric producer, i.e. textiles (HS Ch. 54, 55, 60) plus a pigment master-batch line (Ch. 32). No food or FMCG product appears anywhere on the site. Trader signs: none — the site shows owned plant, machinery brands (Barmag, TMT, Chonglee, Aalidhra, Karl Mayer, Mayer & CIE, Oerlikon Neumag, Coperion) and stated capacities, consistent with a genuine manufacturer, not a trader. Per project rule 3, the industry/HS discrepancy is NOT grounds for rejection: company is retained, industry corrected to textiles/man-made fibres, and the code list should be extended to 540233 + 540246/540247 + 550320 (+ 6006/6005, 320649 if those lines are exported). All product and capacity figures above are 'заявлено, не подтверждено' — taken from the company's own website, not from any customs line; no shipment record was checked in this task (out of scope)."
+}

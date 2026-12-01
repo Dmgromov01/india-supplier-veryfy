@@ -1,0 +1,18 @@
+{
+ "name_input": "JADE SPECIAL METALS",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Реестровых данных найти не удалось. Поисковый бэкенд (DuckDuckGo/searx) был недоступен на момент проверки; Bing по запросам \"JADE SPECIAL METALS\" + GSTIN / proprietor / IndiaMART / Jain выдавал только нерелевантные результаты про нефрит (jade gemstone), без единого упоминания компании. Прямой доступ к реестровым источникам заблокирован: zaubacorp.com — HTTP 403, instafinancials.com — HTTP 403, mca.gov.in (MCA FO services) — HTTP 403, thecompanycheck.com — 404. Входные данные неполные: legal_claimed = \"CHIRAG MOTILAL JAIN\" — это имя физлица, а не название юрлица, что указывает на возможную форму sole proprietorship / partnership (тогда CIN отсутствует по определению, а PAN — физический, 4-й символ 'P'). Однако это лишь предположение, документально не подтверждено, поэтому все поля оставлены null. CIN/LLPIN, PAN, GSTIN, дата регистрации, штат регистрации, статус MCA, выручка FY25/FY26 — не подтверждены публичными источниками, null, не выдуманы. Роль (manufacturer/trader) не установлена — null/unknown. Отклонение НЕ применяется: отсутствие подтверждения существования при недоступности реестров не равно доказанному отсутствию юрлица (правило 3). Требуется повторная проверка при доступных реестрах (MCA master data, GST-портал) или запрос PAN/GSTIN у поставщика напрямую. Заявленный HS 842489 (оборудование для распыления/разбрызгивания жидкостей) не соответствует заявленной отрасли \"Металлургия и горнодобыча\" — по правилу 3 это не основание для отклонения, код подлежит уточнению по фактической номенклатуре."
+}

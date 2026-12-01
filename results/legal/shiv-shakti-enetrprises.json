@@ -1,0 +1,18 @@
+{
+ "name_input": "Shiv Shakti Enetrprises",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Идентификация не выполнена: ни один реестровый источник не удалось прочитать. Ход проверки: (1) DuckDuckGo-поиск по 'Shiv Shakti Enterprises' + 'Ashok Thote' — бэкенд недоступен (connection refused); (2) Google — редирект-заглушка без результатов; (3) Bing по обоим запросам — выдал нерелевантную выдачу (Wikipedia 'shiv', Microsoft), т.е. точных совпадений по связке 'Shiv Shakti Enterprises' + 'Ashok Thote' не найдено; (4) zaubacorp.com — HTTP 403; (5) tofler.in — 404 на поиске; (6) instafinancials.com — 404; (7) indiafilings.com — только лендинг без данных; (8) mca.gov.in Master Data — HTTP 403. ВАЖНО: 'ASHOK THOTE' в поле legal_claimed — это, судя по формату, имя физлица (вероятный proprietor/партнёр), а не название юрлица; 'Shiv Shakti Enetrprises' — с опечаткой в исходных данных (Enetrprises). Если это ИП/проприеторство (sole proprietorship), то CIN/LLPIN у него не существует в принципе, а PAN и GSTIN можно подтвердить только по GST-профилю, который получить не удалось. Никаких CIN, PAN, GSTIN, даты регистрации или выручки не выдумываю — все поля null. Отклонение НЕ применяется: отсутствие данных не равно несуществованию юрлица (правило 3). Роль оставлена 'unknown' — по названию и заявленному HS 210111 (пищевые продукты/FMCG) нельзя отличить производителя от трейдера. Требуется повторная проверка при доступных реестрах: MCA Master Data по точному названию, GST-портал (search GSTIN by trade name 'Shiv Shakti Enterprises' в штате Махараштра — фамилия Thote распространена в Видарбхе), либо запрос точного написания названия и GSTIN у поставщика."
+}
