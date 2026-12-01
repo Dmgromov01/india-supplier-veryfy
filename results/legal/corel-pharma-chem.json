@@ -1,0 +1,18 @@
+{
+ "name_input": "COREL PHARMA CHEM",
+ "legal_name": "Corel Pharma Chem (exact legal form not verified — likely \"Corel Pharma Chem Private Limited\", unconfirmed)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data could NOT be verified in this session. The web_search tool was down (searx connection refused) and all registry aggregators returned blocks/404s: zaubacorp.com and thecompanycheck.com returned HTTP 403, tofler.in and instafinancials.com returned 404 for the guessed slugs, Google returned HTTP 429, DuckDuckGo timed out, and Bing returned only irrelevant results about Corel Corporation (the Canadian software firm) — no Indian registry page surfaced. The only page successfully read was the company's own website corelpharmachem.com, which was showing a 'Website Under Maintenance' placeholder with contact details (corel@corelpharmachem.com, +91-8000880011/22/33) and no CIN, GSTIN, incorporation date or financials. Therefore CIN/LLPIN, PAN, PAN holder type, GSTIN, GST status, incorporation date, registered state, MCA status and FY25/FY26 revenue are all reported as null — NOT because they are absent, but because they were not publicly retrievable with the tools available. No identifiers or figures were guessed or constructed. Role left as 'unknown': the site's product line (pharmaceutical excipients, consistent with declared HS 340242 / 390690) suggests manufacturing, but this is a catalogue claim, not a registry fact, so it is not asserted. Per project rules the company is NOT rejected — non-existence, strike-off, liquidation or bankruptcy was not established; the entity appears to be active (live website, working contact channels). Recommended follow-up: re-run against MCA master data / Zauba / Tofler with a working search backend, or obtain the GSTIN directly from the supplier's invoice or GST certificate, then re-verify state of registration and audited FY25/FY26 turnover."
+}

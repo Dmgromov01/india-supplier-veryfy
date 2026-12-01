@@ -1,0 +1,22 @@
+{
+ "name_input": "HONOUR LAB LIMITED",
+ "declared_hs": "293349;293359;293399;293499",
+ "actual_hs_list": [
+  "293329",
+  "293339",
+  "293399",
+  "292419",
+  "292519",
+  "292429",
+  "291719",
+  "292249",
+  "292320",
+  "292419",
+  "293499",
+  "382499"
+ ],
+ "match_status": "partial",
+ "product_summary": "Honour Lab Limited (Hyderabad, Telangana; registered office Nexity Tower 30, Raidurg) is a small-molecule CDMO + API manufacturer with 8 manufacturing facilities, 1 R&D site, 45+ years of operations. Website (honourlab.com/our-products, /specialty) lists three real product blocks: (1) Pharmaceutical reagents for amide coupling / peptide synthesis — 1,1'-Carbonyldiimidazole (CAS 530-62-1), EDC hydrochloride (CAS 25952-53-8), N,N'-Disuccinimidyl carbonate (CAS 74124-79-1), N-Hydroxysuccinimide (CAS 6066-82-6); (2) Excipients — Sodium Stearyl Fumarate (CAS 4070-80-8), Salcaprozate Sodium (CAS 203787-91-1), Glycine HCl (CAS 6000-43-7); (3) APIs by therapeutic category (page not reachable — 404 on /apis, /therapeutic-categories, /apis-1) plus Specialty Chemicals: fluorinated building blocks/intermediates for agrochemicals, electronics (semiconductors, conductive polymers, displays), high-performance materials. CDMO services: custom synthesis, process & analytical development, non-GMP and GMP clinical supply, commercial API manufacturing (NCEs and generic APIs).",
+ "role_hint": "manufacturer",
+ "comment": "Сверка по открытому каталогу honourlab.com (страницы /our-products и /specialty, прочитаны 23.11.2026). Заявленные коды 2933.49 / 2933.59 / 2933.99 / 2934.99 — это гетероциклические соединения (пиримидины, пиперазины, прочие азот-гетероциклы, прочие нуклеиновые кислоты/гетероциклы). Совпадение ЧАСТИЧНОЕ: 2933.99 и 2934.99 формально покрывают «прочие гетероциклические соединения» и могут соответствовать части API-портфеля, но ни один конкретный продукт из каталога под 2933.49/2933.59 не подводится — эти подсубпозиции в открытом каталоге не подтверждены. Фактически видимый ассортимент ложится в другие товарные позиции: CDI (530-62-1) и DSC (74124-79-1) — производные имидазола/карбонаты, ближе к 2933.29/2920.90; EDC HCl (25952-53-8) — карбодиимид, 2925.29; N-гидроксисукцинимид (6066-82-6) — 2925.19/2928; стеарилфумарат натрия (4070-80-8) — соль жирной кислоты, 2917.19; салкапрозат натрия (203787-91-1) — 2922.49/2924; глицин HCl (6000-43-7) — 2922.49. Фторированные билдинг-блоки и specialty chemicals для электроники/агро — 2903/3824, в декларации отсутствуют вовсе. Вывод: декларация неполная и частично нерелевантная — пропущены целые линейки (реагенты пептидного синтеза, эксципиенты, фторированные интермедиаты, электронные материалы), а заявленные 2933.49/2933.59 не подтверждены ни одним продуктом из каталога. Код следует исправить на фактический ассортимент; компания сохраняется в базе (правило 3 — HS-несоответствие не основание для отклонения). Отраслевая классификация «Нефтегаз и химия» неточна: компания — фармацевтический CDMO/API-производитель с побочной линейкой specialty/electronic chemicals, не нефтегаз. Признаков трейдера нет: собственные 8 заводов, cGMP, R&D, заявка на USFDA/EU-GMP. Все перечисленные продукты — «заявлено, не подтверждено»: таможенных/B-L строк и GST-оборотов в рамках этой роли (product/HS only) не проверял, факт отгрузок не подтверждён. Выручка/объём экспорта — null, не проверялись по условиям задачи."
+}

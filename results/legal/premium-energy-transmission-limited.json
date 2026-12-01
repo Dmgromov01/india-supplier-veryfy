@@ -1,0 +1,18 @@
+{
+ "name_input": "PREMIUM ENERGY TRANSMISSION LIMITED",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data could NOT be verified in this run. Tooling failure: DuckDuckGo/Searx search backend returned 'Connection refused' for all queries; Google returned HTTP 429; Bing returned generic dictionary results ignoring the quoted company name; MCA master-data page, Zauba Corp, TheCompanyCheck and KnowYourGST all returned 403/500. Therefore no CIN, PAN, GSTIN, incorporation date, registered state or MCA status could be confirmed from a primary or public registry source, and no audited revenue figures were obtained. Nothing is asserted or invented. Two important discrepancies remain UNRESOLVED and must be checked manually: (1) the input name 'PREMIUM ENERGY TRANSMISSION LIMITED' does not match the claimed legal name 'PREMIUM TRANSMISSION LIMITED' - these may be two different entities, and the well-known Pune gearbox maker 'Premium Transmission Limited' (Premium Group) is a DIFFERENT company from a hypothetical 'Premium Energy Transmission Limited'; (2) the declared HS 848340 (gears/gearing) is consistent with a transmission/gearbox maker but NOT with the claimed industry 'Металлургия и горнодобыча' (metallurgy & mining) - per project rules this is not a rejection ground, only a code correction to be applied after the actual entity is identified. Per rules, rejection is NOT applied here because non-existence/struck-off/liquidation/bankruptcy could not be established either way - the entity status is simply unverified. Recommended action: re-run with working search access, or obtain the CIN/GSTIN from the supplier directly, then verify on MCA master data and the GST portal."
+}

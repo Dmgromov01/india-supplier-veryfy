@@ -1,0 +1,9 @@
+{
+ "name_input": "COREL PHARMA CHEM",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "Проверка НЕ завершена: сбор данных фактически не удался. Инструмент web_search (DuckDuckGo/searx) на всех 3 попытках вернул 'Connection refused'; Google — HTTP 429; DuckDuckGo HTML — timeout; Bing по запросам с точным названием выдавал нерелевантную выдачу (Corel Corporation / Robert Davi), т.е. релевантных результатов не найдено, но это НЕ доказательство отсутствия. OFAC Sanctions List Search (sanctionssearch.ofac.treas.gov) доступен, но интерфейс JS-динамический — результаты поиска через http_get не отдаются; консолидированный SDN.CSV (sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV) скачивается, но обрезан лимитом 6000 символов, поэтому проверить отсутствие компании в списке по нему невозможно. Индийские источники недоступны: indiankanoon.org — HTTP 403, zaubacorp.com — HTTP 403, courtsofindia.gov.in — DNS не резолвится. Сайт компании corelpharmachem.com открывается, но полностью на заглушке 'Website Under Maintenance' (только телефоны +91-8000880011/22/33 и corel@corelpharmachem.com) — никаких сведений о клиентах, рынках, рейтингах, судах. Итог: по санкциям (OFAC SDN, UN, EU, UK, BIS Entity List), индийским судам (роль стороны, статус), действиям регуляторов, негативным новостям, кредитному рейтингу (агентство/дата/статус) и любым признакам поставок в РФ/СНГ — данных нет, все поля null. Ни один из этих нулей не является подтверждённым отрицательным результатом; это отсутствие доступа к источникам. Требуется повторный прогон при работающем поиске. Юрлицо/HS/объёмы по роли не проверялись."
+}

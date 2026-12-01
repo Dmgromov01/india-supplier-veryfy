@@ -1,0 +1,18 @@
+{
+ "name_input": "HILLTOP STONES PRIVATE LIMITED",
+ "legal_name": "HILLTOP STONES PRIVATE LIMITED (as claimed; not independently verified against MCA)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry verification NOT completed - no data obtained, not a negative finding. Tooling failed during this run: web_search backend returned 'Connection refused' on all queries; zaubacorp.com and thecompanycheck.com returned HTTP 403; tofler.in and quickcompany.in returned 404 for the guessed slug; Google returned HTTP 429; DuckDuckGo timed out; Bing returned only irrelevant US results (Hilltop Ski Area, Hilltop Bank etc.) and ignored the site: operator, so no Indian registry page for this name was ever surfaced. Consequently CIN/LLPIN, PAN (and its 4th-character holder type), GSTIN, GST status, incorporation date, registered-office state and MCA status are all null because they are not public to me in this run - they are NOT null because the company was found to be absent. No audited accounts or official filings were located, so revenue FY25 and FY26 are null (not estimated). Role left as 'unknown': the declared HS 680293 (worked monumental/building stone) and the 'Construction & DIY' industry claim are consistent with a stone processor/trader, but no registry object clause or GST activity was read, so manufacturer vs trader cannot be determined. Per project rules the company is NOT rejected: non-existence, strike-off, liquidation or bankruptcy was not established, and HS mismatch is not a rejection ground in any case. Recommended next step: re-run against MCA master data / a paid registry API (e.g. MCA V3, Probe42, Tofler with account) using the exact name string, and confirm the state of registered office before any supplier decision."
+}

@@ -1,0 +1,9 @@
+{
+ "name_input": "HONOUR LAB LIMITED",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "RESEARCH NOT COMPLETED - no data collected. Tooling failure: the web_search backend (searx/DuckDuckGo) returned 'Connection refused' on every attempt; direct DuckDuckGo HTML/lite endpoints timed out; Google returned HTTP 429; Bing returned only unrelated decoy results (health-system and flower-shop pages) for all queries including quoted-name, court-record and Russia/CIS-export variants. The OFAC Sanctions List Search page loaded but is a JS form that cannot be queried via plain HTTP GET, so no name lookup was actually executed. Therefore sanctions_hit, court_cases, rating, news_risk and rf_supply are all null because nothing was verified - NOT because a negative result was established. Do not read these nulls as 'clean'. No claim in this record is sourced, and no CIN/PAN/case number/rating has been invented. Recommended next step: re-run this company when search access is restored, checking (1) OFAC SDN/consolidated non-SDN name search, (2) UN/UK/EU consolidated lists and the BIS Entity List, (3) Indian court records (eCourts, NCLT, Indian Kanoon) for party role and status, (4) CDSCO/state FDA and other regulator actions, (5) CRISIL/ICRA/CARE/India Ratings/Brickwork ratings with date and status, and (6) any customs/import records in RU/BY/KZ indicating supplies to Russia or the CIS. Per project rules, sanctions, court cases and criminal matters are not rejection grounds regardless of outcome."
+}

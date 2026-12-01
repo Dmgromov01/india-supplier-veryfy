@@ -1,0 +1,18 @@
+{
+ "name_input": "M/S WELLMED INTERNATIONAL INDUSTRIES P LTD",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Реестровых данных получить не удалось. Поисковый бэкенд (DuckDuckGo/searx) был недоступен (connection refused / timeout), Google вернул 429, Bing по всем запросам выдавал только нерелевантные результаты о WellMed Medical Group (США) — ни одного индийского реестрового профиля. Агрегаторы реестра (zaubacorp.com, thecompanycheck.com, instafinancials.com) и портал MCA (mca.gov.in) вернули HTTP 403 Forbidden, поэтому CIN, PAN, GSTIN, дата регистрации, штат и статус MCA не подтверждены и оставлены null. Юрлицо НЕ отклоняется: отсутствие подтверждения существования при недоступных источниках не равно доказанному отсутствию юрлица (правило 3 — отклонение только при доказанной несуществующей/ликвидированной/банкротной компании). Роль не определена (unknown): заявленный HS 901839/901890 (медицинские иглы/катетеры, прочие инструменты) не соответствует заявленной отрасли «Продукты питания и FMCG» — это расхождение в вводных данных, а не основание для отклонения; фактический код подлежит исправлению при подтверждении. Выручка FY25/FY26 — null: аудиторская отчётность и официальные филинги не найдены. Требуется повторная проверка при доступных источниках (MCA Master Data, GST-портал) или запрос CIN/GSTIN у поставщика."
+}

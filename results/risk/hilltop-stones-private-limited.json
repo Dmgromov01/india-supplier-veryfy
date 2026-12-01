@@ -1,0 +1,9 @@
+{
+ "name_input": "HILLTOP STONES PRIVATE LIMITED",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "Проверка не выполнена в полном объёме: инструмент web_search (DuckDuckGo/searx) был недоступен на протяжении всей сессии ('Connection refused'), а резервные каналы не дали результатов. Bing по запросам «\"Hilltop Stones Private Limited\"», «\"Hilltop Stones\" granite India private limited company» и site:-запросам (tofler.in / zaubacorp.com / indiamart.com) вернул только нерелевантную выдачу (Hilltop Ski Area, Hilltop Securities, Hilltop Bank и т.п.) — ни одного упоминания индийской компании «Hilltop Stones Private Limited» не найдено. Zaubacorp отдал HTTP 403, Google — HTTP 429, DuckDuckGo HTML — timeout. Форма поиска OFAC Sanctions List Search загружена (SDN-лист актуален на 23.11.2026), но это JS-интерфейс: выполнить запрос по имени через http_get невозможно, поэтому санкционный скрининг фактически НЕ проведён. По всем полям (санкции, суды, рейтинг, негативные новости, поставки в РФ/СНГ) данных нет — null, а не «чисто». Отсутствие находок в нерелевантной выдаче НЕ является подтверждением отсутствия санкций, судебных дел или связей с РФ. Требуется повторный прогон при работающем поиске: проверить MCA/Zaubacorp/Tofler по точному наименованию и CIN, e-courts/NJDG, OFAC SDN + consolidated non-SDN, EU/UK/BIS списки, а также таможенные и B-L записи на предмет поставок в РФ/СНГ. Отклонять компанию по правилу 3 нет оснований (нет данных о ликвидации/банкротстве), но и подтвердить её риск-профиль нельзя."
+}

@@ -1,0 +1,18 @@
+{
+ "name_input": "M/S UNICORN DENMART LIMITED; UNICORN DENMART LIMITED; UNICORN DENMART LTD; UNICORN DENMART LIMITED; Unicorn Denmart Limited; UNICORN DENMART LIMITED; UNICORN DENMART LIMITED; UNICORN DENMART LIMITED; UNICORN DENMART LIMITED; Unicorn Denmart Limited; Unicorn Denmart Limited; UNICORN DENMART LIMITED; UNICORN DENMART LIMITED; UNICORN DENMART LIMITED; UNICORN DENMART LIMITED; UNICORN DENMART LIMITED; UNICORN DENMART LIMITED; UNICORN DENMART LIMITED",
+ "legal_name": "Unicorn Denmart Limited (as used on company's own website; exact MCA-registered legal name not independently verified in this session)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": "Delhi (per company website: head office #3, LSC, MOR Land, near J Block, New Rajinder Nagar, New Delhi-110060) — not confirmed against MCA record",
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "trader",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry verification NOT completed — all registry fields are null because no authoritative source could be read. Tooling failures: web_search (DuckDuckGo/searx) returned 'Connection refused' on both queries; zaubacorp.com, thecompanycheck.com, mca.gov.in and bizapedia.com returned HTTP 403; tofler.in and quickcompany.in returned HTTP 404 for the guessed URL; indiamart.com returned HTTP 429; google.com/search returned HTTP 429. Only source successfully read: the company's own website unicorndenmart.com (contact-us and about-us pages). From it: brand 'Unicorn Denmart', head office New Delhi, branch offices Mumbai, Chennai, Bengaluru, Ahmedabad, Kochi; 'inception in 1994'; describes itself as partner/distributor for global brands (Gnatus, Biolase, 3Shape, Shining 3D, Arum, Genoray, NSK, API, Runyes) with 30+ channel partners, 6 showrooms, 270+ staff — this pattern indicates an importer/distributor (trader) of dental equipment, not a manufacturer, hence role='trader' (provisional, based on self-description only). No CIN, PAN, GSTIN, incorporation date, MCA status or audited revenue figures were obtained from any official filing, so all are null rather than guessed. IMPORTANT DATA-QUALITY FLAGS for the batch owner: (1) the input 'industry_claimed' = 'Нефтегаз и химия' (oil & gas / chemicals) is inconsistent with the evidence — the company is a dental equipment distributor; (2) declared HS 901849 (dental instruments/appliances) is consistent with the dental-equipment business, so no HS correction is needed on the evidence available; (3) the input name field is the same string repeated 18 times — a single legal entity, not 18 companies. No rejection grounds established: nothing found indicating non-existence, strike-off, liquidation or bankruptcy, but equally nothing verified — status should be treated as 'registry unverified, re-check required' rather than accepted. Recommended next step: re-run with working search access and pull the MCA master data / GST public profile for 'Unicorn Denmart Limited' to obtain CIN, PAN, GSTIN and FY25/FY26 audited revenue."
+}
