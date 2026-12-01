@@ -1,0 +1,18 @@
+{
+ "name_input": "VEER CHEMIE & AROMATIC PRIVATE LIMITED",
+ "legal_name": "VEER CHEMIE & AROMATIC PRIVATE LIMITED (as claimed; exact MCA spelling not verified)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data could not be verified. The web_search tool returned a backend error (searx connection refused) on all queries; direct fetches of registry aggregators (zaubacorp.com, thecompanycheck.com, instafinancials.com) returned HTTP 403/404, and Bing/Google/DuckDuckGo HTML endpoints returned only generic unrelated results (the query terms were not honoured), so no MCA/GST record was retrieved. Therefore CIN, PAN, GSTIN, GST status, incorporation date, registered-office state and MCA status are all null - not public/not retrieved, NOT evidence of non-existence. No audited accounts or official filings were accessible, so revenue FY25 and FY26 are null (not estimated). Role is 'unknown': the input gives no evidence of own manufacturing vs trading, and product catalogues/IndiaMART claims are explicitly out of scope for this role. Per project rules the company is NOT rejected: absence of retrievable registry data is not proof that the entity does not exist, is struck off, liquidated or bankrupt. Note the name discrepancy: input 'VEER CHEMIE & AROMATIC PRIVATE LIMITED' vs legal_claimed 'VEER CHEMIE AND AROMATICS PVT LTD' - the exact MCA-registered form must be confirmed on the MCA master data before any further use. Declared HS 293629 (heterocyclic compounds - chemical) is plausible for a chemicals/aromatics firm but was not assessed here (HS is not a rejection ground; if it differs, verdict should be accepted_hs_corrected). Recommended next step: manual lookup on mca.gov.in MCA master data and the GST portal by legal name/state to obtain CIN, PAN, GSTIN and status."
+}

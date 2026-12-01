@@ -1,0 +1,18 @@
+{
+ "name_input": "M/S MEATECH SOLUTIONS LLP",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data could not be verified. The web_search tool returned a connection error (searx: Connection refused) for all queries, and direct fetches of public registry aggregators (zaubacorp.com, thecompanycheck.com, instafinancials.com) returned HTTP 403/404. Google/Bing/DuckDuckGo HTML endpoints returned no usable results for the exact-name queries. Therefore no exact legal entity name, LLPIN/CIN, PAN, GSTIN, GST status, incorporation date, registered state or MCA status could be confirmed from a public source, and no audited revenue figures were found. Nothing is asserted or invented. Note the input itself is internally inconsistent: the input name is an LLP ('M/S MEATECH SOLUTIONS LLP') while legal_claimed is a different entity form ('AEPLICA TECHNOLOGIES PVT LTD'); whether these are the same business, a related entity, or an error cannot be determined without registry access. Per project rules, no rejection is applied: non-existence, strike-off, liquidation or bankruptcy could NOT be established, so the company is retained with role 'unknown' and all fields null pending re-verification against MCA master data and the GST public portal."
+}

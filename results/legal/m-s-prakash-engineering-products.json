@@ -1,0 +1,18 @@
+{
+ "name_input": "M/S PRAKASH ENGINEERING PRODUCTS",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Идентификация не выполнена. Название «M/S PRAKASH ENGINEERING PRODUCTS» с префиксом «M/S» — типичная форма обозначения единоличного предприятия (proprietorship) или партнёрства в таможенных/коммерческих документах, а не зарегистрированного в MCA юрлица; в input в поле legal_claimed указано физлицо «SURYA PRAKASH SINGH», что согласуется с версией proprietorship. Для proprietorship CIN/LLPIN не существует по определению, PAN — это PAN физлица (4-й символ = 'P'), но конкретный номер PAN и GSTIN публично не подтверждены. Проверка невозможна по техническим причинам: DuckDuckGo/searx вернул connection refused, html.duckduckgo.com — timeout, Bing игнорирует кавычки и выдаёт нерелевантную выдачу (Prakash Industries, актёр Prakash Raj и т.п.), zaubacorp.com и mca.gov.in — HTTP 403, thecompanycheck.com — только лендинг без результатов поиска. Ни одной публичной записи (GST-профиль, MCA, IndiaMART) по данной комбинации названия и имени владельца получить не удалось. Следствие: CIN, PAN, GSTIN, GST-статус, дата регистрации, штат регистрации, MCA-статус и выручка FY25/FY26 — null (данные не публичны/не найдены, не выдумывались). Роль — unknown: подтверждений производства нет, но и признаков трейдерства нет; HS 732690 (изделия из чёрных металлов) с заявленной отраслью «Металлургия и горнодобыча» не противоречит, но фактичность отгрузок в рамках этой роли не проверялась. НЕ отклонять: оснований для rejected (несуществование, struck off, ликвидация, банкротство) не установлено — отсутствие данных не равно отсутствию юрлица. Требуется ручная проверка: GST-профиль по имени владельца на gst.gov.in / подтверждение PAN, а также уточнение у поставщика полного юридического названия и GSTIN."
+}

@@ -1,0 +1,9 @@
+{
+ "name_input": "Akshar International pvt ltd",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "RISK RESEARCH INCOMPLETE — no verifiable data obtained. Tooling failure: the web_search backend returned 'Connection refused' on both queries; Bing/Google/DuckDuckGo HTML fallbacks returned irrelevant or empty results; zaubacorp.com and thecompanycheck.com returned HTTP 403; indiankanoon.org returned HTTP 403. The OFAC Sanctions List Search page loaded but its lookup is an interactive form and returned no result rows via plain HTTP GET, so no SDN/Non-SDN match could be confirmed or excluded for the name 'Akshar International Private Limited'. Therefore: sanctions_hit = null (NOT a clearance — simply unverified), court_cases = null (no Indian court/NCLT/regulator record could be retrieved), rating = null (no CRISIL/ICRA/CARE/India Ratings/Brickwork action found or searchable), news_risk = null (no negative-news search could be executed), rf_supply = null (no evidence of supplies to Russia or the CIS found; equally no evidence of absence — nothing public was retrievable). Per project rules, no numbers, CINs, PANs, case numbers or shipment records are invented; all fields are null because nothing is public/accessible to me, not because the company is clean. Also note the name is highly generic and common in India, so any future hit must be tied to a specific CIN before being attributed to this supplier. Recommend re-running this company once the search backend is restored, with manual checks of: OFAC SDN/consolidated list, EU consolidated list, UK OFSI, UN Security Council list, BIS Entity List, indiankanoon.org and NCLT/e-courts by CIN, GST/SEBI/RBI enforcement notices, and credit-rating agency rationales. No rejection ground identified, and per Rule 2 sanctions/court/criminal matters would not be rejection grounds in any case."
+}
