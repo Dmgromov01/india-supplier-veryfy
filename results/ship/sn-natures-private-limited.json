@@ -1,0 +1,8 @@
+{
+ "name_input": "SN NATURES PRIVATE LIMITED",
+ "export_status": "unknown",
+ "export_evidence": "importkey.com/countries/india/sn-natures-private-limited and .../sn-natures-pvt-ltd both returned only the generic page template: 'Shipments available for SN NATURES PRIVATE LIMITED, refreshed daily' — a boilerplate placeholder, not a shipment record. Rows actually seen: 0. No bill-of-lading number, date, destination or HS code was rendered on either page. volza.com/p/sn-natures/ and eximpedia.app returned HTTP 403 Forbidden, so no second-source rows could be read.",
+ "domestic_status": "unknown",
+ "domestic_evidence": "No GST turnover band, GeM/CPPP tender, contract or annual-report split could be retrieved. Web search returned no results (searx backend refused connection); Bing returned only unrelated 'Sn' (tin/Snapchat) pages, i.e. the quoted company name was not matched. Rows actually seen: 0.",
+ "note": "Следов поставок не найдено — ни экспортных, ни внутренних. Это НЕ означает, что поставок не было: все доступные источники либо отдали шаблон-заглушку без строк (importkey, 2 варианта слага), либо заблокировали доступ (volza, eximpedia — 403), либо поиск не работал. Фактичность отгрузок не подтверждена и не опровергнута. Заявленный HS 100630 (рис) ничем не подтверждён — ни одной таможенной записи не видно. Выручка: null (не публична / не найдена). Объём экспорта: null. CIN/PAN: null — не найдены, не выдумывались. Трейдерский/производственный статус: unknown. Рекомендация: повторить проверку при доступе к платным тарифам volza/eximpedia/importgenius или к таможенным данным; отклонять по правилу 3 нет оснований (нет данных о ликвидации/банкротстве)."
+}

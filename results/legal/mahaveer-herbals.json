@@ -1,0 +1,18 @@
+{
+ "name_input": "MAHAVEER HERBALS",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Реестровых данных получить не удалось. Поисковый бэкенд (DuckDuckGo/searx) возвращал ошибку соединения; Bing отдавал нерелевантные кэшированные результаты (Instagram-профили), без единого попадания по 'Mahaveer Herbals'. Агрегаторы MCA/GST закрыты: zaubacorp.com — HTTP 403, instafinancials.com — HTTP 403, search.mca.gov.in — DNS не резолвится, thecompanycheck.com — только лендинг без результатов поиска. Ни CIN/LLPIN, ни PAN, ни GSTIN, ни дата инкорпорации, ни MCA-статус публично не подтверждены в рамках этой проверки. Входные данные противоречивы: в поле legal_claimed указано физлицо 'NARENDRA KUMAR', а не юрлицо, что типично для sole proprietorship — у таких форм нет CIN и нет обязательной отчётности в MCA, поэтому выручка FY25/FY26 в INR crore из аудированной отчётности недоступна (null, не выдумывать). Штат регистрации не заявлен во входных данных (state_claimed пусто), сверять не с чем. Роль определить нельзя: нет ни реестровых, ни производственных подтверждений — 'unknown'. ВАЖНО: отклонение НЕ применяется — отсутствие данных не является основанием для rejected по правилам проекта (rejected только при несуществовании/ликвидации/банкротстве, что здесь не установлено). Требуется повторная проверка при доступном реестре: рекомендую запросить у поставщика GSTIN и PAN напрямую, затем проверить на gst.gov.in (статус ACTIVE/CANCELLED) и в MCA Master Data. Заявленный HS 151590 (прочие растительные жиры/масла) не проверялся — по правилам HS не является основанием для отклонения."
+}

@@ -1,0 +1,8 @@
+{
+ "name_input": "Kemox Labs Inc",
+ "export_status": "unknown",
+ "export_evidence": "ImportKey page https://importkey.com/countries/india/kemox-labs-inc renders only the boilerplate shell: \"Shipments available for KEMOX LABS INC, refreshed daily\" — 0 shipment rows actually displayed (no date, no destination, no HS code, no B/L number). Same result for slug variants /kemox-labs and /kemox-labs-inc-shweta-ketul-sheth: 3 pages fetched, 0 shipment records seen.",
+ "domestic_status": "unknown",
+ "domestic_evidence": "No GST turnover band, GeM/CPPP tender, contract or annual-report split found. Search backend (DuckDuckGo/searx) returned \"Connection refused\" on every query; Google returned HTTP 429. No domestic supply record could be retrieved.",
+ "note": "Следов поставок не найдено — но и не опровергнуто: ни экспортных отгрузок, ни внутренних поставок подтвердить не удалось. ImportKey отдал 3 страницы-шаблона с 0 строк данных; volza, eximpedia, trademo — HTTP 403; importgenius — JS-челлендж. Поисковики были недоступны (searx connection refused, Google 429), поэтому проверить GST-обороты, GeM/CPPP и годовые отчёты не представилось возможным. Заявленный HS 300490 (фармацевтика) не подтверждён и не опровергнут — фактический код не установлен, так как ни одной таможенной записи не видно. Юрлицо не отклоняется: нет данных о ликвидации/банкротстве. Выручка и объём экспорта — null (не выдумывать). Требуется повторный прогон при доступном поиске или платном доступе к таможенным данным."
+}

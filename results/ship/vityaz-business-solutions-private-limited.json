@@ -1,0 +1,8 @@
+{
+ "name_input": "VITYAZ BUSINESS SOLUTIONS PRIVATE LIMITED",
+ "export_status": "unknown",
+ "export_evidence": "importkey.com/countries/india/vityaz-business-solutions-private-limited and .../vityaz-business-solutions-pvt-ltd both returned only the generic template: \"Shipments available for VITYAZ BUSINESS SOLUTIONS PRIVATE LIMITED, refreshed daily\" — a boilerplate placeholder, not a shipment record. Rows actually seen: 0 (no date, no destination, no HS code, no bill-of-lading number). No export record could be retrieved.",
+ "domestic_status": "unknown",
+ "domestic_evidence": "No GST turnover band, GeM/CPPP tender, contract or annual-report split could be retrieved. Search backend (DuckDuckGo/searx) returned \"Connection refused\" / timeout on every query, and registry/trade aggregator pages (zaubacorp, thecompanycheck, volza, eximpedia) returned HTTP 403 Forbidden. Rows actually seen: 0.",
+ "note": "Следов поставок не найдено — но и обратное не доказано: ни экспортных отгрузок, ни внутренних поставок подтвердить не удалось, поэтому статус unknown, а не none_found. Причина — техническая: поисковый бэкенд недоступен (connection refused/timeout), а все агрегаторы отдали 403. Два слага importkey открылись, но содержат только шаблонную заглушку без единой записи — это не подтверждение отгрузок. Заявленный HS 900110 (оптика/волоконно-оптические элементы) не проверен по фактическим записям; несоответствие HS основанием для отклонения не является. Юрлицо не проверено по реестру MCA (zaubacorp 403) — существование компании не подтверждено и не опровергнуто; CIN/PAN/выручка/объём экспорта — null, публично не получены. Требуется повторный прогон при восстановлении доступа к поиску и реестру."
+}

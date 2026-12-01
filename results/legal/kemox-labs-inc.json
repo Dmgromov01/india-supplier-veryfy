@@ -1,0 +1,18 @@
+{
+ "name_input": "Kemox Labs Inc",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data could not be verified. The input name 'Kemox Labs Inc' is not a valid Indian legal-entity form ('Inc' is a US/Canadian suffix); the 'legal_claimed' field contains a person's name (SHWETA KETUL SHETH), not a company name, so no exact legal entity could be matched. Search tooling failed during this session: web_search returned a backend connection error ('searx: Connection refused'), Bing returned only irrelevant results, DuckDuckGo timed out, and registry aggregators (zaubacorp.com, instafinancials.com, thecompanycheck.com) returned HTTP 403. Therefore CIN/LLPIN, PAN, GSTIN, GST status, incorporation date, registered state and MCA status are all null — not public/not retrievable in this session, not evidence of non-existence. Per project rules the company is NOT rejected: absence of verifiable registry data is not grounds for rejection (rejection requires confirmed non-existence, strike-off, liquidation or bankruptcy, none of which was established). Role left as 'unknown' — no evidence of manufacturing or trading activity was obtained. Revenue FY25/FY26 null: no audited accounts or official filings were accessible. Recommended follow-up: re-run against MCA master data / GST public search with a working search backend, and obtain the correct legal entity name (likely a Private Limited or LLP) from the supplier's GST invoice or certificate of incorporation. Declared HS 300490 (pharmaceutical medicaments) is inconsistent with the claimed industry 'oil & gas and chemicals'; per rules this is not a rejection ground — the HS code should be corrected to the actual product code and the record kept as accepted_hs_corrected once the entity is confirmed."
+}

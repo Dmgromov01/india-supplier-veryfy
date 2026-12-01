@@ -1,0 +1,18 @@
+{
+ "name_input": "VITYAZ BUSINESS SOLUTIONS PRIVATE LIMITED",
+ "legal_name": "VITYAZ BUSINESS SOLUTIONS PRIVATE LIMITED (as claimed; not independently verified in MCA master data)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Verification NOT completed - no public registry record could be retrieved. Tooling failures during this run: DuckDuckGo/searx backend refused connections on both web_search calls; zaubacorp.com and thecompanycheck.com returned HTTP 403; instafinancials.com returned HTTP 404; mca.gov.in returned HTTP 403; Google returned HTTP 429; Bing returned only irrelevant results about the 'Vityaz' firearm/ship and no Indian company record. Therefore CIN/LLPIN, PAN, GSTIN, GST status, incorporation date, registered-office state, MCA status and audited revenue (FY25/FY26) are all null - not public/not retrieved, NOT invented. No evidence of non-existence, strike-off, liquidation or bankruptcy was found either, so per the rules the company is NOT rejected; it is retained with role 'unknown' and all registry fields pending re-check. Note on PAN holder type: the 4th character of an Indian PAN encodes holder type (P=individual, C=company, F=firm, etc.), but no PAN is available for this entity, so holder type cannot be determined. Note on HS 900110 (optical fibres/bundles) vs claimed industry 'IT and electronics': HS mismatch is not a rejection ground per project rules; the declared code is left as-is pending factual confirmation of actual goods. Recommended next step: re-run against MCA master data / GST public search once the search backend is restored, and obtain the company's CIN from the supplier directly."
+}
