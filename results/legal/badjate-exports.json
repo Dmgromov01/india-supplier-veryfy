@@ -1,0 +1,18 @@
+{
+ "name_input": "Badjate Exports",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Не удалось верифицировать юрлицо. Поисковый бэкенд (DuckDuckGo/searx) был недоступен на протяжении всей проверки (connection refused / timeout), а прямые запросы к реестровым агрегаторам (zaubacorp.com, instafinancials.com) вернули HTTP 403, tofler.in — 404. Bing по запросам \"Badjate Exports\" и \"Badjate\" + exporter выдал нерелевантную выдачу (Serie A, BSIS California), т.е. релевантных страниц о компании не найдено. Никаких данных о CIN/LLPIN, PAN, GSTIN, дате инкорпорации, штате регистрации, статусе MCA и выручке получить не удалось — все поля null, ничего не выдумано. Название \"Badjate Exports\" по формату похоже на торговое имя индивидуального предпринимателя/партнёрства (proprietorship/partnership), у которых CIN отсутствует по определению, однако подтвердить это нечем. Роль (manufacturer/trader) не установлена — unknown. Отклонение НЕ применяется: отсутствие подтверждения существования юрлица в рамках доступных инструментов не равно доказательству его несуществования (правило 3). Требуется повторная проверка при восстановлении доступа к MCA/GST-порталам и поиску; HS 080620 (виноград сушёный/изюм) не проверялся и не является основанием для отклонения."
+}

@@ -1,0 +1,9 @@
+{
+ "name_input": "H.M.H. METAL INDUSTRIES",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "RESEARCH NOT COMPLETED - no data collected. Tooling failure: the primary search backend (DuckDuckGo/searx) returned 'Connection refused' on every attempt; direct fetches of duckduckgo.com/html and html.duckduckgo.com timed out; Google returned only a redirect/consent page; Bing ignored the quoted entity name and returned generic results for the letter 'H' (Wikipedia, H&M, Merriam-Webster) on all three queries tried. Zaubacorp returned HTTP 403 (bot block) and the Dow Jones sanctions search timed out. Therefore NO source was read for this company and every field is null rather than inferred. Explicitly: this is NOT a finding of 'no sanctions', 'no court cases' or 'no Russia/CIS supplies' - it means the checks were not performed. No sanctions screening (OFAC SDN, UN, EU, UK, BIS Entity List), no Indian court/party-role check, no regulator-action or negative-news check, no credit-rating check and no Russia/CIS supply-evidence check was completed. Per project rules, absence of evidence must not be written as 'clean', and nothing here should be read as a rejection ground or as a clearance. Recommended action: re-run this company in a later batch once the search backend is restored, using the exact legal name 'H M H METAL INDUSTRIES' plus state/city and any PAN or CIN to disambiguate, since the name is highly generic and collides with unrelated 'HMH' entities (Houghton Mifflin Harcourt, HMH the Baker Hughes joint venture)."
+}

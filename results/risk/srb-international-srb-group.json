@@ -1,0 +1,9 @@
+{
+ "name_input": "SRB International (SRB group)",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "RESEARCH NOT COMPLETED - no verifiable data obtained. Tooling failure: the web_search backend returned 'Connection refused' on every attempt (searx unavailable); DuckDuckGo HTML endpoint timed out; Google returned only a redirect/consent interstitial; Bing returned an identical cached generic result set for three different queries (all hits were unrelated 'SRB' acronyms - US Army SRB, EU Single Resolution Board, Sindh Revenue Board, US LLCs), i.e. the query was not actually executed. The OFAC Sanctions List Search page (sanctionssearch.ofac.treas.gov) loaded but is a JavaScript form that cannot be queried via plain HTTP GET, so no SDN/Non-SDN name match could be run. Consequently NOTHING is asserted about this company: sanctions exposure, Indian court cases (party role/status), regulator actions, negative news, credit rating and any Russia/CIS supply evidence are all null because they are not public in any source I was able to read - not because they were checked and found clean. The name 'SRB International / SRB GROUP' is highly ambiguous (multiple unrelated entities worldwide use 'SRB'), and no legal identity, CIN or PAN was supplied, so even a successful search could not have been attributed to a specific Indian legal entity with confidence. Per project rules no rejection is proposed and no negative inference is drawn; the company stays in the database. RECOMMENDED FOLLOW-UP: re-run once search is restored, and first obtain the CIN/PAN or registered address so hits can be attributed to the correct legal entity; then check OFAC SDN, UN Consolidated, EU consolidated, UK OFSI and BIS Entity List by exact legal name, plus Indian court records (eCourts/NCLT) and credit-rating agency coverage."
+}
