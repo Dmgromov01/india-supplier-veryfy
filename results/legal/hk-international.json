@@ -1,0 +1,18 @@
+{
+ "name_input": "HK INTERNATIONAL",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Идентификация не выполнена: не удалось получить ни одного первоисточника. Инструмент web_search возвращал ошибку соединения (searx: Connection refused); Bing по запросам \"HK INTERNATIONAL\" + CIN/GSTIN/date of incorporation выдавал только нерелевантные результаты (Heckler & Koch, Hong Kong); zaubacorp.com, instafinancials.com и mca.gov.in отдали HTTP 403; thecompanycheck.com — только лендинг без результатов поиска. Название \"HK INTERNATIONAL\" — не уникальное и не является полным юрлицом (нет суффикса Pvt Ltd / LLP / OPC), поэтому привязка к конкретному CIN без реестра была бы выдумкой. CIN/LLPIN, PAN, GSTIN, дата регистрации, штат, MCA-статус, выручка FY25/FY26 — null (не публично доступно в рамках доступных инструментов / не подтверждено). Роль — unknown: заявленный профиль (IT/электроника, HS 851712) не подтверждён ни одним реестровым документом. ВАЖНО: отклонять НЕ следует — отсутствие данных не равно несуществованию юрлица (правило 3: rejected только при ликвидации/банкротстве/несуществовании, что здесь не установлено). Требуется повторная проверка при восстановлении доступа к MCA/GST-порталам или уточнение от заказчика: полное юрлицо, город/штат, PAN или GSTIN."
+}
