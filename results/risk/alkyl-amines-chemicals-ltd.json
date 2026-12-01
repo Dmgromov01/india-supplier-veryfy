@@ -1,0 +1,9 @@
+{
+ "name_input": "ALKYL AMINES CHEMICALS .LTD",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "RISK-ONLY CHECK, as of 2026-11-30. No risk findings could be verified for this entity within the tool budget. (1) Sanctions: OFAC Sanctions List Search (sanctionssearch.ofac.treas.gov) was reachable and its SDN list is dated 11/23/2026, but the tool is a JavaScript form and returns no results via plain HTTP GET, so no name query could actually be executed; UN/EU/UK consolidated lists and the BIS Entity List were not queried. No sanctions designation for this company was found in any source I could read, but this is NOT a cleared negative screen — sanctions_hit is null, not false. (2) Court cases: indiankanoon.org was unreachable (DNS failure) and no NCLT/NCLAT/High Court docket could be retrieved; party role and status unknown. (3) Regulator actions / negative news: web_search backend was down for the entire session ('Connection refused'); Google and Bing HTML endpoints returned only generic chemistry pages about the 'alkyl' group, no company-specific hits. Nothing found, nothing confirmed. (4) Credit rating: ICRA rating-list endpoint returned a 404 page and the CARE entity URL returned HTTP 404; CRISIL ratings list URL also 404. No rating, rating date or outlook could be retrieved — null, not 'unrated'. (5) Russia/CIS supply evidence: no customs, B-L, or trade-data source was accessible, so no evidence of supplies to Russia or the CIS was found — but absence of evidence here reflects tool failure, not a verified clean result. Per project rules, none of the above is a rejection ground; the company is retained. Recommend re-running this risk screen when search access is restored, specifically: OFAC/EU/UK/UN name screens, BIS Entity List, indiankanoon + NCLT dockets, and CRISIL/ICRA/CARE rating rationales."
+}

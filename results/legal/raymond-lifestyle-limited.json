@@ -1,0 +1,18 @@
+{
+ "name_input": "RAYMOND LIFESTYLE LIMITED",
+ "legal_name": "Raymond Lifestyle Limited",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": "Active (listed on BSE/NSE since 5 Sep 2024 per Screener.in company profile of Raymond Ltd group restructuring; MCA master data not directly retrieved)",
+ "role": "manufacturer",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Existence confirmed: Raymond Lifestyle Ltd is the branded textiles/apparel/garmenting entity created in the Raymond group demerger and listed on 5 Sep 2024 (source: screener.in/company/RAYMOND/ 'Key Points' — 'Raymond Lifestyle Ltd.: Branded textiles, apparel and garmenting businesses, listed on 5 Sep 2024'). Role assessed as manufacturer: the group is described as 'one of the largest vertically and horizontally integrated manufacturers of worsted suiting fabric in the world' and the demerged entity carries the textile/apparel/garmenting businesses (same source). NOT verified / null: CIN, PAN, GSTIN and GST status, exact date of incorporation, registered-office state — zaubacorp and raymond.in/investors returned HTTP 403, moneycontrol 410, Wikipedia 429, and the web_search backend was down (connection refused) throughout, so no registry or GST public profile could be read. Revenue FY25/FY26 deliberately left null: screener.in figures retrieved were for Raymond Ltd (BSE 500330) post-demerger, not for Raymond Lifestyle Ltd, and no audited accounts of Raymond Lifestyle Ltd were accessible — no numbers invented. No rejection grounds: entity exists and is listed/active. Note on input data: declared HS 5112.11/5112.19/5112.30/5112.90 (woven fabrics of combed wool) is consistent with the group's worsted suiting manufacturing, but industry_claimed 'Продукты питания и FMCG' (food & FMCG) does not match the entity's actual textiles/apparel/garmenting business — industry field should be corrected; per project rules this is not a rejection ground."
+}

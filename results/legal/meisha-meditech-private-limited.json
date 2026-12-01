@@ -1,0 +1,18 @@
+{
+ "name_input": "MEISHA MEDITECH PRIVATE LIMITED",
+ "legal_name": "MEISHA MEDITECH PRIVATE LIMITED (as claimed in input; not independently verified against MCA master data)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data could not be retrieved. Tooling failed during this run: the web_search backend returned 'Connection refused' on both queries; zaubacorp.com and thecompanycheck.com returned HTTP 403; instafinancials.com and indiafilings.com returned HTTP 404; tofler.in returned 404 for the guessed slug; MCA search host (search.mca.gov.in) did not resolve; Google returned only a redirect interstitial; Bing returned irrelevant results (query mangled by the proxy). Therefore CIN, PAN, GSTIN, GST status, incorporation date, registered state, MCA status and audited revenue FY25/FY26 are all null - NOT verified, not 'not applicable'. No negative finding is asserted: absence of a record in this run is a tooling failure, not evidence that the entity does not exist, so the company is NOT rejected (per rule 3, rejection requires positive proof of non-existence/strike-off/liquidation/bankruptcy, which was not obtained). Role left as 'unknown' - the name suffix 'MEDITECH' and the declared HS 392099 (plastic articles) are not evidence of manufacturing vs trading. Declared industry 'Нефтегаз и химия' (oil & gas / chemicals) is inconsistent with HS 392099 (plastics) and with a 'meditech' name; per rule 3 this is not a rejection ground - the HS code should be corrected to the actual product code once the product line is confirmed, and the verdict should be revisited. Recommended next step: re-run with working search, or manual lookup of the exact name on the MCA portal / GST portal (search by GSTIN or PAN) to obtain CIN, incorporation date, registered state and GST status."
+}

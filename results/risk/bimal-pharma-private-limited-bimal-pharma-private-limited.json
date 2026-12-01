@@ -1,0 +1,9 @@
+{
+ "name_input": "BIMAL PHARMA PRIVATE LIMITED; BIMAL PHARMA PRIVATE LIMITED",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "RESEARCH NOT COMPLETED - no verifiable sources obtained. Tooling failure: web_search backend returned 'Connection refused' (searx) on both queries; DuckDuckGo HTML endpoint timed out; Google returned a redirect/consent interstitial with no results; Bing returned entirely unrelated results (Banana Republic / Microsoft pages) for both the exact-name query and the sanctions/court query, i.e. the search layer is not returning usable SERPs. Direct fetch of ZaubaCorp company page returned HTTP 403 (bot-blocked). No sanctions list (OFAC SDN, UN, EU, UK, BIS Entity List), no Indian court record (eCourts / NCLT / High Court), no regulator action, no credit rating and no Russia/CIS supply evidence could be checked. All fields set to null per rule 4 - nothing is inferred or invented. IMPORTANT: null here means 'not verified', NOT 'clean'. Do not treat this record as a negative sanctions/court finding. Recommended follow-up: re-run with working search, and check OFAC SDN search, EU/UK consolidated lists, BIS Entity List, eCourts by party name, NCLT/IBC dockets, and CRISIL/ICRA/CARE/India Ratings/Brickwork rating directories. Note also that the claimed name is duplicated in the input string and the declared HS codes (130219, 292249, 310530, 340219 - pectin/plant extracts, amino acids, diammonium phosphate fertiliser, surfactants) are inconsistent with the claimed 'food & FMCG' industry; that inconsistency is flagged for the HS/identity researcher, not assessed here."
+}

@@ -1,0 +1,18 @@
+{
+ "name_input": "Maneklal Global Exports",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Проверка не завершена по техническим причинам: поисковый бэкенд (DuckDuckGo/searx) возвращал 'Connection refused', Google отдавал только редирект-заглушку, Bing по запросам \"Maneklal Global Exports\" и \"Kirtan Deepak Shah\" выдавал нерелевантную выдачу (Numberblocks, MLB, kirtan-музыка) — совпадений по компании нет. Прямые обращения к реестровым агрегаторам не удались: zaubacorp.com — HTTP 403, instafinancials.com — HTTP 403, thecompanycheck.com — HTTP 404, tofler.in — HTTP 404, falconebiz.com — таймаут. Таким образом, ни exact legal entity name, ни CIN/LLPIN, ни PAN, ни GSTIN, ни дата инкорпорации, ни MCA-статус, ни выручка за FY25/FY26 не подтверждены ни одним публичным источником. Все поля оставлены null — данные не выдумывались. Важно: 'KIRTAN DEEPAK SHAH' в поле legal_claimed — это имя физлица (вероятно, проприетор или директор), а не название юрлица; 'Maneklal Global Exports' может быть торговым наименованием проприеторского бизнеса (тогда CIN отсутствует по определению, а идентификатором будет GSTIN/PAN физлица) либо названием partnership/LLP. Это необходимо уточнить у поставщика. Роль (manufacturer/trader) не определена — заявленный HS 845939 (части металлообрабатывающих станков) не является основанием для выводов о роли. Отклонение НЕ применяется: отсутствие подтверждения существования юрлица из-за недоступности источников — не доказательство несуществования. Требуется повторная проверка при восстановлении доступа к реестрам (MCA21, GST-портал, Zauba/Tofler)."
+}

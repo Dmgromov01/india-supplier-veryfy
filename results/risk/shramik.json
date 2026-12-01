@@ -1,0 +1,9 @@
+{
+ "name_input": "SHRAMIK",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "RESEARCH NOT COMPLETED — tooling failure, no data collected. All search attempts failed: web_search (DuckDuckGo/searx) returned 'Connection refused' on every call; direct http_get to html.duckduckgo.com and lite.duckduckgo.com timed out; Bing fallback returned wholly unrelated results (blood plasma, Kohl's, Microsoft), i.e. the query was not actually executed. Consequently nothing could be verified for SHRAMIK: no OFAC SDN / UN / EU / UK / BIS Entity List check, no Indian court records (party role/status), no regulator actions or dated negative news, no credit rating, and no evidence of supplies to Russia or the CIS. All fields set to null because no public source was successfully retrieved — these are NOT findings of 'clean'. Additional caveat: 'SHRAMIK' is a very common Indian word/name (e.g. Shramik is used by many unrelated entities, cooperatives and trade unions), so the input name alone is insufficient to identify a unique legal entity; a CIN/PAN or registered address is required before any sanctions or litigation screening can be attributed to the correct company. Recommend re-running this company once search connectivity is restored and a unique identifier is supplied. Per project rules, no rejection is proposed and no adverse inference is drawn from the absence of data."
+}
