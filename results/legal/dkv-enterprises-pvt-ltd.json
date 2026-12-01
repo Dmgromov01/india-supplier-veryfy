@@ -1,0 +1,18 @@
+{
+ "name_input": "Dkv Enterprises pvt ltd",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Реестровые данные не подтверждены: все попытки доступа к источникам не удались. web_search (searx) вернул 'Connection refused'; zaubacorp.com, thecompanycheck.com, instafinancials.com, mca.gov.in — HTTP 403; duckduckgo (html/lite) — таймаут/DNS; bing.com выдал нерелевантную выдачу (кэш/подмена результатов), поиск по 'DKV Enterprises Private Limited CIN' результатов по компании не дал. Таким образом, ни точное юр. наименование, ни CIN, ни PAN, ни GSTIN, ни дата инкорпорации, ни штат регистрации, ни статус MCA не установлены — все поля null, ничего не выдумано. Входные данные противоречивы: 'legal_claimed' = 'DURAISAMY KANAKARAJ' — это имя физлица (вероятно, директор/проприетар), а не наименование юрлица; при этом в названии указано 'pvt ltd', т.е. заявлено частное общество с ограниченной ответственностью. Соответствие 'Dkv Enterprises Pvt Ltd' и лица Duraisamy Kanakaraj не подтверждено. Штат в заявке не указан (state_claimed пусто), PAN не заявлен. Роль не определена (unknown): отрасль 'Металлургия и горнодобыча' и HS 843149 (части машин для бурения/землеройных работ) — это заявка, а не подтверждение; производственная деятельность не подтверждена. Выручка FY25/FY26 — null: аудиторская отчётность или официальные филинги недоступны. Отклонение НЕ применяется: отсутствие данных не является основанием для rejected (нет подтверждения ликвидации/банкротства/отсутствия юрлица). Требуется повторная проверка при доступности MCA/GST-порталов или уточнение от поставщика: полное юр. наименование, CIN, GSTIN, штат."
+}

@@ -1,0 +1,8 @@
+{
+ "name_input": "Shiva Engineering Services",
+ "export_status": "unknown",
+ "export_evidence": null,
+ "domestic_status": "unknown",
+ "domestic_evidence": null,
+ "note": "Следов поставок не подтверждено и не опровергнуто — данных нет. ImportKey по обоим слагам (shiva-engineering-services и ses-engineering-limited) отдаёт только шаблонную заглушку без единой записи: 'Shipments available for SES ENGINEERING LIMITED, refreshed daily' — это текст интерфейса, а не запись отгрузки; счётчик записей = 0, строк фактически увидено 0. Volza, Eximpedia, Trademo вернули HTTP 403, ImportGenius — JS-challenge, web_search (searx) недоступен (Connection refused), Google — редирект-заглушка. Ни одной записи B/L с датой, направлением и HS-кодом не получено; ни GST-оборота, ни тендеров GeM/CPPP, ни контрактов не найдено. Юрлицо 'SES ENGINEERING LIMITED' как таковое не подтверждено (нет CIN/PAN, реестры вне области проверки). Выручка и объём экспорта: null — публичных данных нет, не выдумывались. HS 841989 остаётся заявленным, фактический код не подтверждён. Требуется повторная проверка при доступности платных/незаблокированных источников таможенных данных."
+}

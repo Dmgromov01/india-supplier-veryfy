@@ -1,0 +1,18 @@
+{
+ "name_input": "Goofy Tails private limited",
+ "legal_name": "GOOFY TAILS PRIVATE LIMITED",
+ "cin_llpin": "U74999DL2011PTC227609",
+ "pan": "AAECG5180C",
+ "pan_holder_type": "Company (4th character 'C' = company/firm PAN)",
+ "gstin": "07AAECG5180C1ZV",
+ "gst_status": "Active — GSTIN published on the company's own website (goofytails.com About Us / Contact Us pages); status not independently verifiable from a GST portal page in this session (zaubacorp/tofler returned HTTP 403), so 'active' is inferred from the fact that the number is currently displayed as the company's live GSTIN on its own site — treat as unconfirmed",
+ "incorporation_date": "2011 (year derived from CIN prefix 'DL2011PTC'; exact day/month not verified — MCA page not accessible)",
+ "state_registered": "Delhi (CIN state code 'DL'; registered/head office A-89, DDA Sheds, Okhla Industrial Area Phase 2, New Delhi 110020, per company website)",
+ "state_claimed": "",
+ "mca_status": "Not verified — MCA21/zaubacorp/tofler/instafinancials all returned HTTP 403 or 404 in this session; no evidence of strike-off, liquidation or bankruptcy found, so no rejection basis",
+ "role": "manufacturer_trader",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": "null — no audited accounts or MCA/ROC filings accessible; aggregator pages blocked (403). Not invented.",
+ "note": "Legal entity confirmed as GOOFY TAILS PRIVATE LIMITED via the company's own website (goofytails.com, About Us and Contact Us pages), which publishes CIN U74999DL2011PTC227609 and GSTIN 07AAECG5180C1ZV. PAN AAECG5180C is derived from the GSTIN (chars 3-12) and is consistent with the CIN/PAN linkage; holder type 'C' = company. CIN structure: U74999 (business services, unclassified) / DL (Delhi) / 2011 / PTC (private limited) / 227609. Note the CIN's activity code U74999 does not match the claimed food/FMCG industry — the company is a premium pet supplies brand (pet food, treats, supplements, toys, litter) selling via D2C e-commerce and retail/distributor channels; it appears to both brand/own products and trade, hence manufacturer_trader, but the manufacturing vs. third-party/import sourcing split is not verifiable from registry data. Declared HS 230990 (animal feed preparations) is broadly consistent with pet food/treats, but HS is not a rejection criterion per project rules. Registered state (Delhi) matches the Okhla, New Delhi head office; no state was claimed in the input. Revenue FY25/FY26: null — no audited financials or official filings could be retrieved (all registry aggregators blocked); do not treat as zero. No basis for rejection: entity exists and is trading."
+}

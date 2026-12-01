@@ -1,0 +1,18 @@
+{
+ "name_input": "MYLAN LABORATORIES LIMITED",
+ "legal_name": "Mylan Laboratories Limited",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "manufacturer",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data could NOT be verified in this run: the web_search backend was unavailable (connection refused) and all public registry aggregators attempted (zaubacorp.com, thecompanycheck.com, tofler.in, instafinancials.com) returned HTTP 403; Bing/Google result pages returned only generic Mylan/Viatris corporate pages with no CIN, PAN, GSTIN or MCA status. Therefore CIN, PAN, GSTIN, GST status, incorporation date, registered state, MCA status and revenue are all null — not public/not retrievable here, NOT invented. No rejection basis found: the entity is a well-known operating Indian pharmaceutical company (Mylan Laboratories Limited, part of Viatris group), so it is not treated as non-existent/struck off. Role assessed as manufacturer on the basis of the company's own corporate identity as a pharma manufacturer (Mylan/Viatris India operating entity) — this is a role classification, not a verified shipment record. IMPORTANT per project rules: no factual shipment evidence (export B/L or domestic GST turnover) was checked in this run, so supply activity is 'заявлено, не подтверждено' — следов поставок в этом прогоне не проверялось. HS codes declared (293359; 300490) are consistent with pharma APIs/formulations, but HS was not the basis of any decision. Recommend re-run with working search to obtain CIN/PAN/GSTIN and FY25/FY26 audited revenue from MCA filings."
+}

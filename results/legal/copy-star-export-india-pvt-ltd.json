@@ -1,0 +1,18 @@
+{
+ "name_input": "COPY STAR EXPORT (INDIA) PVT.LTD",
+ "legal_name": "COPY STAR EXPORT INDIA PRIVATE LIMITED (as claimed in input; not verified against MCA)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data could not be retrieved. All 10 tool calls were consumed: DuckDuckGo search backend returned 'Connection refused'; Bing returned only irrelevant dictionary/ETF results for the quoted name; Zauba Corp, TheCompanyCheck, Tofler, InstaFinancials and mca.gov.in all returned HTTP 403 Forbidden. Therefore CIN, PAN, GSTIN, incorporation date, registered state, MCA status and revenue are all null — NOT verified, not invented. No evidence of non-existence was found either, so the entity is NOT rejected under rule 3; status is 'unverified, needs manual MCA lookup'. Note on PAN: no PAN available, so the 4th-character holder-type test (P=individual, C=company, F=firm, etc.) could not be applied. Note on role: the name contains 'EXPORT' and 'PVT LTD', which is consistent with a private limited exporter, but the claimed HS codes (321511/321519 printing inks, 844399 printer parts, 850151 small AC motors) point to printing/copier consumables — this is a product-scope observation only, not a registry finding, and per project rules HS mismatch is not a rejection ground. Note on state: input state field is empty, so no registered-vs-claimed state comparison is possible. Recommended next step: manual check of the MCA master data portal and the GST taxpayer search by legal name to obtain CIN and GSTIN before any verdict."
+}
