@@ -1,0 +1,18 @@
+{
+ "name_input": "BMS INDUSTRIES PRIVATE LIMITED",
+ "legal_name": "BMS INDUSTRIES PRIVATE LIMITED",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data could not be verified. The web_search tool was unavailable (connection refused) and direct fetches of registry aggregators (zaubacorp.com, thecompanycheck.com, instafinancials.com) returned HTTP 403/404; MCA master-data portal returned HTTP 403; Google returned HTTP 429 and Bing returned only irrelevant results, so no CIN, PAN, GSTIN, incorporation date, MCA status or audited revenue could be confirmed from a public source. No data was invented. Note also that 'BMS Industries Private Limited' is a common name with multiple possible registered entities across states, so identity cannot be pinned to a single CIN without a state or PAN/GSTIN from the input (both were blank). Per project rules, non-verification of registry details is NOT grounds for rejection: the company is retained with role 'unknown' and all unverified fields set to null. Recommended next step: obtain the GSTIN or the registered state from the supplier, then re-run verification against MCA/GST portal."
+}

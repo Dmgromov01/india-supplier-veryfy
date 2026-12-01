@@ -1,0 +1,9 @@
+{
+ "name_input": "JOSHIJAMPALA ENGINEERING PRIVATE LIMITED",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "Данные не собраны: ни один источник не удалось прочитать. web_search (DuckDuckGo/searx) возвращал ошибку соединения (Connection refused) на всех запросах; html.duckduckgo.com — таймаут; Bing по запросу с точным названием выдавал нерелевантную выдачу (результаты не содержали компании), т.е. подтверждённого совпадения по названию не найдено; zaubacorp.com, thecompanycheck.com и indiankanoon.org вернули HTTP 403; OFAC Sanctions List Search — JS-форма, GET-запрос не даёт результатов поиска. Следовательно: sanctions_hit, court_cases, rating, news_risk, rf_supply — null, НЕ потому что проверено и чисто, а потому что проверка не выполнена. Отсутствие данных не является ни подтверждением отсутствия санкций/судов, ни основанием для отклонения (правило 2). Требуется повторный прогон при доступных источниках: OFAC SDN/Consolidated (поиск по имени), BIS Entity List, EU/UK consolidated, eCourts/Indian Kanoon по названию компании, реестр MCA, GST-портал, отраслевые и новостные публикации, а также проверка следов поставок в РФ/СНГ. Юрлицо, HS-код и объёмы отгрузок в рамках этой роли не проверялись."
+}

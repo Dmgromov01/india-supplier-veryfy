@@ -1,0 +1,8 @@
+{
+ "name_input": "Aditya Plastics",
+ "export_status": "unknown",
+ "export_evidence": "No shipment row obtained. importkey.com/countries/india/aditya-plastics, .../aditya-plastic and .../aditya-plastics-pvt-ltd all returned the same empty page shell: \"Shipments available for ADITYA PLASTICS, refreshed daily\" — a boilerplate template with 0 rows actually rendered (source counter: 3 URL variants tried, 0 shipment records seen, 0 B/L numbers, 0 dates, 0 destinations). volza.com/p/aditya-plastics, eximpedia.app and trademo.com all returned HTTP 403 Forbidden, so no second source could be read.",
+ "domestic_status": "unknown",
+ "domestic_evidence": "No GST turnover band, GeM/CPPP tender, contract or annual-report split located. web_search backend failed on both attempts (\"searx: <urlopen error [Errno 111] Connection refused>\"), so no domestic-supply page could be found or read. Nothing to quote.",
+ "note": "Следов поставок не найдено — но и не опровергнуто: это результат недоступности источников, а не отрицательный факт. Ни одной экспортной записи (дата, направление, HS, B/L) получить не удалось; ни одного подтверждения внутренних поставок (GST-оборот, тендер, контракт) тоже. Заявленный HS 392350 (пробки/крышки/колпачки из пластмасс) ни подтверждён, ни опровергнут — по правилу 3 несоответствие HS не является основанием для отклонения, поэтому вердикт по HS не выносится. Юрлицо не идентифицировано: PAN/CIN/штат не заявлены, а без них одноимённые \"Aditya Plastics\" (в Индии их несколько) не разделяются — какие-либо цифры выручки или объёма экспорта приводить было бы выдумкой, поэтому null. Рекомендация: повторить проверку при доступном поиске и уточнить у поставщика CIN/GSTIN, затем сверить конкретные B/L и GST-обороты."
+}
