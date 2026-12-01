@@ -1,0 +1,20 @@
+{
+ "name_input": "Jenex Global Pvt Ltd",
+ "declared_hs": "081320;091099;210390",
+ "actual_hs_list": [
+  "0813 (dried fruit incl. 0813.20 prunes — but company sells freeze-dried/dehydrated fruit & veg, which is 0812/0712/0710 rather than 0813.20)",
+  "0712 (dried vegetables, whole/cut/powdered — dehydrated onion, garlic, vegetables)",
+  "0710 (frozen vegetables — only if freeze-dried line is actually frozen; not stated)",
+  "0804/0810/0811 (freeze-dried fruits — mango, banana, guava, pomegranate etc.; specific heading depends on fruit)",
+  "0904-0910 (pepper, chilli, turmeric, cumin, coriander, cardamom, ginger, mixed spices — 0910.99 covers 'other spices' blends)",
+  "1207/1209/1211 (superfood seeds, powders, herbs — e.g. 1207.99, 1211.90)",
+  "1008 (millets: 1008.21/1008.29/1008.30/1008.40/1008.50/1008.60)",
+  "1211 (herbs, whole/cut/powdered)",
+  "1904/2005/2106 (JENO ready-to-eat freeze-dried meals & snacks — 1904.90 or 2106.90 depending on composition)",
+  "2103.90 (sauces/seasoning preparations — only if such blends are sold; not explicitly listed)"
+ ],
+ "match_status": "partial",
+ "product_summary": "Website jenexglobal.com (live, © 2026 Jenex Global Private Limited) lists seven categories: (1) freeze-dried fruits & vegetables — whole/sliced/diced/crushed/powdered; (2) dehydrated onion, garlic & vegetables — flakes/granules/minced/powder; (3) Indian spices — whole/ground/blends; (4) superfoods — seeds, powders, selected whole ingredients; (5) millets — whole grain, flour, cleaned grades; (6) herbs — whole/cut/crushed/powdered; (7) JENO ready-to-eat freeze-dried Indian meals & snacks. Packaging 5/10/25 kg export packs, private label and contract manufacturing offered. India office: 901 Shivalik High Street, Vastrapur, Ahmedabad 380015, Gujarat; second office in Bur Dubai, UAE. No itemised SKU list, no HS codes and no customs lines published on the site — all product detail is category-level only.",
+ "role_hint": "manufacturer_trader — site self-describes as 'freeze-dried food manufacturer & exporter from India' and offers contract manufacturing, but also offers private label, buyer-specific sourcing and 'selected' third-party ingredients (superfoods, millets, herbs) with no plant address, no FSSAI/factory details and no product-level specs published; the Ahmedabad address is an office suite, not a plant. Trader/broker element cannot be excluded.",
+ "comment": "Сверка с заявленными кодами: 091099 — подтверждается частично: сайт прямо заявляет 'Indian Spices — whole, ground and blends', что попадает в 0904–0910 (смеси специй — 0910.99). 081320 — несоответствие: 0813.20 это чернослив (сушёные сливы), а в портфеле сушёные/сублимированные фрукты и овощи, которые классифицируются в 0812/0712/0804-0811, а не в 0813.20; вероятно, код взят по остаточному принципу. 210390 — подтверждается лишь косвенно: соусы/приправы как отдельная категория на сайте не выделены, есть только 'blends' специй (это 0910, а не 2103); готовые блюда JENO ближе к 1904/2106. Вывод: match_status = partial, код 081320 подлежит исправлению на фактический (0712 для сушёных овощей, 0812/0804-0811 для сушёных фруктов), 210390 — оставить только если подтвердится соусная/приправочная линейка. Пропущенные в декларации товарные линии: сублимированные фрукты и овощи, сушёный лук/чеснок (0712), суперфуды (1207/1209/1211), просо (1008), травы (1211), готовые блюда JENO (1904/2106) — существенная часть портфеля не покрыта тремя заявленными кодами. Признаки трейдера: офисный адрес в Ahmedabad без адреса производства, отсутствие спецификаций и сертификатов в открытом доступе, широкий 'buyer-specific' ассортимент, наличие офиса в Дубае. Все товарные позиции — статус 'заявлено, не подтверждено': ни одна строка не подтверждена таможенной записью, каталог и сайт фактом отгрузки не считаются. Реестры, выручку и объёмы не проверял (вне роли)."
+}

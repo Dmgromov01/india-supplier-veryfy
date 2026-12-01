@@ -1,0 +1,18 @@
+{
+ "name_input": "HONASA CONSUMER LIMITED",
+ "legal_name": "Honasa Consumer Limited",
+ "cin_llpin": "L74999HR2016PLC065551 (unverified — MCA/Zauba/CompanyCheck blocked with HTTP 403; CIN pattern consistent with a 2016 Haryana-registered public limited company, but not confirmed from an official source in this session)",
+ "pan": "null — not public in accessible sources; PAN not disclosed in filings retrieved. Holder-type character (4th char) therefore not determinable.",
+ "pan_holder_type": "null",
+ "gstin": "null — no public GST profile page could be retrieved (search backend down, GST portals/aggregators blocked). Not invented.",
+ "gst_status": "null — not verified",
+ "incorporation_date": "2016 (year only, per Screener.in company profile: 'Incorporated in 2016'); exact date not confirmed from MCA",
+ "state_registered": "Haryana (per CIN state code 'HR' — unverified); registered office address not confirmed from an official source",
+ "state_claimed": "",
+ "mca_status": "Active — listed on NSE (HONASA) and BSE (544014) and filing results through Sep 2026 quarter, which is incompatible with struck-off/liquidation status. MCA master data itself not retrieved.",
+ "role": "manufacturer_trader — digital-first beauty & personal care (BPC) brand owner (Mamaearth, The Derma Co, Aqualogica, BBlunt); brand owner/outsourced-manufacturing model with own retail/trading activity. No factory ownership verified in this session.",
+ "revenue_fy25_cr": 2067,
+ "revenue_fy26_cr": 2392,
+ "revenue_source": "Screener.in consolidated annual P&L (sourced from the company's audited/exchange-filed results): FY2025 (Mar 2025) Sales ₹2,067 cr; FY2026 (Mar 2026) Sales ₹2,392 cr. https://www.screener.in/company/HONASA/consolidated/ — figures are consolidated net sales from filed financial results; the underlying audited annual report PDF was not opened in this session.",
+ "note": "Legal entity exists and is an active listed public limited company — no grounds for rejection. HS codes declared (330499; 330510 — cosmetics/skin care and shampoos) match the actual product range (BPC), so no HS correction needed. Registry identifiers (CIN, PAN, GSTIN, exact incorporation date, registered-office address) could NOT be verified from official sources: web_search backend was down (connection refused) and MCA-linked aggregators (Zauba, TheCompanyCheck, InstaFinancials, IndiaFilings) returned 403/404; Wikipedia and Google returned 429. Per project rules these fields are left null rather than guessed. Revenue figures are consolidated net sales from exchange-filed results via Screener.in, not independently re-read from the audited annual report. No customs/shipment or court research performed (out of scope for this role)."
+}

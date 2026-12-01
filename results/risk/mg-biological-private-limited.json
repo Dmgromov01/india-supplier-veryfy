@@ -1,0 +1,9 @@
+{
+ "name_input": "MG BIOLOGICAL PRIVATE LIMITED",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "Проверка не завершена по техническим причинам: поисковый бэкенд (DuckDuckGo/searx) возвращал 'Connection refused', Google — HTTP 429, Tofler — HTTP 403, а Bing по запросам 'MG BIOLOGICAL PRIVATE LIMITED', 'MG Biological pharmaceutical India' и с уточнением zauba/tofler/indiafilings выдавал только нерелевантные результаты (MG Cars, myasthenia gravis) — ни одной страницы, относящейся к компании, получить не удалось. Санкционные списки: интерфейс OFAC Sanctions List Search (sanctionssearch.ofac.treas.gov) открыт, но это интерактивная форма без возможности передать запрос через http_get; фактического совпадения по имени не проверено, поэтому sanctions_hit = null (НЕ 'чисто'). Аналогично не проверены UN/UK/EU/BIS Entity List. Судебные дела (eCourts, NCLT, High Court), действия регуляторов (CDSCO, GST, ROC/MCA), кредитный рейтинг (CRISIL/ICRA/CARE/India Ratings) и признаки поставок в РФ/СНГ — данных нет, все поля null; выдумывать значения не стал. Отдельно отмечаю: заявленный профиль ('Нефтегаз и химия', HS 300420 — лекарственные средства) внутренне противоречив, но по правилам проекта HS-несоответствие не является основанием для отклонения и в мою зону (risk-only) не входит. Рекомендация: повторить проверку при восстановлении доступа к поиску и к базам MCA/eCourts; до этого компанию не отклонять, статус риска — 'не проверено'."
+}
