@@ -1,0 +1,8 @@
+{
+ "name_input": "Trias Automation",
+ "export_status": "unknown",
+ "export_evidence": "ImportKey page for slug 'trias-automation' returned only the generic template: \"Shipments available for TRIAS AUTOMATION, refreshed daily\" — zero actual shipment rows rendered (0 rows seen; no date, destination, HS code or B/L number). Second slug 'trias-automation-company' returned the identical empty template (0 rows). Volza, Eximpedia and Trademo free views returned HTTP 403; DuckDuckGo search backend was unreachable (connection refused/timeout), so no independent shipment record could be retrieved.",
+ "domestic_status": "unknown",
+ "domestic_evidence": "No GST turnover band, GeM/CPPP tender award or contract record could be retrieved: search backend unavailable and no public procurement page located for 'Trias Automation'. No domestic supply evidence seen (0 rows).",
+ "note": "No shipment evidence found either way — this is NOT a confirmation of absence, only that no public record was retrievable in this pass. ImportKey's India pages are paywalled shells that render company name but no rows, so the counter is 0 rows seen versus 0 rows claimed. Declared HS 902620 (pressure/draft measuring instruments) is plausible for an automation trader but unverified against any customs line. Legal name 'JAYAKUMAR MANGALASEELIVINCI' appears to be a proprietor/partner name rather than a company name; no CIN/PAN found, so entity type (manufacturer vs trader) is unresolved — per project rules this is a role category, not a rejection ground. Revenue and export volume: null (not public). Recommend re-run when search backend is restored, or paid Volza/ImportGenius lookup by IEC."
+}

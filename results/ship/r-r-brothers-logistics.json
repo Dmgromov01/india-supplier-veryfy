@@ -1,0 +1,8 @@
+{
+ "name_input": "R R BROTHERS LOGISTICS",
+ "export_status": "none_found",
+ "export_evidence": "ImportKey page for slug 'r-r-brothers-logistics' returned only template text: \"Shipments available for R R BROTHERS LOGISTICS, refreshed daily\" — no shipment rows, no dates, no destinations, no HS codes, no B/L numbers rendered. Second slug 'rr-brothers-logistics' returned identical empty template. Rows actually seen: 0 of 0. volza.com, eximpedia.app, trademo.com all returned HTTP 403 Forbidden; DuckDuckGo search backend was unreachable (connection refused), so no independent corroboration was possible.",
+ "domestic_status": "unknown",
+ "domestic_evidence": "No GST turnover band, GeM/CPPP tender, contract award or annual-report split located. Zaubacorp lookup returned HTTP 403, so even legal-entity existence could not be checked. No public domestic supply record seen.",
+ "note": "Следов поставок не найдено: ни экспортных отгрузок (нет ни одной записи с датой, направлением, HS и B/L), ни подтверждённых внутренних поставок. Заявленный HS 860900 (контейнеры) не подтверждён и не опровергнут — фактический код установить не удалось, поэтому HS не корректировался. Компания НЕ отклоняется: отсутствие данных не является основанием для rejected по правилам проекта. Все ключевые поля (выручка, объём экспорта) — null, данные не выдумывались. Причина пробела техническая: поисковый бэкенд недоступен, а volza/eximpedia/trademo/zaubacorp закрыты 403; ImportKey отдаёт только шаблон без строк. Требуется повторная проверка при доступном поиске или платном доступе к таможенным данным. Роль (manufacturer/trader) не определена — вероятно trader/unknown по характеру названия (Logistics), но это предположение, не факт."
+}

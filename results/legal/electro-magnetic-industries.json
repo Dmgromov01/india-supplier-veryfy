@@ -1,0 +1,18 @@
+{
+ "name_input": "Electro Magnetic Industries",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Идентификация юрлица НЕ выполнена: ни один публичный реестровый источник не удалось прочитать. Ход проверки (10 вызовов): web_search (DuckDuckGo/searx) — бэкенд недоступен (Connection refused); zaubacorp.com — HTTP 403; indiamart.com — HTTP 429; thecompanycheck.com — 404; tofler.in — 404; google.com/search — редирект без результатов; bing.com — выдал нерелевантные результаты (Marvel/Electro), по компании ничего; falconebiz.com — 403; duckduckgo.com/html — timeout; mca.gov.in (viewCompanyMasterData) — 403; instafinancials.com и quickcompany.in — 404. ВНИМАНИЕ: 'Electro Magnetic Industries' — это торговое/брендовое имя, а не подтверждённое зарегистрированное наименование; под ним в Индии могут действовать разные юрлица (в т.ч. как partnership/proprietorship без CIN). Поэтому CIN, PAN, GSTIN, дата инкорпорации, штат регистрации, статус MCA и выручка за FY25/FY26 — null: не публичны в доступных источниках либо не подтверждены. PAN не выводился (4-й символ PAN определяет тип держателя: P — физлицо, C — компания, F — фирма/партнёрство, H — HUF, A — AOP, T — траст); без самого PAN тип держателя не устанавливается. Роль (manufacturer/trader) не подтверждена реестровыми данными — 'unknown'. Штат в инпуте не заявлен (state_claimed пусто), сверять не с чем. Отклонение НЕ применялось: оснований для rejected (несуществование/ликвидация/банкротство) нет, но и подтверждения существования юрлица тоже нет — статус 'заявлено, не подтверждено'. Требуется повторная проверка при доступности MCA21 / GST-портала или платных реестров (Tofler, Zauba, Falcon) с точным зарегистрированным наименованием или GSTIN от поставщика."
+}

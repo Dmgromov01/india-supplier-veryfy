@@ -1,0 +1,18 @@
+{
+ "name_input": "DIGITECH SQUAD PRIVATE LIMITED",
+ "legal_name": "DIGITECH SQUAD PRIVATE LIMITED (as claimed; not verified against MCA)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry verification NOT completed - no data could be retrieved. Tooling failures during this run: DuckDuckGo/searx search backend returned 'Connection refused' on both queries; zaubacorp.com and thecompanycheck.com returned HTTP 403; instafinancials.com and tofler.in returned HTTP 404 for the guessed URL slugs; google.com returned HTTP 429; duckduckgo.com HTML endpoint timed out; bing.com returned only unrelated US/foreign 'DigiTech' companies (digitech.com, digitechcomputer.com, digitechsystems.com etc.) with no Indian entity match. Consequently CIN/LLPIN, PAN (and its 4th-character holder type), GSTIN, GST status, incorporation date, registered-office state and MCA status are all null - not public/not retrieved, NOT confirmed absent. Revenue FY25/FY26 null: no audited accounts or official filings located. Role left 'unknown' - no evidence of manufacturing or trading activity was obtained. Per project rules the company is NOT rejected: non-existence, strike-off, liquidation or bankruptcy could not be established either way, and absence of retrievable data is not grounds for rejection. HS 847150 (ADP machines/processing units) was not assessed - out of scope for this legal/registry pass and, per rule 3, HS mismatch is never a rejection ground. Recommended action: re-run against MCA master data / GST portal directly (e.g. mca.gov.in company search, gst.gov.in search taxpayer) once the search backend is restored, or obtain the CIN/GSTIN from the supplier's own documents."
+}
