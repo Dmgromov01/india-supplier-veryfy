@@ -1,0 +1,18 @@
+{
+ "name_input": "NINETRON TECH",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry verification NOT completed - no verifiable record obtained. Tooling failed: DuckDuckGo search backend refused connection (searx: Connection refused) on both queries; Google returned HTTP 429; Bing returned only unrelated results (Disney/Yahoo pages) for both the exact-name query \"NINETRON TECH\" CIN GST India and the broader query 'ninetron tech private limited india company registration', i.e. no matching entity surfaced; MCA portal (search.mca.gov.in) DNS resolution failed; Zauba Corp, TheCompanyCheck and InstaFinancials all returned HTTP 403 Forbidden. Therefore exact legal entity name, CIN/LLPIN, PAN (and 4th-character holder type), GSTIN, GST status, incorporation date, registered-office state, MCA status and audited FY25/FY26 revenue are all null - NOT because they were checked and found absent, but because they could not be publicly retrieved in this session. No rejection applied: per project rules rejection requires positive proof of non-existence/strike-off/liquidation/bankruptcy, and no such proof exists here; absence of a search hit is not proof of non-existence. Role left as 'unknown' - the input name 'NINETRON TECH' is a trade-style name with no legal suffix, so it cannot be classified as manufacturer or trader from registry data. Declared HS 880624 (aircraft/spacecraft parts) is unverified and, per rules, HS mismatch is not a rejection ground in any case. state_claimed was empty in the input, so no state comparison was possible. Recommended next step: manual lookup on MCA V3 master data / GST portal by trade name, or obtain the supplier's GSTIN or PAN directly from the counterparty, then re-run verification."
+}

@@ -1,0 +1,18 @@
+{
+ "name_input": "ANANTA MEDICARE LIMITED",
+ "legal_name": "ANANTA MEDICARE LIMITED (as claimed; exact MCA-registered name NOT verified)",
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data could NOT be verified in this session. Tooling failed: web_search returned 'searx: Connection refused' on all queries; DuckDuckGo HTML timed out; Google returned HTTP 429; Bing returned only irrelevant results (an 'ANANTA' video game) for every query variant tried, including queries with CIN/GSTIN/U24233. Registry aggregators (zaubacorp.com, thecompanycheck.com) returned HTTP 403; instafinancials.com returned 404 for the guessed slug. Therefore CIN/LLPIN, PAN, GSTIN, GST status, incorporation date, registered-office state, MCA status and audited FY25/FY26 revenue are all null — not public/not retrievable here, and NOT invented. What was actually observed: the domain anantamedicare.com is live and presents a pharmaceutical/herbal-remedies company ('Ananta Medicare') with contact offices listed in the USA (Aventura, FL) and UK (London), and a disclaimer that 'each and every company is a separate legal entity' per its country of incorporation — i.e. the group operates via multiple national entities, so the Indian legal entity behind the name is not established by the website. No Indian registered-office address, CIN or GSTIN appeared on the homepage. Role: unknown — the site describes own production ('Production', 'Innovative production technology'), which suggests manufacturer, but this is a website claim only and is not a registry fact, so role is left as unknown. No rejection applied: there is no evidence the entity does not exist, is struck off, liquidated or bankrupt — the entity simply could not be confirmed either way. Declared HS 210690 (food preparations) vs the site's pharmaceutical/herbal positioning is a possible mismatch, but per project rules HS mismatch is never a rejection ground; if the entity is confirmed, the code should be corrected to the actual product code and the verdict set to accepted_hs_corrected. Recommended next step: manual MCA master-data lookup by name on mca.gov.in / a paid registry feed, plus GSTIN search on the GST portal, to obtain CIN, PAN, GSTIN and filing-based revenue."
+}
