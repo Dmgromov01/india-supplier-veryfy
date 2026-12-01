@@ -1,0 +1,18 @@
+{
+ "name_input": "SHANTI INORGANICS LIMITED",
+ "legal_name": null,
+ "cin_llpin": null,
+ "pan": null,
+ "pan_holder_type": null,
+ "gstin": null,
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": null,
+ "state_claimed": "",
+ "mca_status": null,
+ "role": "unknown",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry data NOT obtained - no verification possible in this run. Tooling failed: DuckDuckGo search backend returned connection refused (searx: [Errno 111] Connection refused) on both queries; zaubacorp.com and thecompanycheck.com returned HTTP 403 Forbidden; instafinancials.com returned HTTP 404; Google returned HTTP 429; DuckDuckGo HTML endpoint timed out; Bing returned only generic 'Shanti' results (Shanti Project, Shanti Boston restaurant, Wikipedia 'Shanti', SHANTI Bill 2025) with zero hits for 'Shanti Inorganics' - i.e. no indexed registry page surfaced. Consequently exact legal entity name, CIN/LLPIN, PAN (and 4th-character holder type), GSTIN, GST status, date of incorporation, registered-office state, MCA status and audited revenue FY25/FY26 are all null - not public/not retrieved, NOT invented. Role left as 'unknown' because no MCA business-activity classification (manufacturer vs trader) could be read. Per project rules the company is NOT rejected: absence of retrievable records is not proof of non-existence, and HS code 283220 (sodium/potassium sulphites-type inorganic chemical) is not a rejection ground in any case. Action required: re-run with working search/registry access (MCA master data, GST portal public search, or a paid aggregator) before any verdict; state_claimed was empty in the input so no state mismatch can be assessed."
+}
