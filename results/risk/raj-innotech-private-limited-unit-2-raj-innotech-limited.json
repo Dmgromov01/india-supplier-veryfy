@@ -1,0 +1,9 @@
+{
+ "name_input": "RAJ INNOTECH PRIVATE LIMITED UNIT-2; RAJ INNOTECH LIMITED",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "RISK-ONLY CHECK NOT COMPLETED — no verifiable data retrieved. Tooling failure: DuckDuckGo/searx backend returned 'Connection refused' on all web_search calls; Google returned HTTP 429; DuckDuckGo HTML timed out; Bing returned only generic dictionary/Wikipedia results for the token 'Raj' and ignored the quoted company name, so no page about 'Raj Innotech' was ever surfaced. Consequently nothing can be asserted about OFAC SDN / UN / EU / UK / BIS Entity List exposure, Indian court cases (party role, status), regulator actions, negative news, credit rating (agency, date, status) or supplies to Russia/CIS. All fields set to null per rule 4 (do not invent data) — null here means 'not established', NOT 'clean'. No sanctions hit, court case, rating action or RF/CIS supply was found, but equally none was excluded; absence of evidence is not evidence of absence. Note also that the input record is internally inconsistent (claimed legal name 'RAJ INNOTECH LIMITED' vs. the 'UNIT-2' suffix in the name field, and claimed industry 'food/FMCG' vs. declared HS 610910 which is knitted cotton T-shirts) — per project rules this is not a rejection ground and is outside my risk remit, but it flags that the entity identity itself is unverified. Recommend re-running this company once search connectivity is restored, with queries against MCA master data, the OFAC SDN/consolidated list search, UN/EU/UK consolidated lists, BIS Entity List, eCourts/NJDG and the major Indian court/tribunal dockets, plus CRISIL/ICRA/CARE/India Ratings/Brickwork rating directories."
+}

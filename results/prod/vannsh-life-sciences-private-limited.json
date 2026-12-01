@@ -1,0 +1,16 @@
+{
+ "name_input": "VANNSH LIFE SCIENCES PRIVATE LIMITED",
+ "declared_hs": "293499",
+ "actual_hs_list": [
+  "294200",
+  "293359",
+  "293399",
+  "293499",
+  "292249",
+  "293499"
+ ],
+ "match_status": "partial",
+ "product_summary": "Сайт vannshlifesciences.com (главная + блок Latest Products) заявляет производителя противоопухолевых API: Bendamustine Hydrochloride, Bortezomib, Capecitabine, Dasatinib, Erlotinib Hydrochloride, Gemcitabine Hydrochloride, Imatinib Mesylate, Methotrexate; упомянуты CEP на Capecitabine и Carmustine, регистрация AFM в Японии (PMDA), площадка JNPC Parawada (Visakhapatnam, AP), R&D IDA Mallapur (Hyderabad), ISO 9001:2015. Разделы Products/API's/Intermediates на сайте отдают 404 — полный каталог и промежуточные продукты прочитать не удалось. Ориентировочное HS-6 соответствие по заявленным молекулам: Capecitabine, Gemcitabine, Dasatinib, Erlotinib, Imatinib, Bortezomib — 293499 (гетероциклические соединения прочие) либо 293359/293399 в зависимости от строения; Bendamustine HCl — 292249 (азотистые функции, прочие); Methotrexate — 293499/294200; Carmustine — 292990/294200. Т.е. заявленный 293499 покрывает большую часть линейки, но не всю.",
+ "role_hint": "manufacturer",
+ "comment": "Заявленный код 293499 подтверждается частично: он корректен для большинства перечисленных гетероциклических цитостатиков (capecitabine, dasatinib, erlotinib, imatinib, gemcitabine, bortezomib), но не покрывает bendamustine hydrochloride (азотистый иприт-производный, ближе к 292249) и carmustine (нитрозомочевина, 292990/294200), а также промежуточные соединения (intermediates), которые компания отдельно заявляет как продуктовую линию. Отрасль «Нефтегаз и химия» — формально химия/фарма, но по факту это специализированный производитель API для онкологии, а не нефтехимия; уточнить отраслевую метку на «Фармацевтика / API». Признаков трейдера не найдено: сайт описывает собственные производственные блоки (11/40/120 кл), изоляторы, kilo-lab, R&D 6000 sq ft, CEP-досье — это профиль производителя. Все перечисленные продукты — заявлено, не подтверждено: ни одна товарная позиция не сверена с таможенной декларацией или B/L в рамках этой проверки (объёмы и факт отгрузок не исследовались по условиям роли). Код не меняем на единственный — рекомендую в декларации указать 293499 как основной с добавлением 292249 и 294200 для bendamustine/carmustine; вердикт accepted_hs_corrected (уточнение, не отклонение)."
+}
