@@ -1,0 +1,13 @@
+{
+ "name_input": "KAPSUN RESOURCES CORPORATION",
+ "declared_hs": "847960",
+ "actual_hs_list": [
+  "847960",
+  "841459 (fans/blowers for air coolers — spare parts, plausible but not itemised on site)",
+  "847990 (parts of air-cooling machines — spare parts line, plausible)"
+ ],
+ "match_status": "exact",
+ "product_summary": "Website kapsun.com (accessed via http_get): company self-describes as 'the marketing arm of Kapsun Group', HQ Raj Estate, Sarkhej-Sanand Cross Road, Sarkhej, Ahmedabad, Gujarat 382210. Real product lines listed on site: (1) 'Antarctica Series' industrial evaporative air coolers, coverage up to 2500 sq ft, up to 55C ambient; (2) 'Himalaya Series' commercial/residential evaporative coolers, up to 930 sq ft; (3) 'Spare Parts' for coolers (no itemised list, no HS detail). No metals, ores, mining equipment or metallurgical products appear anywhere on the site. Site claims in-house R&D, manufacturing and testing, and sales 'in over 35 countries' — these are marketing statements only, no customs line, invoice or B-L record was seen, so export activity is 'заявлено, не подтверждено'.",
+ "role_hint": "trader",
+ "comment": "HS 847960 ('evaporative air coolers') is corroborated by the company's own website product range — Antarctica and Himalaya evaporative cooler series. Match: exact. IMPORTANT: the declared industry 'Металлургия и горнодобыча' (metallurgy & mining) is a clear misclassification — the company is an HVAC/evaporative-cooling vendor, not a metals or mining supplier. Per project rule 3 this is not a rejection ground; the industry field should be corrected to 'HVAC / evaporative cooling equipment'. Role: the site itself states Kapsun Resources Corporation is 'the marketing arm of Kapsun Group', i.e. a sales/marketing entity rather than the production unit — trader signs present, so role_hint = trader (possibly manufacturer_trader if the group's in-house plant is confirmed, which the site asserts but does not evidence). Product lines missing from the declaration: cooler spare parts (would fall under 8479.90 or 8414.59 depending on the part) — not declared. No HS code, IEC or customs data is published on the site; no shipment records were checked in this pass (out of scope). All export/volume claims remain 'заявлено, не подтверждено'."
+}

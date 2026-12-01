@@ -1,0 +1,9 @@
+{
+ "name_input": "KAPSUN RESOURCES CORPORATION",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "RISK-ONLY SCOPE. No verifiable public record could be retrieved for this entity within the tool budget. Search backend (DuckDuckGo/searx) was down (connection refused); Bing returned only irrelevant results for the exact-name queries; IndianKanoon returned HTTP 403; ZaubaCorp and Tofler returned HTTP 403; the OFAC Sanctions List Search page is JavaScript-driven and returned no query results, so no SDN/Non-SDN match could be confirmed or excluded. Therefore: sanctions_hit = null (NOT a clearance - simply not verified), court_cases = null (no Indian court record found or excluded; IndianKanoon inaccessible), rating = null (no credit rating found; CRISIL/ICRA/CARE/India Ratings not checked - no public rating located), news_risk = null (no negative news located, but search coverage was effectively zero), rf_supply = null (no evidence of supplies to Russia or CIS found; absence of evidence only, not evidence of absence). Claimed legal identity 'MITA ASHOK KAPOOR' appears to be an individual proprietor/partner name rather than a company name, which is consistent with a small trading/proprietorship entity that typically has little public footprint - but this is an observation, not a finding, and legal identity is outside my scope. Per project rules, no rejection is proposed on any ground: nothing here indicates non-existence, liquidation or bankruptcy, and sanctions/court matters would not be rejection grounds in any case. RECOMMENDATION: re-run this company when the search backend is restored, and check MCA master data, IndianKanoon, and the OFAC/EU/UK/BIS lists manually before relying on the nulls above."
+}
