@@ -1,0 +1,9 @@
+{
+ "name_input": "BINNY WADS PVT. LTD",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "Проверка не выполнена по существу: поисковый бэкенд (DuckDuckGo/searx) возвращал ошибку соединения, Google — HTTP 429, Bing отдавал полностью нерелевантную выдачу (хоккей, гороскопы, ABM Industries) на все запросы по '\"Binny Wads\" Private Limited', включая запросы с site:indiamart.com / tofler.in / thecompanycheck.com и с 'CIN'. Прямой доступ к zaubacorp.com — HTTP 403. OFAC Sanctions List Search доступен только как интерактивная форма, программный запрос по имени через http_get не выполняется, поэтому результат скрининга по SDN/Non-SDN не получен. Итог: ни по санкциям (OFAC SDN, UN, EU, UK, BIS Entity List), ни по индийским судебным делам (роль стороны, статус), ни по действиям регуляторов и негативным новостям, ни по кредитному рейтингу (дата/статус), ни по признакам поставок в Россию/СНГ публичных подтверждений получить не удалось. Все поля оставлены null — данных нет, ничего не выдумывалось. Требуется повторный прогон при восстановлении поиска, а также ручной скрининг в OFAC Sanctions List Search, OpenSanctions, EU/UK consolidated lists, BIS Entity List, eCourts/NJDG и на сайтах рейтинговых агентств (CRISIL/ICRA/CARE/Acuite). Отклонение по данному отчёту не обосновано: оснований (ликвидация/банкротство) не установлено, отсутствие данных не равно отсутствию риска."
+}

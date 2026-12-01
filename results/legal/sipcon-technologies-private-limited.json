@@ -1,0 +1,18 @@
+{
+ "name_input": "Sipcon Technologies Private Limited",
+ "legal_name": "Sipcon Technologies Private Limited",
+ "cin_llpin": null,
+ "pan": "AASCS0832R",
+ "pan_holder_type": "Company (4th character 'C' = company; 5th character 'S' = surname/entity initial)",
+ "gstin": "06AASCS0832R1ZN",
+ "gst_status": null,
+ "incorporation_date": null,
+ "state_registered": "Haryana",
+ "state_claimed": null,
+ "mca_status": null,
+ "role": "manufacturer",
+ "revenue_fy25_cr": null,
+ "revenue_fy26_cr": null,
+ "revenue_source": null,
+ "note": "Registry aggregators (ZaubaCorp, TheCompanyCheck, InstaFinancials) and MCA master-data portal all returned HTTP 403/404 to automated access, and the search backend was unreachable (searx connection refused; Bing/Google/DuckDuckGo returned irrelevant or rate-limited results), so CIN, incorporation date, MCA status and GST status could NOT be verified from an official filing — left null rather than guessed. What IS sourced: the company's own website (sipcontechnologies.com, Contact Us page) displays 'Sipcon Technologies Pvt Ltd, GST: 06AASCS0832R1ZN' and the address '280, Sector 2, HSIIDC, Industrial Growth Centre, Saha, Ambala-133104, Haryana, India'. GSTIN state code 06 = Haryana, consistent with the Ambala address; PAN embedded in the GSTIN is AASCS0832R, whose 4th character 'C' indicates a company-type holder. Role: the site describes itself as a manufacturer of profile projectors, video/vision measuring systems, microtomes, tissue processors and histopathology lab equipment — i.e. optical/measuring and laboratory instruments, which fits declared HS 903180 (measuring/checking instruments) better than 'IT and electronics'; role recorded as manufacturer on the basis of the company's own self-description only (not independently verified). Revenue FY25/FY26: no audited accounts or MCA filings were retrievable, so both null — not estimated. No rejection grounds found: no evidence of non-existence, strike-off, liquidation or bankruptcy; the entity appears active with a live GSTIN and operating website. Note that GSTIN and address come from the supplier's own site, not from a government portal, so they should be re-confirmed on the GST portal / MCA when access is available."
+}

@@ -1,0 +1,9 @@
+{
+ "name_input": "Sipcon Technologies Private Limited",
+ "sanctions_hit": null,
+ "court_cases": null,
+ "rating": null,
+ "news_risk": null,
+ "rf_supply": null,
+ "note": "RESEARCH NOT COMPLETED — no verifiable data obtained. Tooling failure: the web_search backend returned 'Connection refused' on all attempts; DuckDuckGo HTML endpoint timed out; Google returned HTTP 429; Bing returned only irrelevant results (no actual match for the quoted company name, results were generic Microsoft/thesaurus pages), so no page about this company was ever retrieved. The OFAC Sanctions List Search page was reachable but is a JavaScript form and returns no queryable results via plain HTTP fetch, so no SDN/Non-SDN screening could be executed. Consequently sanctions_hit, court_cases, rating, news_risk and rf_supply are all null — this means NOT CHECKED, not 'clean'. No claim in this record is sourced, and nothing here should be read as a negative or positive finding about the company. Per project rules, absence of data is not a rejection ground and this company must not be rejected on the basis of this record. Recommended follow-up: re-run screening when search is restored, specifically (a) OFAC SDN/Non-SDN, UN, EU, UK OFSI and BIS Entity List name screening; (b) Indian court records (eCourts, NCLT, High Court) for party role and status; (c) credit rating agency records (CRISIL/ICRA/CARE/India Ratings) with date and status; (d) negative news with dates; (e) any evidence of supplies to Russia or CIS. Note also that the claimed name 'Sipcon Technologies Private Limited' could not be confirmed to exist as a registered entity within this research scope, but legal-identity verification is outside this role's remit and was not performed."
+}
